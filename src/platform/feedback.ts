@@ -43,13 +43,13 @@ export function unlockAudio(): void {
   }
 }
 
-export function beep(freq: number, ms: number, volume = 0.08): void {
+export function beep(freq: number, ms: number, volume = 0.08, type: OscillatorType = 'triangle'): void {
   if (!ctx) return;
   try {
     const t = ctx.currentTime;
     const osc = ctx.createOscillator();
     const gain = ctx.createGain();
-    osc.type = 'triangle';
+    osc.type = type;
     osc.frequency.value = freq;
     gain.gain.setValueAtTime(volume, t);
     gain.gain.exponentialRampToValueAtTime(0.0001, t + ms / 1000);
@@ -81,6 +81,12 @@ export const fx = {
   card(p: FeedbackPrefs) {
     if (p.sound) beep(660, 90);
     if (p.vibration) vibrate(25);
+  },
+  /** Dare timer finished. A soft two-note chime that plays even with sound off: the players started the timer. */
+  chime(p: FeedbackPrefs) {
+    beep(784, 260, 0.05, 'sine');
+    setTimeout(() => beep(1047, 420, 0.04, 'sine'), 220);
+    if (p.vibration) vibrate(120);
   },
   timeUp(p: FeedbackPrefs) {
     if (p.sound) beep(440, 300);

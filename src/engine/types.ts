@@ -31,9 +31,15 @@ export interface Card {
   type: CardType;
   level: Level;
   audience: Audience;
+  /** 0 words/acting only, 1 light friendly contact, 2 playful touch, 3 romantic (adults only). */
+  touch: TouchLevel;
+  /** Seconds, for dares that name a duration. Shows a timer button. */
+  timer?: number;
   text: Partial<Record<Lang, string>> & { en: string };
   needs_review: boolean;
 }
+
+export type TouchLevel = 0 | 1 | 2 | 3;
 
 export interface Player {
   id: string;

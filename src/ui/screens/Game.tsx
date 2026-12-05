@@ -1,11 +1,14 @@
 // One game session. Phases per round:
-// ready -> (spin) -> eyes (2 s) -> choose truth/dare -> card -> ready ...
-// Safe Stop is reachable from every phase.
+// ready -> (spin) -> eyes (2 s) -> choose truth/dare -> [consent if touch] -> card -> ready ...
+// Safe Stop is reachable from every phase. Touch cards first ask the other person
+// "Is this okay?"; Skip swaps the card for a no-touch one with no comment.
 import { useEffect, useMemo, useRef, useState } from 'react';
+import { loadSeen, saveSeen } from '../../platform/storage';
 import { useApp } from '../context';
 import { Spinner } from '../components/Spinner';
 import { Modal } from '../components/Modal';
 import {
+  MODE_RULES,
   cardPool,
   cryptoSource,
   drawCard,
@@ -24,7 +27,7 @@ import {
 import { fx } from '../../platform/feedback';
 import { keepAwake } from '../../platform/wakeLock';
 
-type Phase = 'ready' | 'spin' | 'eyes' | 'choose' | 'card';
+type Phase = 'ready' | 'spin' | 'eyes' | 'choose' | 'consent' | 'card';
 const EYES_MS = 2000;
 
 interface Props {
@@ -46,7 +49,8 @@ export function Game({ players, room, cards, onEnd }: Props) {
     nextTurn(newTurnState(players.map((p) => p.id)), rng, turnOpts),
   );
   const turn = turns.turn;
-  const deck = useRef(newDeckState());
+  // Remember cards across sessions on this phone: repeats only once a pool is used up.
+  const deck = useRef({ ...newDeckState(), used: loadSeen() });
   const [round, setRound] = useState(0);
   const [phase, setPhase] = useState<Phase>('ready');
   const [spin, setSpin] = useState({ ms: 5000, turns: 5 });
@@ -55,6 +59,7 @@ export function Game({ players, room, cards, onEnd }: Props) {
   const [safe, setSafe] = useState(false);
   const [notice, setNotice] = useState<string | null>(null);
   const [left, setLeft] = useState(0);
+  const [timerOn, setTimerOn] = useState(false);
 
   const asker = byId.get(turn.askerId)!;
   const answerer = byId.get(turn.answererId)!;
@@ -73,22 +78,22 @@ export function Game({ players, room, cards, onEnd }: Props) {
     return () => clearTimeout(id);
   }, [phase]);
 
-  // Optional card timer. It never forces anything; it only signals.
+  // Timer button for dares that name a duration. Gentle chime at the end; never forces anything.
   useEffect(() => {
-    if (phase !== 'card' || !settings.timerSeconds) return;
-    setLeft(settings.timerSeconds);
+    if (!timerOn) return;
     const id = setInterval(() => {
-      setLeft((s) => {
-        if (s <= 1) {
+      setLeft((v) => {
+        if (v <= 1) {
           clearInterval(id);
-          fx.timeUp(settings);
+          setTimerOn(false);
+          fx.chime(settings);
           return 0;
         }
-        return s - 1;
+        return v - 1;
       });
     }, 1000);
     return () => clearInterval(id);
-  }, [phase, card, settings]);
+  }, [timerOn, settings]);
 
   const startTurn = () => {
     setNotice(null);
@@ -108,21 +113,53 @@ export function Game({ players, room, cards, onEnd }: Props) {
       return;
     }
     deck.current = r.deck;
-    setCard(r.card);
+    saveSeen(r.deck.used);
+    showCard(r.card);
+  };
+
+  const showCard = (c: Card) => {
+    setCard(c);
     setEmptyType(null);
+    setTimerOn(false);
+    setLeft(c.timer ?? 0);
     fx.card(settings);
-    setPhase('card');
+    setPhase(c.touch > 0 ? 'consent' : 'card');
+  };
+
+  /** The other person said Skip: swap silently for a no-touch card of the same type. */
+  const swapCard = () => {
+    if (!card) return;
+    const r = drawCard(
+      pool.filter((c) => c.touch === 0),
+      card.type,
+      level,
+      deck.current,
+      rng,
+    );
+    if (!r.card) {
+      nextRound();
+      return;
+    }
+    deck.current = r.deck;
+    saveSeen(r.deck.used);
+    showCard(r.card);
   };
 
   const nextRound = (msg: string | null = null) => {
     setRound((n) => n + 1);
     setCard(null);
+    setTimerOn(false);
     setTurns((prev) => nextTurn(prev.state, rng, turnOpts));
     setNotice(msg);
     setPhase('ready');
   };
 
   const cardText = card ? (card.text[settings.lang] ?? card.text.en) : '';
+  // Who is asked "Is this okay?": the asker, or in couples the answerer's partner.
+  const okName =
+    room.mode !== 'mixed_room' && MODE_RULES[room.mode].partner === 'partner' && players.length > 2
+      ? t('consent.partnerOf', { name: answerer.name })
+      : asker.name;
   const autoNote = !turn.spin
     ? players.length === 2
       ? t('game.auto.reverse')
@@ -200,30 +237,57 @@ export function Game({ players, room, cards, onEnd }: Props) {
         </section>
       )}
 
-      {phase === 'card' && card && (
+      {(phase === 'consent' || phase === 'card') && card && (
         <section className="center">
-          <p className="muted small">{t('game.read', names)}</p>
+          {phase === 'card' && <p className="muted small">{t('game.read', names)}</p>}
           <article className={`card ${card.type}${settings.reduceMotion ? ' still' : ''}`} aria-live="polite">
             <div className="card-head">
               <span>{t(`game.${card.type}`)}</span>
-              {settings.timerSeconds > 0 && (
-                <span className="timer" aria-live="off">
-                  {left > 0 ? t('game.timer', { s: left }) : t('game.timer.up')}
-                </span>
-              )}
+              {card.touch > 0 && <span aria-label={t('consent.touch')}>🤝</span>}
             </div>
             <p className="card-text" lang={card.text[settings.lang] ? settings.lang : 'en'}>
               {cardText}
             </p>
           </article>
-          <div className="row">
-            <button type="button" className="btn safe" onClick={() => setSafe(true)}>
-              🛑 {t('safe.button')}
-            </button>
-            <button type="button" className="btn primary big" onClick={() => nextRound()}>
-              ✓ {t('game.done')}
-            </button>
-          </div>
+
+          {phase === 'consent' && (
+            <div className="consent" role="group" aria-labelledby="consent-q">
+              <h2 id="consent-q">{t('consent.title', { name: okName })}</h2>
+              <button type="button" className="btn primary huge" onClick={() => setPhase('card')} autoFocus>
+                {t('consent.yes')}
+              </button>
+              <button type="button" className="btn ghost small quiet" onClick={swapCard}>
+                {t('consent.skip')}
+              </button>
+            </div>
+          )}
+
+          {phase === 'card' && (
+            <>
+              {card.timer && (
+                <button
+                  type="button"
+                  className="btn timer-btn"
+                  disabled={timerOn}
+                  onClick={() => {
+                    setLeft(card.timer!);
+                    setTimerOn(true);
+                  }}
+                  aria-live="polite"
+                >
+                  ⏱ {timerOn ? t('timer.left', { s: left }) : left === 0 ? t('timer.done') : t('timer.start', { s: card.timer })}
+                </button>
+              )}
+              <div className="row">
+                <button type="button" className="btn safe" onClick={() => setSafe(true)}>
+                  🛑 {t('safe.button')}
+                </button>
+                <button type="button" className="btn primary big" onClick={() => nextRound()}>
+                  ✓ {t('game.done')}
+                </button>
+              </div>
+            </>
+          )}
         </section>
       )}
 
@@ -231,7 +295,7 @@ export function Game({ players, room, cards, onEnd }: Props) {
         <Modal title={t('safe.title')} onClose={() => setSafe(false)}>
           <p>{t('safe.body')}</p>
           <div className="stack">
-            {phase === 'card' && (
+            {(phase === 'card' || phase === 'consent') && (
               <button
                 type="button"
                 className="btn primary"

@@ -1,0 +1,43 @@
+# mode: spicy_18_plus | batch 00: converted from v0.1 (talk-only dares removed)
+# format: type|level|age|touch|en|fr|rw
+t|e|x|0|What is the first thing you notice when someone attracts you?|Quelle est la première chose que tu remarques chez quelqu'un qui t'attire ?|Ni ikihe kintu cya mbere ubona ku muntu ukurura umutima wawe?
+t|e|x|0|What is your worst pick-up line ever?|Quelle est ta pire phrase de drague ?|Ni iyihe nteruro mbi kurusha izindi wigeze ukoresha ureshya umuntu?
+t|e|x|0|What outfit makes you feel most confident?|Quelle tenue te donne le plus confiance ?|Ni iyihe myambaro ituma wumva wigirira icyizere cyane?
+t|e|x|0|Which voice do you find most attractive: deep, soft, or laughing?|Quelle voix te plaît le plus : grave, douce ou rieuse ?|Ni irihe jwi rigukurura cyane: rinini, rituje cyangwa riseka?
+t|e|x|0|Have you ever had a crush on someone's best friend?|As-tu déjà craqué pour le/la meilleur(e) ami(e) de quelqu'un ?|Wigeze ukunda inshuti magara y'undi muntu?
+t|e|x|0|What is your idea of a romantic evening?|Quelle est ton idée d'une soirée romantique ?|Umugoroba w'urukundo kuri wowe umeze ute?
+t|e|x|0|What is the most charming thing someone said to you?|Quelle est la chose la plus charmante qu'on t'ait dite ?|Ni ikihe kintu cyiza kurusha ibindi umuntu yakubwiye kikakunyura?
+t|e|x|0|Do you prefer slow romance or love at first sight?|Tu préfères l'amour lent ou le coup de foudre ?|Ukunda urukundo rutinda kwiyubaka cyangwa urukundo rwa mbere ukibona umuntu?
+t|e|x|0|What makes a message from someone feel flirty to you?|Qu'est-ce qui rend un message séducteur pour toi ?|Ni iki gituma ubutumwa bw'umuntu bwumvikana nk'ubureshya?
+t|e|x|0|Who here would be the best at flirting, and why?|Qui ici draguerait le mieux, et pourquoi ?|Ni nde hano wamenya kureshya kurusha abandi, kandi kubera iki?
+t|m|x|0|What is the boldest thing you have done to get someone's attention?|Quelle est la chose la plus audacieuse que tu aies faite pour attirer l'attention ?|Ni ikihe kintu gitinyutse kurusha ibindi wakoze ngo umuntu akwitegereze?
+t|m|x|0|What is something that instantly makes someone less attractive to you?|Qu'est-ce qui rend instantanément quelqu'un moins attirant pour toi ?|Ni iki gituma umuntu ahita atagukurura?
+t|m|x|0|Have you ever had a secret crush on someone in this room? Yes or no only.|As-tu déjà eu un faible secret pour quelqu'un ici ? Oui ou non seulement.|Wigeze ukunda mu ibanga umuntu uri muri iki cyumba? Yego cyangwa oya gusa.
+t|m|x|0|What is your most memorable date, good or bad?|Quel est ton rendez-vous le plus mémorable, bon ou mauvais ?|Ni ukuhe gusohokana kwawe kutazibagirana, kwiza cyangwa kubi?
+t|m|x|0|What compliment would make you blush right now?|Quel compliment te ferait rougir maintenant ?|Ni irihe shimwe ryatuma ugira isoni ubu ngubu?
+t|m|x|0|What is a quality you find attractive that others overlook?|Quelle qualité trouves-tu attirante que d'autres négligent ?|Ni iyihe mico igukurura abandi birengagiza?
+t|m|x|0|Have you ever written a love letter or poem? To whom (no names)?|As-tu déjà écrit une lettre ou un poème d'amour ? À qui (sans nom) ?|Wigeze wandika ibaruwa cyangwa igisigo cy'urukundo? Wagenewe nde (nta mazina)?
+t|m|x|0|What song would you play to set a romantic mood?|Quelle chanson mettrais-tu pour une ambiance romantique ?|Ni iyihe ndirimbo washyiraho ngo habe umwuka w'urukundo?
+t|m|x|0|What is the longest you have waited for someone to text back?|Combien de temps as-tu attendu au maximum une réponse de quelqu'un ?|Ni igihe kingana iki kirekire wategereje ko umuntu agusubiza ubutumwa?
+t|m|x|0|What is your love language?|Quel est ton langage de l'amour ?|Ni uruhe rurimi rw'urukundo rwawe?
+t|d|x|0|What is something you want in love but rarely ask for?|Que veux-tu en amour mais demandes rarement ?|Ni iki wifuza mu rukundo ariko udakunze gusaba?
+t|d|x|0|What did your last relationship teach you about yourself?|Qu'est-ce que ta dernière relation t'a appris sur toi ?|Urukundo uheruka kugira rwakwigishije iki ku bijyanye nawe?
+t|d|x|0|What makes you feel desired in a respectful way?|Qu'est-ce qui te fait te sentir désiré(e) avec respect ?|Ni iki gituma wumva wifuzwa mu buryo bwubaha?
+t|d|x|0|What is a romantic risk you are glad you took?|Quel risque romantique es-tu content(e) d'avoir pris ?|Ni ikihe kintu gitinyutse mu rukundo wishimira ko wakoze?
+t|d|x|0|What is a red flag you ignored once?|Quel signal d'alarme as-tu ignoré une fois ?|Ni ikihe kimenyetso cy'akaga wigeze kwirengagiza?
+t|d|x|0|How do you know when you are falling for someone?|Comment sais-tu que tu tombes amoureux/se ?|Umenya ute ko utangiye gukunda umuntu?
+t|d|x|0|What does consent mean to you in dating?|Que signifie le consentement pour toi dans les relations ?|Kwemeranya bisobanura iki kuri wowe mu rukundo?
+t|d|x|0|What is the most romantic thing you dream of doing one day?|Quelle est la chose la plus romantique que tu rêves de faire ?|Ni ikihe kintu cy'urukundo kurusha ibindi urota kuzakora umunsi umwe?
+t|d|x|0|What would make you trust someone with your heart?|Qu'est-ce qui te ferait confier ton cœur à quelqu'un ?|Ni iki cyatuma wizera umuntu ukamuha umutima wawe?
+t|d|x|0|What is something about attraction you understand better now than five years ago?|Que comprends-tu mieux de l'attirance aujourd'hui qu'il y a cinq ans ?|Ni iki ku byerekeye gukururwa n'umuntu wumva neza ubu kurusha mu myaka itanu ishize?
+d|e|x|0|Use your best pick-up line on the asker, then rate it out of ten.|Utilise ta meilleure phrase de drague sur celui/celle qui demande, puis note-la sur dix.|Koresha interuro yawe nziza yo kureshya ku wakubajije, hanyuma uyihe amanota ku icumi.
+d|e|x|0|Wink at the person you think has the best smile.|Fais un clin d'œil à la personne qui a le plus beau sourire selon toi.|Kora akamenyetso k'ijisho ugenera umuntu ubona ufite inseko nziza kurusha abandi.
+d|e|x|0|Do your most dramatic "I am in love" walk.|Fais ta démarche la plus dramatique « je suis amoureux/se ».|Genda nk'umuntu wakunze bikabije.
+d|e|x|0|Give your most charming smile to the whole room for five seconds.|Fais ton sourire le plus charmant à toute la pièce pendant cinq secondes.|Mwenyurira abari mu cyumba bose inseko yawe nziza cyane amasegonda atanu.
+d|e|x|0|Act out a first date where everything goes wrong.|Joue un premier rendez-vous où tout tourne mal.|Erekana gusohokana bwa mbere ibintu byose bikagenda nabi.
+d|m|x|0|Write a two-line love note to an imaginary person and read it.|Écris un mot d'amour de deux lignes à une personne imaginaire et lis-le.|Andikira umuntu w'ibihimbano ubutumwa bw'urukundo bw'imirongo ibiri ubusome.
+d|m|x|0|Hold eye contact with the asker for 30 seconds. First to laugh loses.|Garde le regard de celui/celle qui demande 30 secondes. Le premier qui rit perd.|Reba mu maso uwakubajije amasegonda 30. Usetse mbere aratsindwa.
+d|m|x|0|Act out how you behave when someone you like walks in.|Mime ta réaction quand quelqu'un qui te plaît entre.|Erekana uko witwara iyo umuntu ukunda yinjiye.
+d|m|x|0|Rate your own flirting skills and prove it with one line.|Note tes talents de séduction et prouve-le en une phrase.|Ha amanota ubuhanga bwawe bwo kureshya ubigaragaze mu nteruro imwe.
+d|m|x|0|Sing a love song chorus to the group like you mean it.|Chante un refrain d'amour au groupe avec conviction.|Ririmbira itsinda inyikirizo y'indirimbo y'urukundo ubikuye ku mutima.
+d|m|x|0|Invent a romantic proverb and explain it.|Invente un proverbe romantique et explique-le.|Hanga umugani w'urukundo uwusobanure.

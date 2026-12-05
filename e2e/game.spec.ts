@@ -1,6 +1,13 @@
 // End-to-end tests on a phone-sized screen. Run: npm run test:e2e
 import { expect, test, type Page } from '@playwright/test';
 
+/** Play once, skipping the first-run how-to slides. */
+async function play(page: Page) {
+  await page.getByRole('button', { name: 'Play', exact: true }).click();
+  const skip = page.getByRole('button', { name: 'Skip' });
+  if (await skip.isVisible().catch(() => false)) await skip.click();
+}
+
 async function hold(page: Page, name: string) {
   const btn = page.getByRole('button', { name: new RegExp(`^${name}: hold to accept`) });
   await btn.hover();
@@ -12,7 +19,7 @@ async function hold(page: Page, name: string) {
 async function setup(page: Page, names: string[], mode = 'Shy people') {
   await page.goto('./');
   await page.getByRole('button', { name: 'English' }).click();
-  await page.getByRole('button', { name: 'Play' }).click();
+  await play(page);
   for (const n of names) {
     await page.getByLabel('Name').fill(n);
     await page.getByRole('button', { name: 'Add', exact: true }).click();
@@ -33,7 +40,7 @@ test('Kinyarwanda is the default language', async ({ page }) => {
 test('duplicate names are refused, accents and case ignored', async ({ page }) => {
   await page.goto('./');
   await page.getByRole('button', { name: 'English' }).click();
-  await page.getByRole('button', { name: 'Play' }).click();
+  await play(page);
   await page.getByLabel('Name').fill('Aline');
   await page.getByRole('button', { name: 'Add', exact: true }).click();
   await page.getByLabel('Name').fill(' alíne ');
@@ -44,7 +51,7 @@ test('duplicate names are refused, accents and case ignored', async ({ page }) =
 test('start is locked until every player accepts the contract', async ({ page }) => {
   await page.goto('./');
   await page.getByRole('button', { name: 'English' }).click();
-  await page.getByRole('button', { name: 'Play' }).click();
+  await play(page);
   for (const n of ['Aline', 'Eric']) {
     await page.getByLabel('Name').fill(n);
     await page.getByRole('button', { name: 'Add', exact: true }).click();
@@ -97,7 +104,7 @@ test('Safe Stop skips a card without shame', async ({ page }) => {
 test('couples and spicy lock when children are present; spicy needs the age gate', async ({ page }) => {
   await page.goto('./');
   await page.getByRole('button', { name: 'English' }).click();
-  await page.getByRole('button', { name: 'Play' }).click();
+  await play(page);
   for (const n of ['A', 'B']) {
     await page.getByLabel('Name').fill(n);
     await page.getByRole('button', { name: 'Add', exact: true }).click();

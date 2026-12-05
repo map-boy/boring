@@ -1,0 +1,48 @@
+# mode: children | batch 00: converted from v0.1 (talk-only dares removed)
+# format: type|level|age|touch|en|fr|rw
+t|e||0|What is your favourite colour?|Quelle est ta couleur préférée ?|Ni irihe bara ukunda cyane?
+t|e||0|Which animal would you like as a friend?|Quel animal aimerais-tu avoir comme ami ?|Ni iyihe nyamaswa wifuza kugira inshuti?
+t|e||0|What is your favourite fruit?|Quel est ton fruit préféré ?|Ni uruhe rubuto ukunda cyane?
+t|e||0|What do you like most about your school?|Qu'aimes-tu le plus dans ton école ?|Ni iki ukunda cyane ku ishuri ryawe?
+t|e||0|If you had a superpower, what would it be?|Si tu avais un super-pouvoir, ce serait lequel ?|Uramutse ufite ububasha budasanzwe, bwaba ubuhe?
+t|e||0|What is the funniest thing you have seen this week?|Quelle est la chose la plus drôle que tu aies vue cette semaine ?|Ni ikihe kintu gisekeje kurusha ibindi wabonye muri iki cyumweru?
+t|e||0|What game do you love to play at break time?|À quel jeu aimes-tu jouer à la récréation ?|Ni uwuhe mukino ukunda gukina mu kiruhuko?
+t|e||0|What do you want to be when you grow up?|Que veux-tu faire quand tu seras grand ?|Uzaba iki nukura?
+t|e||0|What is your favourite story or cartoon character you made up?|Quel personnage as-tu déjà inventé ?|Ni uwuhe mukinnyi w'inkuru wihimbiye?
+t|e||0|Which food do you not like at all?|Quel aliment n'aimes-tu pas du tout ?|Ni ibihe biryo udakunda na gato?
+t|m||0|Who makes you laugh the most in your family?|Qui te fait le plus rire dans ta famille ?|Ni nde ugusetsa cyane mu muryango wawe?
+t|m||0|What is something you learned this month?|Qu'as-tu appris ce mois-ci ?|Ni iki wize muri uku kwezi?
+t|m||0|What makes a good friend?|Qu'est-ce qu'un bon ami ?|Ni iki kiranga inshuti nziza?
+t|m||0|What would you build if you had all the blocks in the world?|Que construirais-tu avec tous les blocs du monde ?|Wakubaka iki uramutse ufite amatafari yose yo ku isi?
+t|m||0|When did you help someone, and how did it feel?|Quand as-tu aidé quelqu'un, et qu'as-tu ressenti ?|Ni ryari wafashije umuntu, kandi wumvise umeze ute?
+t|m||0|What is your favourite thing to do on a rainy day?|Que préfères-tu faire un jour de pluie ?|Ukunda gukora iki iyo imvura iguye?
+t|m||0|Which subject at school is the hardest for you?|Quelle matière est la plus difficile pour toi ?|Ni irihe somo rikugora kurusha ayandi ku ishuri?
+t|m||0|What would you name a new planet?|Comment appellerais-tu une nouvelle planète ?|Wakwita ute umubumbe mushya?
+t|m||0|What is a kind thing someone did for you?|Quelle gentillesse quelqu'un a-t-il eue pour toi ?|Ni ikihe kintu cyiza umuntu yigeze agukorera?
+t|m||0|If you could invent a new holiday, what would people do on it?|Si tu inventais une fête, que ferait-on ce jour-là ?|Uramutse uhanze umunsi mukuru mushya, abantu bakora iki kuri uwo munsi?
+t|d||0|What makes you feel brave?|Qu'est-ce qui te rend courageux ?|Ni iki gituma wumva ufite ubutwari?
+t|d||0|What is something that makes you sad, and what helps?|Qu'est-ce qui te rend triste, et qu'est-ce qui t'aide ?|Ni iki kikubabaza, kandi ni iki kigufasha?
+t|d||0|Who is a grown-up you can always talk to?|Quel adulte peux-tu toujours aller voir pour parler ?|Ni nde mukuru ushobora kubwira ibyawe igihe cyose?
+t|d||0|What is one thing you are proud of?|De quoi es-tu fier ?|Ni ikihe kintu kimwe wishimira?
+t|d||0|What would you change to make your school better?|Que changerais-tu pour rendre ton école meilleure ?|Ni iki wahindura kugira ngo ishuri ryawe ribe ryiza kurushaho?
+t|d||0|What does being kind mean to you?|Que veut dire être gentil pour toi ?|Kugira neza bisobanura iki kuri wowe?
+t|d||0|How do you say sorry when you make a mistake?|Comment t'excuses-tu quand tu fais une erreur ?|Usaba imbabazi ute iyo wakoze ikosa?
+t|d||0|What is your biggest dream?|Quel est ton plus grand rêve ?|Ni izihe nzozi zawe nkuru?
+t|d||0|What do you love about the person who asked you?|Qu'aimes-tu chez la personne qui t'a posé la question ?|Ni iki ukunda ku muntu wakubajije?
+t|d||0|What helps you calm down when you are angry?|Qu'est-ce qui t'aide à te calmer quand tu es fâché ?|Ni iki kigufasha gutuza iyo warakaye?
+d|e||0|Hop on one foot five times.|Saute cinq fois sur un pied.|Simbuka ku kaguru kamwe inshuro eshanu.
+d|e||0|Make a funny face and hold it for five seconds.|Fais une grimace et garde-la cinq secondes.|Kora isura isekeje uyigumishe amasegonda atanu.
+d|e||0|Pretend to be a lion for ten seconds.|Fais semblant d'être un lion pendant dix secondes.|Igana intare amasegonda icumi.
+d|e||0|Count from one to ten in a funny voice.|Compte de un à dix avec une voix drôle.|Bara kuva kuri rimwe kugeza ku icumi mu ijwi risekeje.
+d|e||0|Do three jumping jacks.|Fais trois sauts écartés.|Simbuka urambura amaboko n'amaguru inshuro eshatu.
+d|e||0|Sing a short song you learned at school.|Chante une petite chanson apprise à l'école.|Ririmba indirimbo ngufi wigiye ku ishuri.
+d|e||0|Walk like a penguin to the door and back.|Marche comme un pingouin jusqu'à la porte et reviens.|Genda nk'igiharangwe ugere ku rugi ugaruke.
+d|e||0|Pretend you are a statue until the next player blinks.|Fais la statue jusqu'à ce que le joueur suivant cligne des yeux.|Igana ishusho ihagaze kugeza umukinnyi ukurikira ahumbije.
+d|m||0|Draw a smile in the air and explain who it is for.|Dessine un sourire dans l'air et dis pour qui il est.|Shushanya inseko mu kirere uvuge uwo ugenewe.
+d|m||0|Act like a teacher and give the group a tiny lesson.|Joue le maître et donne une mini-leçon au groupe.|Igana mwarimu wigishe itsinda isomo rito.
+d|m||0|Make up a new dance move and teach it to everyone.|Invente un pas de danse et apprends-le à tout le monde.|Hanga intambwe nshya y'imbyino uyigishe bose.
+d|m||0|Pretend you are a news reporter talking about today.|Fais le journaliste qui parle de la journée.|Igana umunyamakuru uvuga amakuru y'uyu munsi.
+d|m||0|Act out brushing your teeth like a giant.|Mime un géant qui se brosse les dents.|Igana igihangange cyoza amenyo.
+d|m||0|Make the sound of rain using only your hands.|Fais le bruit de la pluie avec tes mains.|Kora ijwi ry'imvura ukoresheje amaboko gusa.
+d|d||0|Make up a short poem about your best friend.|Invente un petit poème sur ton meilleur ami.|Hanga igisigo kigufi ku nshuti yawe magara.
+d|d||0|Teach the group something you are good at.|Apprends au groupe quelque chose que tu sais bien faire.|Igisha itsinda ikintu uzi gukora neza.

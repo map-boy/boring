@@ -4,3 +4,4 @@ export * from './turns';
 export * from './pool';
 export * from './deck';
 export * from './players';
+export * from './targets';

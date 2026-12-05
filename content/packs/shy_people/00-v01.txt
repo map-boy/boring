@@ -1,0 +1,43 @@
+# mode: shy_people | batch 00: converted from v0.1 (talk-only dares removed)
+# format: type|level|age|touch|en|fr|rw
+t|e||0|What food could you eat every day and never get tired of?|Quel plat pourrais-tu manger tous les jours sans te lasser ?|Ni ibihe biryo washobora kurya buri munsi ntubirambirwe?
+t|e||0|Which song makes you smile the moment it starts?|Quelle chanson te fait sourire dès qu'elle commence ?|Ni iyihe ndirimbo igutera kumwenyura igitangira gusa?
+t|e||0|What is your favourite time of the day, and why?|Quel est ton moment préféré de la journée, et pourquoi ?|Ni ikihe gihe cy'umunsi ukunda cyane, kandi kubera iki?
+t|e||0|If you could visit any place in Rwanda tomorrow, where would you go?|Si tu pouvais visiter n'importe quel endroit au Rwanda demain, où irais-tu ?|Uramutse ushobora gusura ahantu aho ari ho hose mu Rwanda ejo, wajya he?
+t|e||0|What small thing made you happy this week?|Quelle petite chose t'a rendu heureux cette semaine ?|Ni akahe kantu gato kagushimishije muri iki cyumweru?
+t|e||0|Do you prefer rain or sunshine? Tell us one memory with it.|Tu préfères la pluie ou le soleil ? Raconte un souvenir.|Ukunda imvura cyangwa izuba? Tubwire urwibutso rumwe.
+t|e||0|What animal would you be for one day?|Quel animal aimerais-tu être pendant une journée ?|Ni iyihe nyamaswa wifuza kuba umunsi umwe?
+t|e||0|What was your favourite game as a child?|Quel était ton jeu préféré quand tu étais enfant ?|Ni uwuhe mukino wakundaga cyane ukiri umwana?
+t|e||0|Which word in Kinyarwanda do you love the sound of?|Quel mot en kinyarwanda aimes-tu entendre ?|Ni irihe jambo ry'Ikinyarwanda ukunda uko ryumvikana?
+t|e||0|What is one thing you are good at that people do not know?|Quelle chose sais-tu bien faire que les gens ignorent ?|Ni ikihe kintu kimwe uzi gukora neza abantu batazi?
+t|m||0|When did you last feel proud of yourself?|Quand t'es-tu senti fier de toi pour la dernière fois ?|Ni ryari uheruka kwishimira ibyo wakoze?
+t|m||0|What is something you wish people asked you about more often?|De quoi aimerais-tu qu'on te parle plus souvent ?|Ni ikihe kintu wifuza ko abantu bakubaza kenshi?
+t|m||0|Who in your life makes you feel calm, and how?|Qui dans ta vie te rend calme, et comment ?|Ni nde mu buzima bwawe utuma utuza, kandi bite?
+t|m||0|What is a fear you have already beaten?|Quelle peur as-tu déjà vaincue ?|Ni ubuhe bwoba wamaze gutsinda?
+t|m||0|Which proverb (umugani) do you live by?|Quel proverbe guide ta vie ?|Ni uwuhe mugani ugenderaho mu buzima?
+t|m||0|What do you do when you need to feel brave?|Que fais-tu quand tu as besoin de courage ?|Ukora iki iyo ukeneye kugira ubutwari?
+t|m||0|What is a compliment you still remember?|Quel compliment te reste en mémoire ?|Ni iyihe shimwe ukibuka wabwiwe?
+t|m||0|What would your perfect quiet weekend look like?|À quoi ressemblerait ton week-end calme idéal ?|Impera z'icyumweru zituje wifuza zaba zimeze zite?
+t|m||0|Which person here would you like to know better, and what would you ask them?|Quelle personne ici aimerais-tu mieux connaître, et que lui demanderais-tu ?|Ni nde hano wifuza kumenya neza, kandi wamubaza iki?
+t|m||0|What is a skill you would love to learn this year?|Quelle compétence aimerais-tu apprendre cette année ?|Ni ubuhe bumenyi wifuza kwiga uyu mwaka?
+t|d||0|What is something you find hard to say out loud?|Qu'est-ce qui est difficile pour toi à dire à voix haute ?|Ni ikihe kintu bikugora kuvuga mu ijwi riranguruye?
+t|d||0|When did a stranger's kindness change your day?|Quand la gentillesse d'un inconnu a-t-elle changé ta journée ?|Ni ryari ubugwaneza bw'umuntu utazi bwahinduye umunsi wawe?
+t|d||0|What do you wish you had told your younger self?|Qu'aurais-tu aimé dire à toi plus jeune ?|Ni iki wifuza ko wari kubwira wowe ukiri muto?
+t|d||0|What makes you feel truly understood?|Qu'est-ce qui te fait te sentir vraiment compris ?|Ni iki gituma wumva ko wumviswe by'ukuri?
+t|d||0|What is a dream you have not told many people?|Quel rêve n'as-tu pas confié à beaucoup de gens ?|Ni izihe nzozi utabwiye abantu benshi?
+t|d||0|What is one thing you are still learning to forgive yourself for?|Qu'apprends-tu encore à te pardonner ?|Ni ikihe kintu ukiga kwibabarira?
+t|d||0|When do you feel most like yourself?|Quand te sens-tu le plus toi-même ?|Ni ryari wumva uri wowe nyakuri cyane?
+t|d||0|What would you do if you knew nobody would judge you?|Que ferais-tu si tu savais que personne ne te jugerait ?|Wakora iki uramutse uzi ko nta muntu uzagucira urubanza?
+t|d||0|Who taught you the most about life without knowing it?|Qui t'a le plus appris sur la vie sans le savoir ?|Ni nde wakwigishije byinshi ku buzima atabizi?
+t|d||0|What do you want people to feel after they spend time with you?|Que veux-tu que les gens ressentent après avoir passé du temps avec toi ?|Ni iki wifuza ko abantu bumva nyuma yo kumarana nawe igihe?
+d|e||0|Hum a song for 10 seconds. Others guess it.|Fredonne une chanson 10 secondes. Les autres devinent.|Hongera indirimbo amasegonda 10. Abandi bakeke iyo ari yo.
+d|e||0|Show us your best surprised face.|Montre-nous ta meilleure tête surprise.|Twereke uko usa iyo watunguwe.
+d|e||0|Do your best slow-motion walk across the room.|Traverse la pièce au ralenti.|Genda gahoro cyane nk'aho filime yagabanyijwe umuvuduko.
+d|e||0|Make the sound of your favourite animal.|Imite le cri de ton animal préféré.|Igana ijwi ry'inyamaswa ukunda.
+d|e||0|Stand up and do five stretches, slowly and proudly.|Lève-toi et fais cinq étirements, lentement et fièrement.|Haguruka urambure umubiri inshuro eshanu, gahoro kandi wishimye.
+d|m||0|Look at the person on your left and say one thing you like about them.|Regarde la personne à ta gauche et dis une chose que tu aimes chez elle.|Reba umuntu uri ibumoso bwawe umubwire ikintu kimwe umukundira.
+d|m||0|Teach the group one word in a language you know.|Apprends au groupe un mot dans une langue que tu connais.|Igisha itsinda ijambo rimwe mu rurimi uzi.
+d|m||0|Sing the first line of a song you loved as a child.|Chante la première phrase d'une chanson que tu aimais enfant.|Ririmba umurongo wa mbere w'indirimbo wakundaga ukiri umwana.
+d|m||0|Act out your favourite meal without words. Others guess it.|Mime ton plat préféré sans parler. Les autres devinent.|Erekana ibiryo ukunda utavuga. Abandi bakeke.
+d|m||0|Make up a short proverb right now and explain it.|Invente un petit proverbe maintenant et explique-le.|Hanga umugani mugufi ubu uwusobanure.
+d|m||0|Keep eye contact with the asker for 15 seconds without laughing.|Garde le regard de celui qui pose la question 15 secondes sans rire.|Reba mu maso uwakubajije amasegonda 15 udasetse.

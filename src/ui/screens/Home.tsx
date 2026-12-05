@@ -5,11 +5,12 @@ import { isStandalone } from '../../platform/pwa';
 
 interface Props {
   onPlay: () => void;
+  onHowTo: () => void;
   onSettings: () => void;
   onInstall: () => void;
 }
 
-export function Home({ onPlay, onSettings, onInstall }: Props) {
+export function Home({ onPlay, onHowTo, onSettings, onInstall }: Props) {
   const { t, settings, setSettings } = useApp();
   return (
     <main className="screen home">
@@ -36,6 +37,9 @@ export function Home({ onPlay, onSettings, onInstall }: Props) {
       <div className="stack">
         <button type="button" className="btn primary big" onClick={onPlay}>
           {t('home.play')}
+        </button>
+        <button type="button" className="btn" onClick={onHowTo}>
+          {t('home.howto')}
         </button>
         <button type="button" className="btn" onClick={onSettings}>
           {t('home.settings')}

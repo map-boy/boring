@@ -21,9 +21,9 @@ mkdirSync(join(ROOT, 'content', 'dist'), { recursive: true });
 writeFileSync(join(ROOT, 'src', 'data', 'cards.json'), json + '\n');
 writeFileSync(join(ROOT, 'content', 'dist', 'cards.json'), JSON.stringify(shipped, null, 1) + '\n');
 
-const header = ['id', 'mode', 'type', 'level', 'audience', 'needs_review', 'en', 'fr', 'rw', 'rw_fixed', 'reviewer_note'];
+const header = ['id', 'mode', 'type', 'level', 'audience', 'touch', 'needs_review', 'en', 'fr', 'rw', 'rw_fixed', 'reviewer_note'];
 const rows = shipped.map((c) =>
-  [c.id, c.mode, c.type, c.level, c.audience, c.needs_review, c.text.en, c.text.fr, c.text.rw, '', ''].map(csvCell).join(','),
+  [c.id, c.mode, c.type, c.level, c.audience, c.touch, c.needs_review, c.text.en, c.text.fr, c.text.rw, '', ''].map(csvCell).join(','),
 );
 // BOM so Excel opens UTF-8 Kinyarwanda and French accents correctly.
 writeFileSync(join(ROOT, 'content', 'dist', 'cards.csv'), '﻿' + [header.join(','), ...rows].join('\r\n') + '\r\n');

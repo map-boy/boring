@@ -1,0 +1,45 @@
+# mode: friends_boys | batch 00: converted from v0.1 (talk-only dares removed)
+# format: type|level|age|touch|en|fr|rw
+t|e|a|0|Which football position would you be best at, honestly?|À quel poste de football serais-tu le meilleur, honnêtement ?|Mu by'ukuri, ni uwuhe mwanya w'umupira w'amaguru wakinamo neza?
+t|e|a|0|What is the worst haircut you ever had?|Quelle a été ta pire coupe de cheveux ?|Ni ikihe kogoshwa kibi kurusha ibindi wigeze ugira?
+t|e|a|0|Which friend here would survive longest in the forest?|Quel ami ici survivrait le plus longtemps dans la forêt ?|Ni iyihe nshuti hano yamara igihe kirekire mu ishyamba?
+t|e||0|What is a skill you pretend to have but do not?|Quelle compétence fais-tu semblant d'avoir ?|Ni ubuhe bumenyi wigira nk'aho ufite kandi utabufite?
+t|e|a|0|What is your go-to snack after a long day?|Quel est ton en-cas préféré après une longue journée ?|Ni ibihe biryo byoroheje ukunda nyuma y'umunsi muremure?
+t|e||0|What song do you secretly love?|Quelle chanson aimes-tu en secret ?|Ni iyihe ndirimbo ukunda mu ibanga?
+t|e|a|0|What was your nickname as a kid?|Quel était ton surnom quand tu étais petit ?|Bakwitaga irihe zina ry'akabyiniriro ukiri umwana?
+t|e||0|What is the funniest way you have fallen in public?|Quelle est ta chute la plus drôle en public ?|Ni ubuhe buryo busekeje kurusha ubundi waguye imbere y'abantu?
+t|e|a|0|If you opened a shop, what would you sell?|Si tu ouvrais une boutique, que vendrais-tu ?|Uramutse ufunguye iduka, wacuruza iki?
+t|e||0|Which friend here texts back the slowest?|Quel ami ici répond le plus lentement aux messages ?|Ni iyihe nshuti hano isubiza ubutumwa itinze kurusha izindi?
+t|m||0|When did a friend here really help you out?|Quand un ami ici t'a-t-il vraiment aidé ?|Ni ryari inshuti iri hano yagufashije by'ukuri?
+t|m||0|What is something you are working on to become a better man?|Sur quoi travailles-tu pour devenir un homme meilleur ?|Ni iki urimo kwitoza ngo ube umugabo mwiza kurushaho?
+t|m||0|What did your father or a father figure teach you?|Qu'est-ce que ton père ou une figure paternelle t'a appris ?|Ni iki so cyangwa umuntu wakubereye nka so yakwigishije?
+t|m||0|What is a goal you have not told anyone here?|Quel objectif n'as-tu dit à personne ici ?|Ni iyihe ntego utarabwira umuntu n'umwe hano?
+t|m||0|Who do you look up to and why?|Qui admires-tu et pourquoi ?|Ni nde ufatiraho urugero kandi kubera iki?
+t|m||0|What is the best advice you ever ignored?|Quel est le meilleur conseil que tu as ignoré ?|Ni iyihe nama nziza wigeze kwirengagiza?
+t|m||0|What do you think people get wrong about you?|Qu'est-ce que les gens comprennent mal chez toi ?|Ni iki ubona abantu bakwibeshyaho?
+t|m||0|What would you do with a free week and no phone?|Que ferais-tu d'une semaine libre sans téléphone ?|Wakora iki uramutse ubonye icyumweru cy'ikiruhuko nta telefoni?
+t|m||0|Which friend here would you call first in trouble?|Quel ami ici appellerais-tu en premier en cas de problème ?|Ni iyihe nshuti hano wahamagara mbere y'izindi uri mu kibazo?
+t|m||0|What is a habit you want to drop?|Quelle habitude veux-tu arrêter ?|Ni iyihe ngeso wifuza kureka?
+t|d||0|When did you last cry, and is it okay to say?|Quand as-tu pleuré pour la dernière fois, et est-ce ok de le dire ?|Ni ryari uheruka kurira, kandi ese birakwiriye kubivuga?
+t|d||0|What is something hard you are carrying alone right now?|Quel poids portes-tu seul en ce moment ?|Ni uwuhe mutwaro uremereye urimo kwikorera wenyine ubu?
+t|d||0|What do you wish men talked about more?|De quoi aimerais-tu que les hommes parlent plus ?|Ni iki wifuza ko abagabo baganira kenshi?
+t|d||0|What is a moment you were afraid but acted anyway?|Quand as-tu eu peur mais agi quand même ?|Ni ryari wagize ubwoba ariko ugakomeza ugakora?
+t|d||0|What do you respect most about the asker?|Que respectes-tu le plus chez celui qui pose la question ?|Ni iki wubaha cyane ku wakubajije?
+t|d||0|What kind of father or uncle do you want to be?|Quel genre de père ou d'oncle veux-tu être ?|Ni so cyangwa nyokorome umeze ute wifuza kuba?
+t|d||0|What is a mistake you made with a friend that you regret?|Quelle erreur avec un ami regrettes-tu ?|Ni irihe kosa wakoreye inshuti wicuza?
+t|d||0|What does real strength mean to you?|Que signifie la vraie force pour toi ?|Imbaraga nyazo zisobanura iki kuri wowe?
+t|d||0|What are you most grateful for in this friendship group?|De quoi es-tu le plus reconnaissant dans ce groupe d'amis ?|Ni iki ushimira cyane muri iri tsinda ry'inshuti?
+t|d||0|What would you like to be remembered for at thirty?|Pour quoi aimerais-tu qu'on se souvienne de toi à trente ans ?|Ufite imyaka mirongo itatu, wifuza ko abantu bazakwibukira ku ki?
+d|e|a|0|Do your best goal celebration.|Fais ta meilleure célébration de but.|Kora uburyo bwawe bwiza bwo kwishimira igitego.
+d|e|a|0|Commentate the last minute of an imaginary final.|Commente la dernière minute d'une finale imaginaire.|Sobanura umunota wa nyuma w'umukino wa nyuma w'ibihimbano.
+d|e||0|Do ten push-ups or ten squats, your choice.|Fais dix pompes ou dix squats, au choix.|Kora gusunika hasi inshuro icumi cyangwa kwicara uhaguruka inshuro icumi, uhitemo.
+d|e|a|0|Speak like a wise old man for the next round.|Parle comme un vieux sage jusqu'au prochain tour.|Vuga nk'umusaza w'umunyabwenge kugeza ku cyiciro gikurikira.
+d|e||0|Show us your best dance move to a song the group picks.|Montre ton meilleur pas sur une chanson choisie par le groupe.|Twereke intambwe yawe nziza y'imbyino ku ndirimbo itsinda rihisemo.
+d|e|a|0|Do your impression of a bus conductor calling passengers.|Imite un receveur de bus qui appelle les passagers.|Igana umukonvayeri uhamagara abagenzi.
+d|e|a|0|Freeze like a statue for 20 seconds while others try to make you laugh from their seats.|Fige-toi 20 secondes pendant que les autres essaient de te faire rire depuis leur place.|Hagarara nk'ishusho amasegonda 20 abandi bagerageza kugusetsa bicaye aho bari.
+d|e||0|Rap four lines about the person on your right.|Rappe quatre lignes sur la personne à ta droite.|Raperera umuntu uri iburyo bwawe imirongo ine.
+d|e|a|0|Walk like a model across the room.|Traverse la pièce comme un mannequin.|Genda nk'umunyamideli ku rubyiniro.
+d|m||0|Act out how you behave when your team loses.|Mime ta réaction quand ton équipe perd.|Erekana uko witwara iyo ikipe yawe itsinzwe.
+d|m||1|Invent a secret handshake with the asker and perform it three times without a mistake.|Invente une poignée de main secrète avec celui qui demande et faites-la trois fois sans erreur.|Hanga n'uwakubajije uburyo bwihariye bwo kuramukanya, mubukore inshuro eshatu nta kwibeshya.
+d|m||0|Give the group a two-minute cooking show for your favourite dish.|Présente une émission de cuisine de deux minutes sur ton plat préféré.|Erekana itsinda uko utegura ibiryo ukunda mu minota ibiri nk'uri kuri televiziyo.
+d|d||0|Give each friend here one honest, kind piece of advice.|Donne à chaque ami un conseil honnête et gentil.|Gira buri nshuti hano inama imwe y'ukuri kandi irimo ineza.

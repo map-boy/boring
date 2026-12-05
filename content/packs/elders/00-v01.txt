@@ -1,0 +1,41 @@
+# mode: elders | batch 00: converted from v0.1 (talk-only dares removed)
+# format: type|level|age|touch|en|fr|rw
+t|e||0|What was your favourite meal when you were young?|Quel était ton plat préféré quand tu étais jeune ?|Ni ibihe biryo wakundaga cyane ukiri muto?
+t|e||0|What game did children play in your village or street?|À quel jeu jouaient les enfants de ton village ou de ta rue ?|Ni iyihe mikino abana bakinaga mu mudugudu wanyu?
+t|e||0|Which song reminds you of your youth?|Quelle chanson te rappelle ta jeunesse ?|Ni iyihe ndirimbo ikwibutsa ubusore bwawe?
+t|e||0|What was the first work you were proud of?|Quel a été le premier travail dont tu as été fier ?|Ni uwuhe murimo wa mbere wishimiye?
+t|e||0|What is a proverb your parents often said?|Quel proverbe tes parents disaient-ils souvent ?|Ni uwuhe mugani ababyeyi bawe bakundaga kuvuga?
+t|e||0|Which season of the year do you love most, and why?|Quelle saison préfères-tu, et pourquoi ?|Ni ikihe gihembwe cy'umwaka ukunda cyane, kandi kubera iki?
+t|e||0|What did you want to become when you were a child?|Que voulais-tu devenir quand tu étais enfant ?|Wifuzaga kuba iki ukiri umwana?
+t|e||0|Who was your best friend at school?|Qui était ton meilleur ami à l'école ?|Ni nde wari inshuti yawe magara ku ishuri?
+t|e||0|What is a tool or object from long ago that you miss?|Quel objet d'autrefois te manque ?|Ni ikihe gikoresho cyo hambere ukumbura?
+t|e||0|What smell takes you back to your childhood home?|Quelle odeur te ramène à la maison de ton enfance ?|Ni uwuhe muhumuro ugusubiza mu rugo rwo mu bwana bwawe?
+t|m||0|What is the best advice an elder ever gave you?|Quel est le meilleur conseil qu'un aîné t'a donné ?|Ni iyihe nama nziza umukuru yigeze akugira?
+t|m||0|How did people celebrate good news when you were young?|Comment fêtait-on les bonnes nouvelles quand tu étais jeune ?|Abantu bizihizaga bate inkuru nziza ukiri muto?
+t|m||0|What is a lesson you learned the hard way?|Quelle leçon as-tu apprise à la dure ?|Ni irihe somo wize bikugoye?
+t|m||0|What did a normal day look like when you were twenty?|À quoi ressemblait une journée normale à tes vingt ans ?|Umunsi usanzwe wari umeze ute ufite imyaka makumyabiri?
+t|m||0|Which person in our family do you think is most like you?|Quelle personne de la famille te ressemble le plus selon toi ?|Ni nde mu muryango wacu ubona ugusa cyane?
+t|m||0|What is something young people today do better than before?|Qu'est-ce que les jeunes font mieux aujourd'hui qu'avant ?|Ni ikihe kintu urubyiruko rw'ubu rukora neza kurusha mbere?
+t|m||0|What story did you love hearing by the fire?|Quelle histoire aimais-tu entendre au coin du feu ?|Ni uwuhe mugani wakundaga kumva ku ziko?
+t|m||0|What made a good neighbour in your time?|Qu'est-ce qui faisait un bon voisin à ton époque ?|Ni iki cyarangaga umuturanyi mwiza mu gihe cyanyu?
+t|m||0|What is one thing you still want to learn?|Quelle chose veux-tu encore apprendre ?|Ni ikihe kintu ukifuza kwiga?
+t|m||0|Which day of your life would you happily live again?|Quel jour de ta vie revivrais-tu avec plaisir ?|Ni uwuhe munsi w'ubuzima bwawe wakwishimira kongera kubaho?
+t|d||0|What do you hope our family remembers about you?|Qu'espères-tu que notre famille retienne de toi ?|Ni iki wifuza ko umuryango wacu uzakwibukaho?
+t|d||0|What was the bravest thing you ever did?|Quelle est la chose la plus courageuse que tu aies faite ?|Ni ikihe kintu cy'ubutwari cyane wigeze ukora?
+t|d||0|What helped you keep hope in hard times?|Qu'est-ce qui t'a aidé à garder espoir dans les moments durs ?|Ni iki cyagufashije gukomeza kugira icyizere mu bihe bikomeye?
+t|d||0|What would you tell your grandchildren about love and respect?|Que dirais-tu à tes petits-enfants sur l'amour et le respect ?|Wabwira iki abuzukuru bawe ku rukundo no kubahana?
+t|d||0|Who do you wish you could thank today?|Qui aimerais-tu pouvoir remercier aujourd'hui ?|Ni nde wifuza gushimira uyu munsi?
+t|d||0|What is a promise you kept that you are proud of?|Quelle promesse tenue te rend fier ?|Ni irihe sezerano wubahirije ukaryishimira?
+t|d||0|What does a good life mean to you now?|Que signifie une bonne vie pour toi aujourd'hui ?|Ubuzima bwiza busobanura iki kuri wowe ubu?
+t|d||0|What did your own parents teach you without words?|Qu'est-ce que tes parents t'ont appris sans paroles ?|Ni iki ababyeyi bawe bakwigishije batavuze?
+t|d||0|What change in the world surprised you the most?|Quel changement dans le monde t'a le plus surpris ?|Ni irihe hinduka mu isi ryagutangaje cyane?
+t|d||0|What blessing do you want to give the youngest person here?|Quelle bénédiction veux-tu donner à la plus jeune personne ici ?|Ni uwuhe mugisha wifuza guha umuto kurusha abandi uri hano?
+d|e||0|Teach us a proverb and what it means.|Apprends-nous un proverbe et son sens.|Twigishe umugani n'icyo usobanura.
+d|e||0|Sing one line of an old song you love.|Chante une ligne d'une vieille chanson que tu aimes.|Ririmba umurongo umwe w'indirimbo ya kera ukunda.
+d|e||0|Show us a dance move from your youth.|Montre-nous un pas de danse de ta jeunesse.|Twereke intambwe y'imbyino yo mu busore bwawe.
+d|e||0|Clap a rhythm and let everyone copy it.|Tape un rythme dans tes mains et laisse tout le monde le copier.|Koma amashyi mu njyana runaka abandi bayigane.
+d|e||0|Imitate the sound of a market from long ago.|Imite les bruits d'un marché d'autrefois.|Igana urusaku rw'isoko rya kera.
+d|e||0|Give the asker a nickname that fits them, kindly.|Donne gentiment un surnom adapté à celui qui demande.|Ha uwakubajije akazina keza kamukwiriye.
+d|m||0|Give the youngest person one piece of advice for school.|Donne un conseil scolaire à la plus jeune personne.|Gira inama imwe umuto kurusha abandi ku bijyanye n'ishuri.
+d|m||0|Act out a job you once did. Others guess it.|Mime un travail que tu as fait. Les autres devinent.|Erekana umurimo wigeze ukora utavuga. Abandi bakeke.
+d|m||0|Teach the group a children's clapping game.|Apprends au groupe un jeu de mains d'enfants.|Igisha itsinda umukino w'abana wo gukoma amashyi.

@@ -1,0 +1,44 @@
+# mode: couples | batch 00: converted from v0.1 (talk-only dares removed)
+# format: type|level|age|touch|en|fr|rw
+t|e||0|What was your first impression of your partner?|Quelle a été ta première impression de ton/ta partenaire ?|Ni iki watekereje ku mukunzi wawe ubwa mbere umubona?
+t|e||0|What is your partner's most adorable habit?|Quelle est l'habitude la plus adorable de ton/ta partenaire ?|Ni iyihe ngeso nziza y'umukunzi wawe ikunyura?
+t|e||0|Where would your dream date be?|Où serait ton rendez-vous de rêve ?|Ni he wifuza ko mwasohokana?
+t|e||0|Which song makes you think of your partner?|Quelle chanson te fait penser à ton/ta partenaire ?|Ni iyihe ndirimbo igutera gutekereza umukunzi wawe?
+t|e||0|What food reminds you of a moment together?|Quel plat te rappelle un moment ensemble ?|Ni ibihe biryo bikwibutsa igihe mwamaranye?
+t|e||0|What nickname would you give your partner today?|Quel surnom donnerais-tu à ton/ta partenaire aujourd'hui ?|Ni irihe zina ry'urukundo wakwita umukunzi wawe uyu munsi?
+t|e||0|What do you love most about how your partner laughs?|Qu'aimes-tu le plus dans le rire de ton/ta partenaire ?|Ni iki ukunda cyane ku buryo umukunzi wawe aseka?
+t|e||0|When did you first know you liked them?|Quand as-tu su que tu l'aimais bien ?|Ni ryari wamenye ko umukunda?
+t|e||0|What small gift would make your partner smile?|Quel petit cadeau ferait sourire ton/ta partenaire ?|Ni iyihe mpano nto yatuma umukunzi wawe amwenyura?
+t|e||0|Who said hello first?|Qui a dit bonjour en premier ?|Ni nde wabanje kuramutsa undi?
+t|m||0|What is one thing your partner does that makes you feel respected?|Qu'est-ce que ton/ta partenaire fait qui te fait te sentir respecté(e) ?|Ni ikihe kintu umukunzi wawe akora gituma wumva wubashywe?
+t|m||0|What is your favourite memory together so far?|Quel est ton souvenir préféré ensemble ?|Ni uruhe rwibutso ukunda cyane mwagiranye?
+t|m||0|What is something new you want to try together?|Quelle nouveauté veux-tu essayer ensemble ?|Ni ikihe kintu gishya wifuza ko mwagerageza hamwe?
+t|m||0|How do you like to be cared for when you are tired?|Comment aimes-tu qu'on prenne soin de toi quand tu es fatigué(e) ?|Ukunda kwitabwaho ute iyo unaniwe?
+t|m||0|What is a value you share with your partner?|Quelle valeur partages-tu avec ton/ta partenaire ?|Ni iyihe ndangagaciro musangiye n'umukunzi wawe?
+t|m||0|What does your partner do better than you?|Qu'est-ce que ton/ta partenaire fait mieux que toi ?|Ni iki umukunzi wawe akurusha gukora?
+t|m||0|What was the moment you felt closest to them?|Quel est le moment où tu t'es senti(e) le plus proche ?|Ni ikihe gihe wumvise umwegereye cyane?
+t|m||0|How do you show love without words?|Comment montres-tu ton amour sans paroles ?|Ugaragaza ute urukundo utavuze?
+t|m||0|What would your families say about you as a couple?|Que diraient vos familles de vous deux ?|Imiryango yanyu yabavugaho iki nk'abakundana?
+t|m||0|What is one promise you want to make for this year?|Quelle promesse veux-tu faire pour cette année ?|Ni irihe sezerano wifuza gutanga muri uyu mwaka?
+t|d||0|What do you need to feel safe in love?|De quoi as-tu besoin pour te sentir en sécurité en amour ?|Ukeneye iki ngo wumve utekanye mu rukundo?
+t|d||0|What fear about love have you not shared yet?|Quelle peur liée à l'amour n'as-tu pas encore partagée ?|Ni ubuhe bwoba bujyanye n'urukundo utarasangiza?
+t|d||0|What does respect (kubaha) look like in your relationship?|À quoi ressemble le respect dans votre relation ?|Kubahana bigaragara bite mu rukundo rwanyu?
+t|d||0|What is something you admire in how your partner treats others?|Qu'admires-tu dans la façon dont ton/ta partenaire traite les autres ?|Ni iki ushima ku buryo umukunzi wawe yitwara ku bandi?
+t|d||0|What dream do you hope to build together?|Quel rêve espères-tu construire ensemble ?|Ni izihe nzozi wifuza ko muzubakira hamwe?
+t|d||0|When did your partner support you when you needed it most?|Quand ton/ta partenaire t'a-t-il/elle soutenu(e) au moment où tu en avais le plus besoin ?|Ni ryari umukunzi wawe yagushyigikiye igihe wari ubikeneye cyane?
+t|d||0|How do you want to handle disagreements together?|Comment voulez-vous gérer vos désaccords ensemble ?|Mwifuza gukemura ute ibyo mutumvikanaho?
+t|d||0|What is one thing you want to thank your partner for today?|Pour quoi veux-tu remercier ton/ta partenaire aujourd'hui ?|Ni iki wifuza gushimira umukunzi wawe uyu munsi?
+t|d||0|What did love look like in the home you grew up in?|À quoi ressemblait l'amour dans la maison de ton enfance ?|Urukundo rwari rumeze rute mu rugo wakuriyemo?
+t|d||0|What do you want your partner to never doubt?|De quoi veux-tu que ton/ta partenaire ne doute jamais ?|Ni iki wifuza ko umukunzi wawe atazigera ashidikanyaho?
+d|e||0|Look into your partner's eyes for 20 seconds without laughing.|Regarde ton/ta partenaire dans les yeux 20 secondes sans rire.|Reba umukunzi wawe mu maso amasegonda 20 udasetse.
+d|e||0|Make a heart shape with your hands for your partner.|Fais un cœur avec tes mains pour ton/ta partenaire.|Kora ishusho y'umutima n'amaboko yawe ugenera umukunzi wawe.
+d|e||0|Sing one line of a love song to your partner.|Chante une ligne d'une chanson d'amour à ton/ta partenaire.|Ririmbira umukunzi wawe umurongo umwe w'indirimbo y'urukundo.
+d|e||0|Do your best impression of your partner when they are hungry.|Imite ton/ta partenaire quand il/elle a faim.|Igana umukunzi wawe iyo ashonje.
+d|e||0|Write your partner's name in the air with your finger.|Écris le nom de ton/ta partenaire dans l'air avec ton doigt.|Andika izina ry'umukunzi wawe mu kirere ukoresheje urutoki.
+d|e||0|Give your partner a sweet nickname and explain it.|Donne un surnom tendre à ton/ta partenaire et explique-le.|Ha umukunzi wawe izina ry'urukundo usobanure impamvu.
+d|m||0|Recreate the moment you met, in words, for the group.|Raconte au groupe le moment de votre rencontre.|Sobanurira itsinda uko mwahuye bwa mbere.
+d|m||0|Write a four-line poem for your partner on the spot.|Écris un poème de quatre lignes pour ton/ta partenaire.|Andikira umukunzi wawe igisigo cy'imirongo ine ubu ngubu.
+d|m||0|Plan your next date out loud in one minute.|Planifie votre prochain rendez-vous à voix haute en une minute.|Mu munota umwe, tegura mu ijwi riranguruye uko muzasohokana ubutaha.
+d|m||0|Act out how your partner looks when they are happy.|Mime ton/ta partenaire quand il/elle est heureux/se.|Erekana uko umukunzi wawe asa iyo yishimye.
+d|d||0|Make a promise to your partner in front of the group.|Fais une promesse à ton/ta partenaire devant le groupe.|Ha umukunzi wawe isezerano imbere y'itsinda.
+d|d||0|Look at your partner and say three things you hope for them.|Regarde ton/ta partenaire et dis trois choses que tu lui souhaites.|Reba umukunzi wawe umubwire ibintu bitatu umwifuriza.

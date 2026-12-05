@@ -1,0 +1,3 @@
+# Cards approved by a native Kinyarwanda speaker.
+# One per line: card_id|reviewer|YYYY-MM-DD
+# Added by scripts/apply-review.ts. Cards not listed have needs_review=true.

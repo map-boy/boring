@@ -2,7 +2,7 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { Ctx } from './context';
 import { makeT } from '../i18n';
-import { loadNames, loadSettings, saveNames, saveSettings, type Settings as S } from '../platform/storage';
+import { howToSeen, loadNames, loadSettings, markHowToSeen, saveNames, saveSettings, type Settings as S } from '../platform/storage';
 import type { Card, Player, RoomOptions } from '../engine';
 import cardsData from '../data/cards.json';
 import { Home } from './screens/Home';
@@ -13,9 +13,10 @@ import { Game } from './screens/Game';
 import { End } from './screens/End';
 import { Settings } from './screens/Settings';
 import { Install } from './screens/Install';
+import { HowTo } from './screens/HowTo';
 
 const CARDS = cardsData as unknown as Card[];
-type Screen = 'home' | 'players' | 'room' | 'contract' | 'game' | 'end' | 'settings' | 'install';
+type Screen = 'home' | 'howto' | 'players' | 'room' | 'contract' | 'game' | 'end' | 'settings' | 'install';
 
 export function App() {
   const [settings, setSettingsState] = useState<S>(loadSettings);
@@ -49,7 +50,8 @@ export function App() {
   useEffect(() => {
     document.documentElement.lang = settings.lang;
     document.documentElement.classList.toggle('reduce-motion', settings.reduceMotion);
-  }, [settings.lang, settings.reduceMotion]);
+    document.documentElement.classList.toggle('large-text', settings.largeText);
+  }, [settings.lang, settings.reduceMotion, settings.largeText]);
 
   // Move focus to the new screen's heading for screen-reader users.
   useEffect(() => {
@@ -61,7 +63,21 @@ export function App() {
   return (
     <Ctx.Provider value={ctx}>
       {screen === 'home' && (
-        <Home onPlay={() => setScreen('players')} onSettings={() => setScreen('settings')} onInstall={() => setScreen('install')} />
+        <Home
+          onPlay={() => setScreen(howToSeen() ? 'players' : 'howto')}
+          onHowTo={() => setScreen('howto')}
+          onSettings={() => setScreen('settings')}
+          onInstall={() => setScreen('install')}
+        />
+      )}
+      {screen === 'howto' && (
+        <HowTo
+          onDone={() => {
+            const first = !howToSeen();
+            markHowToSeen();
+            setScreen(first ? 'players' : 'home');
+          }}
+        />
       )}
       {screen === 'players' && (
         <Players players={players} setPlayers={setPlayers} onBack={() => setScreen('home')} onNext={() => setScreen('room')} />

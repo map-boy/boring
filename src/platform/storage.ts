@@ -8,7 +8,7 @@ export interface Settings {
   sound: boolean;
   vibration: boolean;
   twoPlayerAutoReverse: boolean;
-  timerSeconds: 0 | 30 | 60;
+  largeText: boolean;
   roundsPerLevel: number;
   reduceMotion: boolean;
   keepAwake: boolean;
@@ -16,6 +16,10 @@ export interface Settings {
 
 const KEY = 'boring.settings.v1';
 const NAMES_KEY = 'boring.players.v1';
+const SEEN_KEY = 'boring.seen.v1';
+const HOWTO_KEY = 'boring.howto.v1';
+/** Enough for the whole deck; oldest ids drop first. */
+export const SEEN_CAP = 6000;
 
 export function defaultSettings(): Settings {
   const prefersReduced =
@@ -25,7 +29,7 @@ export function defaultSettings(): Settings {
     sound: false, // public places: silent by default
     vibration: true,
     twoPlayerAutoReverse: true,
-    timerSeconds: 0,
+    largeText: false,
     roundsPerLevel: 5,
     reduceMotion: prefersReduced,
     keepAwake: true,
@@ -64,6 +68,48 @@ export function loadNames(): string[] {
 export function saveNames(names: string[]): void {
   try {
     localStorage.setItem(NAMES_KEY, JSON.stringify(names));
+  } catch {
+    /* ignore */
+  }
+}
+
+/** Card ids already shown on this phone, oldest first. Lets long play avoid repeats across sessions. */
+export function loadSeen(): string[] {
+  try {
+    const v = JSON.parse(localStorage.getItem(SEEN_KEY) ?? '[]');
+    return Array.isArray(v) ? v.filter((x) => typeof x === 'string') : [];
+  } catch {
+    return [];
+  }
+}
+
+export function saveSeen(ids: readonly string[]): void {
+  try {
+    localStorage.setItem(SEEN_KEY, JSON.stringify(ids.slice(-SEEN_CAP)));
+  } catch {
+    /* ignore */
+  }
+}
+
+export function clearSeen(): void {
+  try {
+    localStorage.removeItem(SEEN_KEY);
+  } catch {
+    /* ignore */
+  }
+}
+
+export function howToSeen(): boolean {
+  try {
+    return localStorage.getItem(HOWTO_KEY) === '1';
+  } catch {
+    return true;
+  }
+}
+
+export function markHowToSeen(): void {
+  try {
+    localStorage.setItem(HOWTO_KEY, '1');
   } catch {
     /* ignore */
   }

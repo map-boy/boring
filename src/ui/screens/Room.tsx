@@ -23,14 +23,15 @@ interface Props {
 
 export function Room({ room, setRoom, onBack, onNext }: Props) {
   const { t } = useApp();
-  const [gate, setGate] = useState(false);
+  /** Which mode the 18+ gate unlocks: spicy, or the couples close tier. */
+  const [gate, setGate] = useState<null | 'spicy_18_plus' | 'couples'>(null);
   const [agree, setAgree] = useState(false);
   const protectedRoom = room.kidsPresent || room.eldersPresent;
 
   const choose = (mode: RoomMode) => {
     if (mode === 'spicy_18_plus' && !room.adultsConfirmed) {
       setAgree(false);
-      setGate(true);
+      setGate('spicy_18_plus');
       return;
     }
     setRoom({ ...room, mode });
@@ -85,13 +86,31 @@ export function Room({ room, setRoom, onBack, onNext }: Props) {
           );
         })}
       </div>
+      {room.mode === 'couples' && (
+        <label className="switch tier">
+          <input
+            type="checkbox"
+            checked={room.adultsConfirmed}
+            onChange={(e) => {
+              if (e.target.checked) {
+                setAgree(false);
+                setGate('couples');
+              } else setRoom({ ...room, adultsConfirmed: false });
+            }}
+          />
+          <span>
+            <strong>{t('room.close')}</strong>
+            <small className="muted"> — {t('room.close.d')}</small>
+          </span>
+        </label>
+      )}
       <div className="spacer" />
       <button type="button" className="btn primary big" disabled={roomBlockReason(room) !== null} onClick={onNext}>
         {t('room.continue')} →
       </button>
 
       {gate && (
-        <Modal title={t('gate.title')} onClose={() => setGate(false)}>
+        <Modal title={t('gate.title')} onClose={() => setGate(null)}>
           <p>{t('gate.body')}</p>
           <p className="muted small">{t('gate.honest')}</p>
           <label className="check">
@@ -99,7 +118,7 @@ export function Room({ room, setRoom, onBack, onNext }: Props) {
             <span>{t('gate.check')}</span>
           </label>
           <div className="row">
-            <button type="button" className="btn ghost" onClick={() => setGate(false)}>
+            <button type="button" className="btn ghost" onClick={() => setGate(null)}>
               {t('common.cancel')}
             </button>
             <button
@@ -107,11 +126,11 @@ export function Room({ room, setRoom, onBack, onNext }: Props) {
               className="btn primary"
               disabled={!agree}
               onClick={() => {
-                setRoom({ ...room, mode: 'spicy_18_plus', adultsConfirmed: true });
-                setGate(false);
+                setRoom({ ...room, mode: gate, adultsConfirmed: true });
+                setGate(null);
               }}
             >
-              {t('gate.confirm')}
+              {gate === 'couples' ? t('gate.confirm.close') : t('gate.confirm')}
             </button>
           </div>
         </Modal>

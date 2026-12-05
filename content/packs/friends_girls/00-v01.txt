@@ -1,0 +1,47 @@
+# mode: friends_girls | batch 00: converted from v0.1 (talk-only dares removed)
+# format: type|level|age|touch|en|fr|rw
+t|e|a|0|What is your comfort meal after a long day?|Quel est ton plat réconfort après une longue journée ?|Ni ibihe biryo bikuruhura nyuma y'umunsi muremure?
+t|e|a|0|Which song would be the soundtrack of your life?|Quelle chanson serait la bande-son de ta vie ?|Ni iyihe ndirimbo yaba indirimbo y'ubuzima bwawe?
+t|e||0|Which friend here would win a talent show, and with what?|Quelle amie ici gagnerait un concours de talents, et avec quoi ?|Ni iyihe nshuti hano yatsinda irushanwa ry'impano, kandi ikoresheje iki?
+t|e|a|0|What is the best gift you ever received?|Quel est le plus beau cadeau que tu aies reçu ?|Ni iyihe mpano nziza kurusha izindi wigeze uhabwa?
+t|e||0|What is the funniest thing that happened to you at school?|Quelle est la chose la plus drôle qui t'est arrivée à l'école ?|Ni ikihe kintu gisekeje kurusha ibindi cyakubayeho ku ishuri?
+t|e|a|0|If you had a free day in Kigali, how would you spend it?|Si tu avais une journée libre à Kigali, que ferais-tu ?|Uramutse ubonye umunsi w'ikiruhuko i Kigali, wawukoresha ute?
+t|e||0|Which friend here gives the best advice?|Quelle amie ici donne les meilleurs conseils ?|Ni iyihe nshuti hano itanga inama nziza kurusha izindi?
+t|e|a|0|What hobby would you start if you had time?|Quel loisir commencerais-tu si tu avais le temps ?|Ni ikihe kintu cyo kwidagadura watangira uramutse ubonye umwanya?
+t|e||0|What is a trend you loved that you now find funny?|Quelle mode as-tu adorée qui te fait rire aujourd'hui ?|Ni iyihe moderi wakundaga ubu igusetsa?
+t|e|a|0|What is your favourite way to relax?|Quelle est ta façon préférée de te détendre ?|Ni ubuhe buryo ukunda bwo kuruhuka?
+t|m||0|Who is a woman you admire, and why? (no famous names)|Quelle femme admires-tu, et pourquoi ? (pas de célébrités)|Ni uwuhe mugore ufatiraho urugero, kandi kubera iki? (atari icyamamare)
+t|m||0|What is something you want to stop apologising for?|Pour quoi veux-tu arrêter de t'excuser ?|Ni ikihe kintu wifuza kureka gusabira imbabazi?
+t|m||0|What did your mother or a mother figure teach you?|Qu'est-ce que ta mère ou une figure maternelle t'a appris ?|Ni iki nyoko cyangwa umuntu wakubereye nka nyoko yakwigishije?
+t|m||0|When did a friend here make you feel safe?|Quand une amie ici t'a-t-elle fait te sentir en sécurité ?|Ni ryari inshuti iri hano yatumye wumva utekanye?
+t|m||0|What is a goal that scares you a little?|Quel objectif te fait un peu peur ?|Ni iyihe ntego igutera ubwoba buke?
+t|m||0|What do you think people misunderstand about you?|Sur quoi les gens se trompent-ils à ton sujet ?|Ni iki ubona abantu batakumva neza?
+t|m||0|What is one boundary you are learning to keep?|Quelle limite apprends-tu à garder ?|Ni uwuhe murongo urimo kwiga kudarenga?
+t|m||0|Which friend here would you travel the world with?|Avec quelle amie ici ferais-tu le tour du monde ?|Ni iyihe nshuti hano wazenguruka isi hamwe na yo?
+t|m||0|What is a compliment you find hard to accept?|Quel compliment as-tu du mal à accepter ?|Ni iyihe shimwe bikugora kwakira?
+t|m||0|What would you do if you were not afraid?|Que ferais-tu si tu n'avais pas peur ?|Wakora iki uramutse udatinya?
+t|d||0|What is something you need more of from your friends?|De quoi as-tu besoin davantage de la part de tes amies ?|Ni iki ukeneye kurushaho ku nshuti zawe?
+t|d||0|Which moment this year made you proudest to be you?|Quel moment de cette année t'a rendue la plus fière d'être toi ?|Ni ikihe gihe cy'uyu mwaka cyatumye wishimira cyane kuba uri wowe?
+t|d||0|What is a worry you have not said out loud?|Quelle inquiétude n'as-tu jamais dite à voix haute ?|Ni ikihe kintu kiguhangayikishije utarigeze uvuga?
+t|d||0|What kind of woman do you want to become?|Quel genre de femme veux-tu devenir ?|Ni umugore umeze ute wifuza kuba?
+t|d||0|What do you love about the asker that they might not know?|Qu'aimes-tu chez celle qui demande qu'elle ignore peut-être ?|Ni iki ukunda ku wakubajije ashobora kuba atazi?
+t|d||0|What is a hard moment that made you stronger?|Quel moment dur t'a rendue plus forte ?|Ni ikihe gihe kigoye cyagukomeje?
+t|d||0|What do you wish you had known at thirteen?|Qu'aurais-tu aimé savoir à treize ans ?|Ni iki wifuza ko wari kuba uzi ufite imyaka cumi n'itatu?
+t|d||0|Which friendship taught you the most?|Quelle amitié t'a le plus appris ?|Ni ubuhe bucuti bwakwigishije byinshi?
+t|d||0|How do you want to be supported when you are sad?|Comment veux-tu être soutenue quand tu es triste ?|Wifuza gushyigikirwa ute iyo ubabaye?
+t|d||0|What is one dream you are ready to work for now?|Quel rêve es-tu prête à poursuivre maintenant ?|Ni izihe nzozi witeguye guharanira ubu?
+d|e|a|0|Give your best red-carpet walk across the room.|Fais ta meilleure entrée sur tapis rouge.|Genda nk'uri ku itapi itukura mu birori bikomeye.
+d|e|a|0|Sing the chorus of a song everyone knows.|Chante le refrain d'une chanson que tout le monde connaît.|Ririmba inyikirizo y'indirimbo buri wese azi.
+d|e||0|Do an impression of a friend here. They must guess it is them.|Imite une amie ici. Elle doit deviner que c'est elle.|Igana inshuti iri hano. Igomba kumenya ko ari yo.
+d|e|a|0|Present the weather forecast for tomorrow, dramatically.|Présente la météo de demain de façon dramatique.|Tanga iteganyagihe ry'ejo mu buryo bukabije.
+d|e||0|Show the last photo you took, or take a Safe Stop.|Montre ta dernière photo, ou prends un Stop.|Erekana ifoto uheruka gufata, cyangwa ukoreshe Hagarara.
+d|e|a|0|Teach the group a dance step in 30 seconds.|Apprends un pas de danse au groupe en 30 secondes.|Igisha itsinda intambwe y'imbyino mu masegonda 30.
+d|e|a|0|Speak only in questions until your next turn.|Ne parle qu'en questions jusqu'à ton prochain tour.|Vuga ukoresheje ibibazo gusa kugeza igihe uzongera gukina.
+d|e||0|Give a TED-style talk on why your favourite snack is the best.|Fais une conférence sur pourquoi ton en-cas préféré est le meilleur.|Tanga ikiganiro cyerekana impamvu ibiryo byoroheje ukunda ari byo byiza kurusha ibindi.
+d|e|a|0|Pretend you are selling avocados at the market.|Fais semblant de vendre des avocats au marché.|Igana umucuruzi w'avoka ku isoko.
+d|e|a|0|Do a slow-motion laugh.|Fais un rire au ralenti.|Seka gahoro cyane nk'aho filime yagabanyijwe umuvuduko.
+d|m||0|Recreate a dramatic movie scene with the asker, using only words.|Rejoue une scène de film dramatique avec celle qui demande, avec des mots seulement.|Mwe n'uwakubajije, mwigane agace ka filime gakomeye mukoresheje amagambo gusa.
+d|m||0|Plan the perfect girls' day out for this group in one minute.|Planifie en une minute la sortie parfaite pour ce groupe.|Mu munota umwe, tegura umunsi mwiza wo gusohokana kw'iri tsinda.
+d|m||0|Act out your morning routine in fast-forward.|Mime ta routine du matin en accéléré.|Erekana ibyo ukora mu gitondo mu muvuduko wihuse.
+d|m||0|Make up a short song about the asker.|Invente une petite chanson sur celle qui demande.|Hangira uwakubajije indirimbo ngufi.
+d|d||0|Give the asker an honest, kind piece of advice.|Donne à celle qui demande un conseil honnête et gentil.|Gira uwakubajije inama y'ukuri irimo ineza.

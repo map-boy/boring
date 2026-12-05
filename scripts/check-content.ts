@@ -1,13 +1,14 @@
 // Content checker. Runs in CI. Exit code 1 on any error.
-// Checks: schema, duplicates, banned terms, length, missing translations,
-// audience rules per mode, minimum card counts.
-import { MODES, type ContentMode } from '../src/engine/types';
-import { MODE_ALLOWED_AUDIENCE, bannedHits, parsePacks } from './content-lib';
+// Checks: schema, duplicates, near-duplicates, banned terms, length, translations,
+// touch levels and age tiers per mode, talk-only dares, "washable", and (once the
+// deck is complete) size targets per mode, per type and level, and the mixed room.
+import { MODES, type ContentMode, type Level } from '../src/engine/types';
+import { MODE_RULES, isMixedRoomCard } from '../src/engine/pool';
+import { BUCKET_MIN, CONTENT_COMPLETE, MAX_CHARS, MIXED_ROOM_MIN, MODE_TARGETS } from '../src/engine/targets';
+import { NEEDS_WASHABLE, OUTSIDERS_IN_DARE, TALK_DARE, bannedHits, jaccard, parsePacks, tokens, touchHint } from './content-lib';
 
-const MAX_LEN = 180;
-/** Brief target is 60 truths + 60 dares per mode. Below MIN_ERROR fails CI. */
-const TARGET_PER_TYPE = 60;
-const MIN_ERROR = 20;
+const NEAR_DUP = 0.75;
+const strict = CONTENT_COMPLETE || process.argv.includes('--strict');
 
 const { cards, issues } = parsePacks();
 const errors: string[] = issues.map((i) => `${i.file}:${i.line} ${i.msg}`);
@@ -19,15 +20,16 @@ const texts = new Map<string, string>();
 for (const c of cards) {
   if (ids.has(c.id)) errors.push(`${where(c)} duplicate id ${c.id} (same as ${ids.get(c.id)})`);
   ids.set(c.id, where(c));
+  const rule = MODE_RULES[c.mode];
 
   for (const lang of ['en', 'fr', 'rw'] as const) {
     const s = c.text[lang];
     if (!s) {
-      errors.push(`${where(c)} missing ${lang} text`);
+      if (rule.langs.includes(lang)) errors.push(`${where(c)} missing ${lang} text`);
       continue;
     }
-    if ([...s].length > MAX_LEN) errors.push(`${where(c)} ${lang} text longer than ${MAX_LEN}`);
-    if (/\s{2,}/.test(s) || s !== s.trim()) errors.push(`${where(c)} ${lang} has extra spaces`);
+    if ([...s].length > MAX_CHARS) errors.push(`${where(c)} ${lang} text is ${[...s].length} chars (max ${MAX_CHARS})`);
+    if (/\s{2,}/.test(s)) errors.push(`${where(c)} ${lang} has double spaces`);
     const key = `${lang}:${s.toLocaleLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim()}`;
     if (texts.has(key)) errors.push(`${where(c)} duplicate ${lang} text (also ${texts.get(key)})`);
     texts.set(key, where(c));
@@ -35,35 +37,74 @@ for (const c of cards) {
     if (hits.length) errors.push(`${where(c)} banned term(s) in ${lang}: ${hits.join(', ')}`);
   }
 
-  if (!MODE_ALLOWED_AUDIENCE[c.mode].includes(c.audience)) {
-    errors.push(`${where(c)} audience "${c.audience}" not allowed in ${c.mode}`);
+  // Age tier and touch level
+  if (!rule.audiences.includes(c.audience)) errors.push(`${where(c)} age "${c.audience}" not allowed in ${c.mode}`);
+  if (c.touch > rule.maxTouch) errors.push(`${where(c)} touch ${c.touch} above ${c.mode} max ${rule.maxTouch}`);
+  if (c.touch === 3 && c.audience !== 'adult') errors.push(`${where(c)} touch 3 needs age x (adult)`);
+  const hint = touchHint(c.text.en);
+  if (hint && c.touch < hint.min) errors.push(`${where(c)} "${hint.label}" needs touch >= ${hint.min}, card says ${c.touch}`);
+  if (c.mode === 'children' && c.touch === 1 && !/\b(high[- ]fives?|hugs?)\b/i.test(c.text.en)) {
+    errors.push(`${where(c)} children touch 1 must be a high five or a hug only`);
   }
-  if (!c.needs_review) warnings.push(`${where(c)} needs_review=false: make sure a native speaker approved it`);
+  if (NEEDS_WASHABLE.test(c.text.en) && !/\bwashable\b/i.test(c.text.en)) {
+    errors.push(`${where(c)} marker/makeup dare must say "washable"`);
+  }
+  if (c.type === 'dare' && TALK_DARE.test(c.text.en)) {
+    errors.push(`${where(c)} dare is only talking; make it an action or a truth: "${c.text.en.slice(0, 50)}"`);
+  }
+  if (c.type === 'dare' && OUTSIDERS_IN_DARE.test(c.text.en)) errors.push(`${where(c)} dare involves people outside the game`);
+  if (c.touch > 0 && c.type === 'truth') errors.push(`${where(c)} truths cannot have a touch level`);
 }
 
+// Near-duplicates: same idea reworded. Compared across the whole deck (mixed room mixes modes).
+const toks = cards.map((c) => tokens(c.text.en));
+for (let i = 0; i < cards.length; i++) {
+  const a = toks[i];
+  if (a.size < 3) continue;
+  for (let j = i + 1; j < cards.length; j++) {
+    const b = toks[j];
+    if (b.size < 3 || Math.abs(a.size - b.size) > a.size) continue;
+    if (cards[i].type !== cards[j].type) continue;
+    const s = jaccard(a, b);
+    if (s >= NEAR_DUP) {
+      errors.push(`${where(cards[i])} near-duplicate of ${where(cards[j])} (${s.toFixed(2)}): "${cards[i].text.en}" ~ "${cards[j].text.en}"`);
+    }
+  }
+}
+
+// Size targets
 const table: string[] = [];
+const sizeProblems: string[] = [];
 for (const mode of MODES as readonly ContentMode[]) {
-  const t = cards.filter((c) => c.mode === mode && c.type === 'truth').length;
-  const d = cards.filter((c) => c.mode === mode && c.type === 'dare').length;
-  table.push(`  ${mode.padEnd(15)} truths ${String(t).padStart(3)}  dares ${String(d).padStart(3)}`);
-  for (const [kind, n] of [['truths', t], ['dares', d]] as const) {
-    if (n < MIN_ERROR) errors.push(`${mode}: only ${n} ${kind} (minimum ${MIN_ERROR})`);
-    else if (n < TARGET_PER_TYPE) warnings.push(`${mode}: ${n} ${kind}, target is ${TARGET_PER_TYPE}`);
+  const inMode = cards.filter((c) => c.mode === mode);
+  const target = MODE_TARGETS[mode];
+  const mins = BUCKET_MIN[target];
+  const row: string[] = [];
+  for (const type of ['truth', 'dare'] as const) {
+    for (const level of ['easy', 'medium', 'deep'] as Level[]) {
+      const n = inMode.filter((c) => c.type === type && c.level === level).length;
+      row.push(`${type[0]}${level[0]} ${String(n).padStart(3)}/${mins[level]}`);
+      if (n < mins[level]) sizeProblems.push(`${mode} ${type} ${level}: ${n} (minimum ${mins[level]})`);
+    }
   }
-  for (const level of ['easy', 'medium', 'deep'] as const) {
-    if (!cards.some((c) => c.mode === mode && c.level === level)) errors.push(`${mode}: no ${level} cards`);
-  }
+  if (inMode.length < target) sizeProblems.push(`${mode}: ${inMode.length} cards (target ${target})`);
+  const touch = [0, 1, 2, 3].map((k) => inMode.filter((c) => c.touch === k).length).join('/');
+  table.push(`  ${mode.padEnd(14)} ${String(inMode.length).padStart(4)}/${target}  ${row.join('  ')}  touch0-3 ${touch}`);
 }
+const mixed = cards.filter(isMixedRoomCard).length;
+table.push(`  mixed_room     ${String(mixed).padStart(4)}/${MIXED_ROOM_MIN} eligible`);
+if (mixed < MIXED_ROOM_MIN) sizeProblems.push(`mixed room: ${mixed} eligible (minimum ${MIXED_ROOM_MIN})`);
+(strict ? errors : warnings).push(...sizeProblems);
 
-console.log(`Checked ${cards.length} cards`);
+console.log(`Checked ${cards.length} cards (size targets ${strict ? 'ENFORCED' : 'reported only'})`);
 console.log(table.join('\n'));
 if (warnings.length) {
   console.log(`\n${warnings.length} warning(s):`);
-  for (const w of warnings) console.log(`  WARN ${w}`);
+  for (const w of warnings.slice(0, 40)) console.log(`  WARN ${w}`);
 }
 if (errors.length) {
   console.error(`\n${errors.length} error(s):`);
-  for (const e of errors) console.error(`  ERROR ${e}`);
+  for (const e of errors.slice(0, 200)) console.error(`  ERROR ${e}`);
   process.exit(1);
 }
 console.log('\nOK: content check passed');

@@ -2,12 +2,15 @@ import { useApp } from '../context';
 import { LANG_LABELS } from '../../i18n';
 import { LANGS } from '../../engine';
 import { canVibrate } from '../../platform/feedback';
+import { clearSeen } from '../../platform/storage';
+import { useState } from 'react';
 
-export const APP_VERSION = '0.1.0';
+export const APP_VERSION = '0.2.0';
 
 export function Settings({ onBack }: { onBack: () => void }) {
   const { t, settings: s, setSettings } = useApp();
   const vib = canVibrate();
+  const [cleared, setCleared] = useState(false);
 
   return (
     <main className="screen">
@@ -62,16 +65,9 @@ export function Settings({ onBack }: { onBack: () => void }) {
         <span>{t('settings.awake')}</span>
       </label>
 
-      <label className="field">
-        <span>{t('settings.timer')}</span>
-        <select
-          value={s.timerSeconds}
-          onChange={(e) => setSettings({ timerSeconds: Number(e.target.value) as 0 | 30 | 60 })}
-        >
-          <option value={0}>{t('settings.timer.off')}</option>
-          <option value={30}>30 s</option>
-          <option value={60}>60 s</option>
-        </select>
+      <label className="switch">
+        <input type="checkbox" checked={s.largeText} onChange={(e) => setSettings({ largeText: e.target.checked })} />
+        <span>{t('settings.large')}</span>
       </label>
       <label className="field">
         <span>{t('settings.levels')}</span>
@@ -83,6 +79,20 @@ export function Settings({ onBack }: { onBack: () => void }) {
           ))}
         </select>
       </label>
+
+      <button
+        type="button"
+        className="btn ghost"
+        onClick={() => {
+          clearSeen();
+          setCleared(true);
+        }}
+      >
+        {t('settings.forget')}
+      </button>
+      <p className="muted small" role="status">
+        {cleared ? t('settings.forget.done') : t('settings.forget.d')}
+      </p>
 
       <section className="about">
         <h2>{t('settings.about')}</h2>
