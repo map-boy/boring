@@ -1,0 +1,153 @@
+# mode: shy_people | batch 02 | deep truths, easy dares
+# format: type|level|age|touch|en|fr|rw
+t|d||0|What is something you wish you had the courage to do?|Qu'aimerais-tu avoir le courage de faire ?|Ni iki wifuza kugira ubutwari bwo gukora?
+t|d||0|When did you feel most alone, and what helped?|Quand t'es-tu senti le plus seul, et qu'est-ce qui t'a aidé ?|Ni ryari wumvise uri wenyine cyane, kandi ni iki cyagufashije?
+t|d||0|What is something people misunderstand about you at first?|Qu'est-ce que les gens comprennent mal chez toi au début ?|Ni iki abantu bakwibeshyaho bwa mbere bakubona?
+t|d||0|Who is the one person you can always be yourself with?|Avec qui peux-tu toujours être toi-même ?|Ni nde muntu umwe ushobora guhora uri wowe nyakuri imbere ye?
+t|d||0|What is a dream you have never said out loud?|Quel rêve n'as-tu jamais dit à voix haute ?|Ni izihe nzozi utarigeze uvuga mu ijwi riranguruye?
+t|d||0|What do you need from friends when you are having a bad day?|De quoi as-tu besoin de tes amis quand ça va mal ?|Ukenera iki ku nshuti zawe iyo ufite umunsi mubi?
+t|d||0|What is a fear you would like to beat this year?|Quelle peur aimerais-tu vaincre cette année ?|Ni ubuhe bwoba wifuza gutsinda uyu mwaka?
+t|d||0|What part of your life are you most grateful for right now?|Pour quelle partie de ta vie es-tu le plus reconnaissant en ce moment ?|Ni ikihe gice cy'ubuzima bwawe ushimira cyane ubu?
+t|d||0|What does being brave mean to you?|Que signifie être courageux pour toi ?|Kugira ubutwari bisobanura iki kuri wowe?
+t|d||0|When did someone believe in you before you believed in yourself?|Quand quelqu'un a-t-il cru en toi avant toi ?|Ni ryari umuntu yakwizeye mbere y'uko wiyizera?
+t|d||0|What is a moment you wish you could live again?|Quel moment aimerais-tu revivre ?|Ni ikihe gihe wifuza kongera kubamo?
+t|d||0|What is a promise you made to yourself?|Quelle promesse t'es-tu faite ?|Ni irihe sezerano wihaye?
+t|d||0|What makes you trust someone?|Qu'est-ce qui te fait faire confiance à quelqu'un ?|Ni iki gituma wizera umuntu?
+t|d||0|What do you do to take care of yourself when you are tired?|Que fais-tu pour prendre soin de toi quand tu es fatigué ?|Ukora iki ngo wiyiteho iyo unaniwe?
+t|d||0|What is a goal that matters to you more than people think?|Quel objectif compte plus pour toi que les gens ne le pensent ?|Ni iyihe ntego ifite agaciro kuri wowe kurusha uko abantu babitekereza?
+t|d||0|What was the hardest thing you said sorry for?|Pour quoi a-t-il été le plus dur de t'excuser ?|Ni iki cyakugoye kurusha ibindi gusabira imbabazi?
+t|d||0|What kind of person do you want to become in five years?|Quel genre de personne veux-tu devenir dans cinq ans ?|Ni umuntu umeze ute wifuza kuba mu myaka itanu?
+t|d||0|What is something that still hurts a little when you think about it?|Qu'est-ce qui fait encore un peu mal quand tu y penses ?|Ni iki kigikubabaza buhoro iyo ugitekereje?
+t|d||0|Who would you like to reconnect with?|Avec qui aimerais-tu reprendre contact ?|Ni nde wifuza kongera kuvugana na we?
+t|d||0|What makes a friendship last, in your opinion?|Qu'est-ce qui fait durer une amitié selon toi ?|Ubona ari iki gituma ubucuti burama?
+t|d||0|When did you feel proud of someone in your family?|Quand as-tu été fier de quelqu'un de ta famille ?|Ni ryari watewe ishema n'umuntu wo mu muryango wawe?
+t|d||0|What is something you learned about yourself recently?|Qu'as-tu appris sur toi récemment ?|Ni iki wamenye kuri wowe vuba aha?
+t|d||0|What helps you speak up when you feel shy?|Qu'est-ce qui t'aide à parler quand tu te sens timide ?|Ni iki kigufasha kuvuga iyo wumva ufite isoni?
+t|d||0|What is a moment when you felt truly seen?|Quel est un moment où tu t'es senti vraiment vu ?|Ni ikihe gihe wumvise ubonwa by'ukuri?
+t|d||0|What would you tell someone who feels they do not fit in?|Que dirais-tu à quelqu'un qui pense ne pas avoir sa place ?|Wabwira iki umuntu wumva atisanga mu bandi?
+t|d||0|What is something you forgive yourself for?|Que te pardonnes-tu ?|Ni iki wibabarira?
+t|d||0|What do you hope people feel after talking with you?|Qu'espères-tu que les gens ressentent après t'avoir parlé ?|Ni iki wifuza ko abantu bumva nyuma yo kuganira nawe?
+t|d||0|Who in your life deserves a thank-you they never got?|Qui dans ta vie mérite un merci jamais reçu ?|Ni nde mu buzima bwawe ukwiye gushimirwa atarigeze ashimirwa?
+t|d||0|What is the best lesson a hard time taught you?|Quelle est la meilleure leçon d'un moment difficile ?|Ni irihe somo ryiza kurusha ayandi ibihe bikomeye byakwigishije?
+t|d||0|What makes you feel calm when everything is loud?|Qu'est-ce qui te calme quand tout est bruyant ?|Ni iki gituma utuza iyo ibintu byose bisakuza?
+t|d||0|What is a quality you admire in the asker?|Quelle qualité admires-tu chez celui qui demande ?|Ni iyihe mico ushimira ku wakubajije?
+t|d||0|What would you do differently if you could restart this year?|Que ferais-tu autrement si tu pouvais recommencer cette année ?|Wakora iki mu buryo butandukanye uramutse wongeye gutangira uyu mwaka?
+t|d||0|What is the kindest thing you have done that nobody knows about?|Quelle est ta plus grande gentillesse que personne ne connaît ?|Ni ikihe gikorwa cyiza kurusha ibindi wakoze ntawe ubizi?
+t|d||0|What does home feel like to you?|Quelle sensation te donne « chez toi » ?|Mu rugo wumva hameze hate?
+t|d||0|When did you last step out of your comfort zone?|Quand es-tu sorti de ta zone de confort pour la dernière fois ?|Ni ryari uheruka kuva mu byo umenyereye?
+t|d||0|What do you wish more people knew about you?|Qu'aimerais-tu que plus de gens sachent sur toi ?|Ni iki wifuza ko abantu benshi bakumenyaho?
+t|d||0|What is something you are still healing from?|De quoi guéris-tu encore ?|Ni iki ukirimo gukira?
+t|d||0|What is the best thing about being you?|Quelle est la meilleure chose d'être toi ?|Ni ikihe kintu cyiza kurusha ibindi mu kuba uri wowe?
+t|d||0|What do you value most in a friend?|Que valorises-tu le plus chez un ami ?|Ni iki uha agaciro kurusha ibindi ku nshuti?
+t|d||0|When did you realise you had grown up?|Quand as-tu réalisé que tu avais grandi ?|Ni ryari wamenye ko umaze gukura?
+t|d||0|What do you wish you could tell your fifteen-year-old self?|Qu'aimerais-tu dire à toi à quinze ans ?|Ni iki wifuza kubwira wowe ufite imyaka cumi n'itanu?
+t|d||0|What would make this year a good year for you?|Qu'est-ce qui ferait de cette année une bonne année pour toi ?|Ni iki cyatuma uyu mwaka uba mwiza kuri wowe?
+t|d||0|What kind of support is hardest for you to ask for?|Quel soutien est le plus dur à demander pour toi ?|Ni ubuhe bufasha bikugora gusaba kurusha ubundi?
+t|d||0|Which moment today made you feel welcome here?|Quel moment aujourd'hui t'a fait te sentir bienvenu ici ?|Ni ikihe gihe cy'uyu munsi cyatumye wumva wakiriwe neza hano?
+t|d||0|What do you do when you feel you are not good enough?|Que fais-tu quand tu sens que tu n'es pas à la hauteur ?|Ukora iki iyo wumva utari ku rwego rukwiye?
+t|d||0|What is a value you would never give up?|Quelle valeur n'abandonnerais-tu jamais ?|Ni iyihe ndangagaciro utazigera ureka?
+t|d||0|Who taught you how to be kind?|Qui t'a appris à être gentil ?|Ni nde wakwigishije kugira neza?
+t|d||0|What is the most meaningful gift you have received?|Quel est le cadeau le plus significatif que tu aies reçu ?|Ni iyihe mpano ifite igisobanuro gikomeye kurusha izindi wahawe?
+t|d||0|What would you like to be remembered for at school or work?|Pour quoi aimerais-tu qu'on se souvienne de toi à l'école ou au travail ?|Ni iki wifuza ko bazakwibukiraho ku ishuri cyangwa ku kazi?
+t|d||0|What is a chance you took that changed your life a little?|Quelle chance as-tu saisie qui a un peu changé ta vie ?|Ni ayahe mahirwe wafashe yahinduye ubuzima bwawe buhoro?
+t|d||0|What does a perfect friendship look like to you?|À quoi ressemble une amitié parfaite pour toi ?|Ubucuti butunganye bumeze bute kuri wowe?
+t|d||0|Which person here would you like to know better after tonight?|Quelle personne ici aimerais-tu mieux connaître après ce soir ?|Ni nde hano wifuza kumenya neza nyuma y'uyu mugoroba?
+t|d||0|What is something you are learning to accept?|Qu'apprends-tu à accepter ?|Ni iki urimo kwiga kwakira?
+d|e||0|Make your best "I just won the lottery" face.|Fais ta meilleure tête « je viens de gagner le gros lot ».|Kora isura y'umuntu umaze gutsindira tombola nini.
+d|e||0|Pretend to be the asker ordering food at a restaurant.|Fais semblant d'être celui qui demande en train de commander au restaurant.|Igana uwakubajije atumiza ibiryo muri resitora.
+d|e||0|Sing the chorus of your favourite song as loud as you can.|Chante le refrain de ta chanson préférée le plus fort possible.|Ririmba inyikirizo y'indirimbo ukunda mu ijwi riranguruye uko ushoboye.
+d|e||0|Do 10 jumping jacks and count them in a different language.|Fais 10 sauts écartés et compte-les dans une autre langue.|Simbuka urambura amaboko inshuro 10 ubare mu rundi rurimi.
+d|e||0|Speak in an accent of your choice for the next 3 rounds.|Parle avec l'accent de ton choix pendant les 3 prochains tours.|Vuga mu mvugo y'ahandi wihitiyemo mu byiciro 3 bikurikira.
+d|e||0|Play the mirror game with the asker for 30 seconds: you copy every move.|Joue au miroir avec celui qui demande 30 secondes : tu copies chaque geste.|Kina umukino w'indorerwamo n'uwakubajije amasegonda 30: wigana buri kintu akora.
+d|e||1|Give the asker a slow-motion fist bump with sound effects.|Fais un check du poing au ralenti à celui qui demande, avec bruitages.|Hura igipfunsi n'uwakubajije gahoro cyane ukore n'amajwi.
+d|e||0|Pose like a statue of a hero for 15 seconds.|Prends la pose d'une statue de héros pendant 15 secondes.|Hagarara nk'ishusho y'intwari amasegonda 15.
+d|e||0|Draw a cat in 20 seconds with your eyes closed and show it.|Dessine un chat en 20 secondes les yeux fermés et montre-le.|Shushanya injangwe mu masegonda 20 uhumirije uyerekane.
+d|e||0|Hum a song until someone guesses it.|Fredonne une chanson jusqu'à ce que quelqu'un devine.|Hongera indirimbo kugeza umuntu ayimenye.
+d|e||0|Do your best slow-motion sneeze.|Fais ton meilleur éternuement au ralenti.|Igana kwitsamura gahoro cyane.
+d|e||0|Walk across the room like a supermodel.|Traverse la pièce comme un top-modèle.|Genda hakurya y'icyumba nk'umunyamideli w'icyamamare.
+d|e||0|Pretend to be a news anchor and announce the weather in this room.|Fais le présentateur et annonce la météo de cette pièce.|Igana umunyamakuru utangaza iteganyagihe ry'iki cyumba.
+d|e||0|Do a little victory dance for 10 seconds.|Fais une petite danse de victoire pendant 10 secondes.|Bina akabyino k'intsinzi amasegonda 10.
+d|e||0|Make a paper plane and throw it as far as you can.|Fais un avion en papier et lance-le le plus loin possible.|Kora indege y'urupapuro uyite kure uko ushoboye.
+d|e||0|Do 5 squats while humming a song.|Fais 5 flexions en fredonnant une chanson.|Icara uhaguruke inshuro 5 uhongera indirimbo.
+d|e||0|Mime your morning routine in 20 seconds.|Mime ta routine du matin en 20 secondes.|Erekana ibyo ukora mu gitondo mu masegonda 20.
+d|e||0|Pretend you are a waiter taking the asker's order.|Fais le serveur qui prend la commande de celui qui demande.|Igana umuseriveri wakira ibyo uwakubajije atumiza.
+d|e||0|Balance a book on your head and stand up and sit down.|Garde un livre sur la tête, lève-toi et rassieds-toi.|Shyira igitabo ku mutwe, uhaguruke wongere wicare.
+d|e||0|Copy the asker's laugh as closely as you can.|Copie le rire de celui qui demande le mieux possible.|Igana uko uwakubajije aseka uko ushoboye.
+d|e||0|Do your best robot walk to the door and back.|Fais ta meilleure marche de robot jusqu'à la porte et retour.|Genda nka robo ugere ku rugi ugaruke.
+d|e||0|Pretend to be a cat that just saw a cucumber.|Fais le chat qui vient de voir un concombre.|Igana injangwe imaze kubona ikintu kiyikanze.
+d|e||0|Air-guitar your favourite song for 15 seconds.|Joue de la guitare imaginaire sur ta chanson préférée 15 secondes.|Igana gucuranga gitari ku ndirimbo ukunda amasegonda 15.
+d|e||0|Wear your jacket or scarf backwards for 1 round.|Porte ta veste ou ton foulard à l'envers pendant un tour.|Ambara ikoti cyangwa igitambaro uhinduye mu cyiciro kimwe.
+d|e||0|Make a funny face and hold it until someone laughs.|Fais une grimace et garde-la jusqu'à ce que quelqu'un rie.|Kora isura isekeje uyigumane kugeza umuntu asetse.
+d|e||1|Invent a secret handshake with the asker and do it twice.|Invente une poignée de main secrète avec celui qui demande et faites-la deux fois.|Hanga n'uwakubajije uburyo bw'ibanga bwo kuramukanya mubukore kabiri.
+d|e||0|Do 10 seconds of your best dance move.|Fais 10 secondes de ton meilleur pas de danse.|Kora intambwe yawe nziza y'imbyino amasegonda 10.
+d|e||0|Pretend you are a superhero arriving to save the party.|Fais le super-héros qui arrive sauver la fête.|Igana intwari idasanzwe ije gutabara ibirori.
+d|e||0|Stand up and do your best yoga pose for 15 seconds.|Lève-toi et fais ta meilleure posture de yoga 15 secondes.|Haguruka ukore imyitozo ya yoga ushoboye amasegonda 15.
+d|e||0|Do an impression of a famous animal sound until someone guesses it.|Imite un cri d'animal jusqu'à ce que quelqu'un devine.|Igana ijwi ry'inyamaswa kugeza umuntu amenye iyo ari yo.
+d|e||0|Draw the asker as a cartoon in 30 seconds.|Dessine celui qui demande en dessin animé en 30 secondes.|Shushanya uwakubajije nk'ishusho isekeje mu masegonda 30.
+d|e||0|Pretend you are lost in a desert and see water.|Fais semblant d'être perdu dans le désert et de voir de l'eau.|Igana umuntu wayobye mu butayu akabona amazi.
+d|e||0|Pretend to be a sleepy student answering a question.|Fais l'élève endormi qui répond à une question.|Igana umunyeshuri ufite ibitotsi usubiza ikibazo.
+d|e||0|Show your best "thinking hard" pose for 10 seconds.|Montre ta meilleure pose « je réfléchis fort » 10 secondes.|Erekana uko usa iyo utekereza cyane amasegonda 10.
+d|e||1|Stand back to back with the asker and guess who is taller.|Mets-toi dos à dos avec celui qui demande et devinez qui est le plus grand.|Mwe n'uwakubajije muhagarare mwegamiranye mu migongo mukeke ubaruta mu burebure.
+d|e||0|Pretend you are an influencer showing your snack to fans.|Fais l'influenceur qui montre son goûter à ses fans.|Igana icyamamare cyo kuri murandasi cyereka abafana ikiryo cyacyo.
+d|e||0|Pretend you are walking on ice for 10 seconds.|Fais semblant de marcher sur la glace pendant 10 secondes.|Igana umuntu ugenda ku rubura amasegonda 10.
+d|e||0|Do a dramatic slow-motion fall onto a cushion.|Fais une chute dramatique au ralenti sur un coussin.|Igwa gahoro cyane mu buryo bukabije ku musego.
+d|e||0|Draw your mood today as a weather picture and show it.|Dessine ton humeur du jour en météo et montre-la.|Shushanya uko wiyumva uyu munsi nk'ishusho y'ikirere uyerekane.
+d|e||0|Use only gestures until your next turn.|Utilise seulement des gestes jusqu'à ton prochain tour.|Koresha ibimenyetso gusa kugeza igihe uzongera gukina.
+d|e||0|Pretend you are a chef tasting something way too spicy.|Fais le chef qui goûte quelque chose de beaucoup trop épicé.|Igana umutetsi usogongera ikintu kirimo urusenda rwinshi cyane.
+d|e||0|Give your best thumbs-up pose to everyone, one by one.|Fais ton meilleur pouce levé à chacun, un par un.|Ereka buri wese igikumwe cy'umunezero, umwe umwe.
+d|e||0|Pretend to unwrap a gift that turns out to be socks.|Fais semblant d'ouvrir un cadeau qui se révèle être des chaussettes.|Igana umuntu ufungura impano agasanga ari amasogisi.
+d|e||0|Do a tiny dance using only your fingers.|Fais une petite danse avec seulement tes doigts.|Bina ukoresheje intoki zawe gusa.
+d|e||0|Walk across the room as if you are very tired after a long day.|Traverse la pièce comme si tu étais très fatigué après une longue journée.|Genda hakurya y'icyumba nk'umuntu unaniwe cyane nyuma y'umunsi muremure.
+d|e||0|Pretend to be a tour guide showing this room.|Fais le guide touristique qui présente cette pièce.|Igana umuyobozi wa ba mukerarugendo werekana iki cyumba.
+d|e||0|Sit like a king or queen until your next turn.|Assieds-toi comme un roi ou une reine jusqu'à ton prochain tour.|Icara nk'umwami cyangwa umwamikazi kugeza igihe uzongera gukina.
+d|e||0|Pretend you are taking the world's most important selfie.|Fais semblant de prendre le selfie le plus important du monde.|Igana umuntu wifotora ifoto y'ingenzi kurusha izindi ku isi.
+d|e||0|Pretend you are a mime stuck in an invisible box.|Fais le mime coincé dans une boîte invisible.|Igana umuntu wafungiwe mu isanduku itagaragara.
+d|e||0|Do a dramatic bow like you just finished a concert.|Fais une révérence dramatique comme après un concert.|Unama mu buryo bukabije nk'urangije igitaramo.
+d|e||0|Do a happy dance using only your shoulders.|Fais une danse de joie avec seulement tes épaules.|Bina wishimye ukoresheje intugu gusa.
+d|e||0|Pretend to be a tired phone with 1% battery.|Fais le téléphone fatigué avec 1 % de batterie.|Igana telefoni inaniwe isigaje umuriro muke cyane.
+d|e||0|Make up a 3-move dance and teach it to the asker.|Invente une danse de 3 mouvements et apprends-la à celui qui demande.|Hanga imbyino y'intambwe 3 uyigishe uwakubajije.
+d|e||0|Do your best "surprised by a ghost" jump.|Fais ton meilleur saut « surpris par un fantôme ».|Simbuka nk'umuntu utunguwe n'umuzimu.
+d|e||0|Hold a smile for 20 seconds without laughing.|Garde le sourire 20 secondes sans éclater de rire.|Gumya kumwenyura amasegonda 20 udaturika useka.
+d|e||0|Pretend you are a cowboy riding a horse around the room.|Fais le cow-boy à cheval autour de la pièce.|Igana umushumba utwaye ifarashi azenguruka icyumba.
+d|e||0|Do the wave with your arms like a crowd at a match.|Fais la ola avec tes bras comme le public d'un match.|Zunguza amaboko nk'abafana ku mukino.
+d|e||0|Pretend you are an old car starting on a cold morning.|Fais la vieille voiture qui démarre un matin froid.|Igana imodoka ishaje yaka mu gitondo gikonje.
+d|e||0|Draw a heart on paper and give it to the person on your left.|Dessine un cœur sur papier et donne-le à la personne à ta gauche.|Shushanya umutima ku rupapuro uwuhe umuntu uri ibumoso bwawe.
+d|e||0|Pretend you are an athlete crossing the finish line.|Fais l'athlète qui franchit la ligne d'arrivée.|Igana umukinnyi urenga umurongo w'iherezo.
+d|e||0|Wear something on your head until your next turn.|Mets quelque chose sur ta tête jusqu'à ton prochain tour.|Shyira ikintu ku mutwe kugeza igihe uzongera gukina.
+d|e||0|Pretend to be a nervous person giving a speech, without words.|Fais une personne nerveuse qui fait un discours, sans mots.|Igana umuntu ufite ubwoba utanga ijambo utavuga.
+d|e||0|Make up a silly walk and use it every time you stand up tonight.|Invente une démarche rigolote et utilise-la chaque fois que tu te lèves ce soir.|Hanga uburyo busekeje bwo kugenda ubukoreshe buri gihe uhagurutse uyu mugoroba.
+d|e||0|Do 5 push-ups against the wall.|Fais 5 pompes contre le mur.|Sunika urukuta inshuro 5.
+d|e||0|Pretend you are a DJ starting the party.|Fais le DJ qui lance la fête.|Igana umuvanzi w'imiziki utangiza ibirori.
+d|e||0|Do your best "I forgot why I came into this room" act.|Joue « j'ai oublié pourquoi je suis entré dans cette pièce ».|Igana umuntu wibagiwe icyamuzanye mu cyumba.
+d|e||0|Pretend you are a dog seeing its owner after a week.|Fais le chien qui revoit son maître après une semaine.|Igana imbwa ibonye nyirayo nyuma y'icyumweru.
+d|e||0|Make a crown from paper and wear it for the next round.|Fabrique une couronne en papier et porte-la au prochain tour.|Kora ikamba ry'urupapuro uryambare mu cyiciro gikurikira.
+d|e||0|Pretend to swim across the room.|Fais semblant de nager à travers la pièce.|Igana umuntu woga hakurya y'icyumba.
+d|e||0|Pretend to be a nervous goalkeeper waiting for a penalty.|Fais le gardien nerveux qui attend un penalty.|Igana umuzamu ufite ubwoba utegereje penaliti.
+d|e||0|Do a slow-motion high-speed chase across the room.|Fais une course-poursuite au ralenti à travers la pièce.|Igana kwirukankana gahoro cyane hakurya y'icyumba.
+d|e||0|Pretend you are a tiny bird learning to sing.|Fais le petit oiseau qui apprend à chanter.|Igana akanyoni gato kiga kuririmba.
+d|e||0|Pose for an imaginary magazine cover for 10 seconds.|Pose pour une couverture de magazine imaginaire 10 secondes.|Hagarara nk'uri ku gifuniko cy'ikinyamakuru amasegonda 10.
+d|e||0|Copy the way the asker sits for the next round.|Copie la façon de s'asseoir de celui qui demande au prochain tour.|Igana uko uwakubajije yicara mu cyiciro gikurikira.
+d|e||0|Pretend to be a balloon slowly losing air.|Fais le ballon qui se dégonfle lentement.|Igana umupira ugenda utakaza umwuka buhoro buhoro.
+d|e||0|Do 10 arm circles forward and 10 backward.|Fais 10 cercles de bras en avant et 10 en arrière.|Zunguza amaboko imbere inshuro 10 n'inyuma inshuro 10.
+d|e||0|Make a sound effect for everything you do until your next turn.|Fais un bruitage pour tout ce que tu fais jusqu'à ton prochain tour.|Kora ijwi ry'ibyo ukora byose kugeza igihe uzongera gukina.
+d|e||0|Pretend you are a cooking-show host making tea.|Fais l'animateur d'une émission culinaire qui prépare du thé.|Igana umuyobozi w'ikiganiro cyo guteka utegura icyayi.
+d|e||0|Do an "I just got good news" dance.|Fais une danse « je viens d'avoir une bonne nouvelle ».|Bina nk'umuntu umaze kumva inkuru nziza.
+d|e||0|Pretend you are holding a very heavy box and cannot put it down.|Fais semblant de porter une boîte très lourde sans pouvoir la poser.|Igana umuntu uteruye agasanduku kaziremereye kandi atabasha kugashyira hasi.
+d|e||0|Do your best karate pose and freeze for 10 seconds.|Fais ta meilleure pose de karaté et fige-toi 10 secondes.|Hagarara nk'umukinnyi wa karate amasegonda 10.
+d|e||0|Pretend you are the asker's personal hype person for 10 seconds, using only cheers.|Sois le supporter personnel de celui qui demande 10 secondes, seulement avec des acclamations.|Igana umufana wa nyawe w'uwakubajije amasegonda 10 ukoresheje gusa amajwi y'ibyishimo.
+d|e||0|Draw your dream house on paper in 30 seconds.|Dessine ta maison de rêve en 30 secondes.|Shushanya inzu urota mu masegonda 30.
+d|e||0|Pretend you are a sports star giving autographs.|Fais la star du sport qui signe des autographes.|Igana icyamamare mu mikino gisinyira abafana.
+d|e||0|Pretend you are stuck in slow motion until someone counts to 5.|Fais semblant d'être bloqué au ralenti jusqu'à ce que quelqu'un compte jusqu'à 5.|Igana umuntu ugenda gahoro cyane kugeza umuntu abaze kugeza kuri 5.
+d|e||0|Hide your face behind your hands and do a surprise "peekaboo" for everyone.|Cache ton visage dans tes mains et fais « coucou » à tout le monde.|Hisha mu maso n'ibiganza hanyuma utungure bose ugaragara.
+d|e||0|Pretend you are a weightlifter lifting a cushion like it weighs 100 kilos.|Fais l'haltérophile qui soulève un coussin comme s'il pesait 100 kilos.|Igana umuterura ibiremereye uterura umusego nk'aho ufite ibiro 100.
+d|e||0|Do a commercial for your shoes using only gestures.|Fais une publicité pour tes chaussures avec seulement des gestes.|Kora iyamamaza ry'inkweto zawe ukoresheje ibimenyetso gusa.
+d|e||0|Sing "happy birthday" to the asker like an opera star.|Chante « joyeux anniversaire » à celui qui demande comme une star d'opéra.|Ririmbira uwakubajije "isabukuru nziza" nk'umuririmbyi w'icyamamare.
+d|e||0|Pretend to be a penguin looking for its friend.|Fais le pingouin qui cherche son ami.|Igana inyoni yo mu rubura ishakisha inshuti yayo.
+d|e||0|Freeze in the funniest pose you can until your next turn starts.|Fige-toi dans la pose la plus drôle jusqu'au début de ton prochain tour.|Hagarara mu buryo busekeje kurusha ubundi kugeza icyiciro cyawe gikurikira gitangiye.
+d|e||0|Do your best moonwalk for 10 seconds.|Fais ton meilleur moonwalk pendant 10 secondes.|Genda usubira inyuma nk'ubyina "moonwalk" amasegonda 10.
+d|e||0|Pretend you are reading a very boring book and fall asleep.|Fais semblant de lire un livre très ennuyeux et de t'endormir.|Igana umuntu usoma igitabo kirambiranye agasinzira.
+d|e||0|Make a tiny sculpture with things from your pocket or bag.|Fais une petite sculpture avec des objets de ta poche ou ton sac.|Kora akantu gato k'ubugeni ukoresheje ibiri mu mufuka wawe.
+d|e||0|Draw a self-portrait with your other hand.|Dessine ton autoportrait avec ton autre main.|Shushanya ishusho yawe ukoresheje ikindi kiganza.
+d|e||0|Do your best dramatic "no!" in slow motion.|Fais ton meilleur « non ! » dramatique au ralenti.|Vuga "oya!" mu buryo bukabije gahoro cyane.
+d|e||0|Pretend you are fishing and you catch a huge fish.|Fais semblant de pêcher et d'attraper un énorme poisson.|Igana umurobyi ufata ifi nini cyane.
+d|e||1|Do a slow high five with the asker, like in a movie.|Faites un tope-là au ralenti avec celui qui demande, comme dans un film.|Mukubitane ibiganza hejuru gahoro cyane n'uwakubajije nko muri filime.
