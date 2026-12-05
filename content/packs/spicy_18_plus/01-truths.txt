@@ -1,0 +1,173 @@
+# mode: spicy_18_plus | batch 01 | truths (rw + en). Adults only, flirty, non-explicit.
+# format: type|level|age|touch|en|fr|rw
+t|e|x|0|What is the first thing you look at on a person you find attractive?||Ni iki ubanza kureba ku muntu ubona ukurura?
+t|e|x|0|Which do you like more: a good laugh or a good look?||Ukunda iki kurusha: guseka neza cyangwa kugaragara neza?
+t|e|x|0|What is your favourite way to be greeted by someone you like?||Ni ubuhe buryo ukunda bwo kwakirwa n'umuntu ukunda?
+t|e|x|0|Have you ever been on a blind date?||Wigeze usohokana n'umuntu utari uzi mbere?
+t|e|x|0|What smell on a person makes you look twice?||Ni uwuhe muhumuro ku muntu utuma wongera kureba?
+t|e|x|0|Do you fall in love fast or slow?||Ukunda vuba cyangwa buhoro?
+t|e|x|0|What is the cheesiest romantic film you secretly love?||Ni iyihe filime y'urukundo yoroheje ukunda mu ibanga?
+t|e|x|0|What is your favourite feature on your own face?||Ni ikihe gice cyo mu maso hawe ukunda kurusha ibindi?
+t|e|x|0|Would you rather get a love letter or a surprise visit?||Wahitamo kubona ibaruwa y'urukundo cyangwa gusurwa bitunguranye?
+t|e|x|0|What age were you at your first crush?||Wari ufite imyaka ingahe ugira umuntu wa mbere ukunda?
+t|e|x|0|What is the sweetest nickname anyone has called you?||Ni irihe zina ry'akabyiniriro ryiza kurusha ayandi wigeze witwa?
+t|e|x|0|Do you believe in love at first sight? Has it happened to you?||Wemera urukundo rwo ku jisho rya mbere? Byakubayeho?
+t|e|x|0|What hairstyle do you find most attractive?||Ni ubuhe buryo bwo gusokoza ubona bukurura kurusha?
+t|e|x|0|What is your idea of a perfect first date?||Gusohokana bwa mbere kwiza kuri wowe kumeze gute?
+t|e|x|0|Have you ever sent a message to the wrong person by mistake? What did it say?||Wigeze wohereza ubutumwa ku muntu utari we ku bw'impanuka? Bwavugaga iki?
+t|e|x|0|Who was your celebrity crush as a teenager? Describe them, no names.||Ni nde wakundaga mu b'ibyamamare ukiri ingimbi cyangwa umwangavu? Musobanure, nta mazina.
+t|e|x|0|What makes you blush the fastest?||Ni iki gituma ugira isoni vuba kurusha?
+t|e|x|0|Do you prefer to make the first move or wait?||Ukunda gutangira cyangwa gutegereza?
+t|e|x|0|What is your most attractive habit, in your opinion?||Ni iyihe ngeso yawe ubona ikurura kurusha izindi?
+t|e|x|0|Which season is the most romantic for you, and why?||Ni ikihe gihe cy'umwaka ubona cy'urukundo kurusha ibindi, kubera iki?
+t|e|x|0|Would you rather date someone funny or someone calm?||Wahitamo gukundana n'umuntu usetsa cyangwa utuje?
+t|e|x|0|What song always makes you think of love?||Ni iyihe ndirimbo ihora igutekereza urukundo?
+t|e|x|0|Have you ever had a crush on a teacher or a boss? Yes or no.||Wigeze ukunda umwarimu cyangwa umukoresha? Yego cyangwa oya.
+t|e|x|0|What is the most romantic place in Rwanda for a date?||Ni ahahe hantu h'urukundo kurusha ahandi mu Rwanda ho gusohokana?
+t|e|x|0|What outfit on someone else makes you stare?||Ni iyihe myambaro ku wundi muntu ituma umwitegereza?
+t|e|x|0|Do you like slow dancing or fast dancing more?||Ukunda kubyina buhoro cyangwa vuba kurusha?
+t|e|x|0|What is the funniest way someone has tried to get your number?||Ni ubuhe buryo busekeje umuntu yigeze akoresha ashaka nimero yawe?
+t|e|x|0|What is a small gesture that makes you feel special?||Ni ikihe gikorwa gito gituma wumva uri uw'agaciro?
+t|e|x|0|Are you a good kisser? Rate yourself out of ten.||Uzi gusoma neza? Iha amanota ku icumi.
+t|e|x|0|What colour looks best on you, according to people who like you?||Ni irihe bara rikubera kurusha andi, nk'uko abagukunda babivuga?
+t|e|x|0|Which is more attractive: confidence or kindness?||Ni iki gikurura kurusha: kwigirira icyizere cyangwa ubugwaneza?
+t|e|x|0|Have you ever pretended to like something to impress a crush?||Wigeze wigira nk'ukunda ikintu ushaka gushimisha uwo ukunda?
+t|e|x|0|What is your go-to move when you want to impress someone?||Ni iki ukora buri gihe iyo ushaka gushimisha umuntu?
+t|e|x|0|What is your favourite romantic food to share?||Ni ikihe kiryo cy'urukundo ukunda gusangira?
+t|e|x|0|Would you rather have a long phone call or a short visit with a crush?||Wahitamo kuvugana igihe kirekire kuri telefoni cyangwa gusura gato uwo ukunda?
+t|e|x|0|What is the most romantic gift you have received?||Ni iyihe mpano y'urukundo nziza kurusha izindi wigeze uhabwa?
+t|e|x|0|What compliment do you hear most often?||Ni irihe shimwe wumva kenshi kurusha ayandi?
+t|e|x|0|Who in your family is the most romantic?||Ni nde mu muryango wawe ufite urukundo rwinshi kurusha abandi?
+t|e|x|0|Do you text first or wait to be texted?||Wohereza ubutumwa mbere cyangwa utegereza kubwohererezwa?
+t|e|x|0|What is the longest you have had a crush on someone without telling them?||Ni igihe kingana iki umaze ukunda umuntu utarabimubwira?
+t|e|x|0|Which film couple would you like to be?||Ni abahe bakundana bo muri filime wifuza kumera nka bo?
+t|e|x|0|What is the best age to get married, in your opinion?||Ni iyihe myaka myiza yo gushaka, ku bwawe?
+t|e|x|0|What is the most attractive accent or language to you?||Ni uruhe rurimi cyangwa imvugo ubona ikurura kurusha?
+t|e|x|0|Do you prefer love songs in Kinyarwanda, English or French?||Ukunda indirimbo z'urukundo mu Kinyarwanda, Icyongereza cyangwa Igifaransa?
+t|e|x|0|What is your favourite way to spend a lazy Sunday with someone?||Ni ubuhe buryo ukunda bwo kumara Ku Cyumweru utuje n'umuntu?
+t|e|x|0|Have you ever had a crush on two people at once?||Wigeze ukunda abantu babiri icyarimwe?
+t|e|x|0|What makes a smile attractive to you?||Ni iki gituma inseko ikurura kuri wowe?
+t|e|x|0|Are you more romantic in words or in actions?||Ugaragaza urukundo mu magambo cyangwa mu bikorwa kurusha?
+t|e|x|0|What is the boldest outfit you own?||Ni iyihe myambaro itinyutse kurusha iyindi ufite?
+t|e|x|0|What dance move do you think is attractive?||Ni ikihe kabyino ubona gakurura?
+t|e|x|0|Have you ever written someone's name in your notebook again and again?||Wigeze wandika izina ry'umuntu mu ikayi yawe inshuro nyinshi?
+t|e|x|0|What is the most romantic thing you have seen a stranger do?||Ni ikihe kintu cy'urukundo kurusha ibindi wabonye umuntu utazi akora?
+t|e|x|0|Would you rather be cuddled or be the one cuddling?||Wahitamo guhobera cyangwa guhoberwa?
+t|e|x|0|What is your favourite part of getting ready for a date?||Ni ikihe gice ukunda kurusha mu kwitegura gusohokana?
+t|e|x|0|What time of day do you feel most attractive?||Ni ikihe gihe cy'umunsi wumva ukurura kurusha?
+t|e|x|0|Have you ever kept a gift from an ex? What is it?||Wigeze ubika impano y'uwo mwakundanye mbere? Ni iyihe?
+t|e|x|0|What is the best love advice you have ever received?||Ni iyihe nama nziza y'urukundo wigeze uhabwa?
+t|e|x|0|Do you like surprises in love, or do you like to plan?||Ukunda gutungurwa mu rukundo cyangwa gutegura?
+t|e|x|0|What is the most romantic thing you have done for someone?||Ni ikihe kintu cy'urukundo kurusha ibindi wakoreye umuntu?
+t|e|x|0|Which do you notice first: eyes, smile or voice?||Ni iki ubanza kubona: amaso, inseko cyangwa ijwi?
+t|e|x|0|What is your secret talent that could impress a date?||Ni iyihe mpano yawe y'ibanga yashimisha uwo musohokanye?
+t|e|x|0|How many times have you been in love?||Umaze gukunda inshuro zingahe?
+t|e|x|0|Do you prefer a partner taller or shorter than you?||Ukunda umukunzi muremure cyangwa mugufi kukurusha?
+t|e|x|0|What is your favourite romantic proverb or saying?||Ni uwuhe mugani cyangwa imvugo y'urukundo ukunda?
+t|e|x|0|Have you ever been caught staring at someone? What happened?||Wigeze ufatwa witegereza umuntu? Byagenze bite?
+t|e|x|0|What makes a first message from someone exciting?||Ni iki gituma ubutumwa bwa mbere bw'umuntu bushimisha?
+t|e|x|0|Who do you call first when you have love problems?||Ni nde uhamagara mbere iyo ufite ibibazo by'urukundo?
+t|e|x|0|What is the cutest thing a crush has done for you?||Ni ikihe kintu cyiza kurusha uwo wakundaga yigeze agukorera?
+t|e|x|0|Would you go on a date in the rain?||Wasohokana n'umuntu imvura igwa?
+t|e|x|0|What is the most romantic word in Kinyarwanda, in your opinion?||Ni irihe jambo ry'urukundo kurusha ayandi mu Kinyarwanda, ku bwawe?
+t|e|x|0|What do you wear when you want to feel attractive?||Wambara iki iyo ushaka kumva ukurura?
+t|m|x|0|What is something you find attractive that you would never say out loud in public?||Ni iki ubona gikurura utavuga mu ruhame?
+t|m|x|0|What is the most daring message you have ever sent?||Ni ubuhe butumwa butinyutse kurusha ubundi wigeze wohereza?
+t|m|x|0|Have you ever liked someone who was already taken? What did you do?||Wigeze ukunda umuntu ufite undi? Wakoze iki?
+t|m|x|0|What is the biggest lie you told on a date?||Ni ikihe kinyoma kinini wigeze ubeshya musohokanye?
+t|m|x|0|Have you ever kissed someone and regretted it right away?||Wigeze usoma umuntu ukabyicuza ako kanya?
+t|m|x|0|Where was your first kiss? Describe it in one sentence.||Wasomye bwa mbere he? Bisobanure mu nteruro imwe.
+t|m|x|0|What is the most jealous you have ever felt?||Ni ryari wagize ishyari ryinshi kurusha ibindi bihe?
+t|m|x|0|Have you ever ended things by text? Why?||Wigeze uhagarika urukundo ukoresheje ubutumwa bugufi? Kubera iki?
+t|m|x|0|What is a turn-off that most people do not know about you?||Ni iki kigutera kwanga umuntu abantu benshi batazi?
+t|m|x|0|Have you ever had a date go so badly you left early?||Wigeze usohokana bikagenda nabi ukagenda kare?
+t|m|x|0|What is the most romantic thing you would do if no one could see?||Ni ikihe kintu cy'urukundo wakora niba ntawe ubona?
+t|m|x|0|Have you ever stalked an ex's profile late at night? How often?||Wigeze ureba amakuru y'uwo mwakundanye mbere nijoro? Kangahe?
+t|m|x|0|What is the boldest compliment you have given someone?||Ni irihe shimwe ritinyutse wigeze uha umuntu?
+t|m|x|0|What is a secret you have kept from someone you dated?||Ni irihe banga wahishe uwo mwakundanye?
+t|m|x|0|Have you ever fallen for a friend? Did they know?||Wigeze ukunda inshuti yawe? Yabimenye?
+t|m|x|0|Who here would you trust to plan your perfect date?||Ni nde hano wakwizera ngo agutegurire gusohokana kwiza?
+t|m|x|0|What would make you say yes to a second date?||Ni iki cyatuma wemera gusohokana ubwa kabiri?
+t|m|x|0|What is something you pretend not to like but actually love?||Ni iki wigira nk'utakunda ariko ukunda cyane?
+t|m|x|0|Have you ever had feelings for someone you should not? Yes or no, no names.||Wigeze ukunda umuntu utagombaga gukunda? Yego cyangwa oya, nta mazina.
+t|m|x|0|What is the longest kiss you have had? Seconds or minutes?||Ni uwuhe musomo muremure wigeze ugira? Amasegonda cyangwa iminota?
+t|m|x|0|What part of a date makes you most nervous?||Ni ikihe gice cyo gusohokana kigutera ubwoba kurusha?
+t|m|x|0|Have you ever been in love with someone who never knew?||Wigeze ukunda umuntu atigeze abimenya?
+t|m|x|0|What is the most romantic risk you would take tonight?||Ni ikihe kintu gitinyutse cy'urukundo wakora uyu mugoroba?
+t|m|x|0|Have you ever written a message to a crush and deleted it?||Wigeze wandika ubutumwa ugenera uwo ukunda ukabusiba?
+t|m|x|0|What would your ex say is your best quality?||Uwo mwakundanye mbere yavuga ko ufite iyihe mico myiza kurusha?
+t|m|x|0|What would your ex say is your worst habit in love?||Uwo mwakundanye mbere yavuga ko ufite iyihe ngeso mbi mu rukundo?
+t|m|x|0|Have you ever flirted to get out of trouble?||Wigeze ureshya umuntu kugira ngo uve mu kibazo?
+t|m|x|0|What is your biggest weakness when someone flirts with you?||Ni iyihe ntege nke yawe nini iyo umuntu akureshya?
+t|m|x|0|Have you ever dated two people in the same month?||Wigeze ukundana n'abantu babiri mu kwezi kumwe?
+t|m|x|0|What is something romantic you have never tried but want to?||Ni ikihe kintu cy'urukundo utarakora ariko wifuza gukora?
+t|m|x|0|Have you ever been friend-zoned? How did you react?||Wigeze ubwirwa ko uri inshuti gusa? Wabyakiriye ute?
+t|m|x|0|Have you ever put someone in the friend zone who wanted more?||Wigeze ubwira umuntu ko muri inshuti gusa kandi we ashaka ibirenze?
+t|m|x|0|What would you do if your crush walked in right now?||Wakora iki uwo ukunda yinjiye ubu?
+t|m|x|0|What is a romantic text you still remember word for word?||Ni ubuhe butumwa bw'urukundo ukibuka ijambo ku rindi?
+t|m|x|0|What is the craziest thing you have done because of love?||Ni ikihe kintu cy'ubusazi wakoze kubera urukundo?
+t|m|x|0|Have you ever lied about your age to impress someone?||Wigeze ubeshya imyaka yawe ushaka gushimisha umuntu?
+t|m|x|0|Have you ever been on a date you hid from your family?||Wigeze usohokana n'umuntu ukabihisha umuryango wawe?
+t|m|x|0|What is something about kissing you think people do wrong?||Ni iki ubona abantu bakora nabi mu gusomana?
+t|m|x|0|Have you ever fallen asleep on a phone call with a crush?||Wigeze usinzira uvugana kuri telefoni n'uwo ukunda?
+t|m|x|0|What is the most romantic thing you have said that was too much?||Ni ikihe kintu cy'urukundo wavuze cyarengeje urugero?
+t|m|x|0|What is the latest you have stayed up talking to someone you like?||Ni isaha ingahe ya nijoro wageze ukiganira n'umuntu ukunda?
+t|m|x|0|Do you get jealous easily? Give an example.||Ugira ishyari vuba? Tanga urugero.
+t|m|x|0|Have you ever dreamed about someone in this room? Yes or no.||Wigeze urota umuntu uri muri iki cyumba? Yego cyangwa oya.
+t|m|x|0|What would make you leave a date in the first five minutes?||Ni iki cyatuma uva aho musohokeye mu minota itanu ya mbere?
+t|m|x|0|What is the worst way someone ended things with you?||Ni ubuhe buryo bubi kurusha umuntu yahagaritsemo urukundo nawe?
+t|m|x|0|Have you ever wanted to kiss someone and not done it? Why?||Wigeze wifuza gusoma umuntu ntubikore? Kubera iki?
+t|m|x|0|What is the most attractive thing someone can do on a dance floor?||Ni ikihe kintu gikurura kurusha umuntu yakora abyina?
+t|m|x|0|Have you ever been in a secret relationship?||Wigeze ugira urukundo rw'ibanga?
+t|m|x|0|What would you change about your love life if you could?||Wahindura iki mu buzima bwawe bw'urukundo uramutse ubishoboye?
+t|m|x|0|What is a love mistake you made more than once?||Ni irihe kosa ry'urukundo wakoze inshuro zirenze imwe?
+t|m|x|0|Which friend of yours is the worst at flirting? Describe them, no names.||Ni iyihe nshuti yawe itazi kureshya kurusha izindi? Yisobanure, nta mazina.
+t|m|x|0|What is a romantic habit you would love a partner to have?||Ni iyihe ngeso y'urukundo wifuza ko umukunzi wawe yagira?
+t|m|x|0|Have you ever been surprised by who liked you?||Wigeze utungurwa n'umuntu wagukundaga?
+t|m|x|0|What is the most memorable kiss you have seen in real life?||Ni uwuhe musomo utazibagirwa wabonye mu buzima busanzwe?
+t|m|x|0|What is the most nervous you have been before a kiss?||Ni ryari wagize ubwoba bwinshi mbere yo gusoma?
+t|m|x|0|What is your most embarrassing moment on a date?||Ni ikihe gihe cyagukojeje isoni kurusha ibindi musohokanye?
+t|m|x|0|Have you ever had a crush on a friend's sibling?||Wigeze ukunda umuvandimwe w'inshuti yawe?
+t|m|x|0|What do you do when you like someone but are too shy to show it?||Ukora iki iyo ukunda umuntu ariko ufite isoni zo kubigaragaza?
+t|m|x|0|What is a love story from your life you never told anyone?||Ni iyihe nkuru y'urukundo y'ubuzima bwawe utigeze ubwira umuntu?
+t|m|x|0|Have you ever been in love with two people at the same time?||Wigeze ukunda abantu babiri mu gihe kimwe?
+t|d|x|0|What do you need from a partner that you are afraid to ask for?||Ni iki ukenera ku mukunzi wawe utinya gusaba?
+t|d|x|0|What is the hardest goodbye you have ever had in love?||Ni uwuhe musezero ukomeye kurusha indi mu rukundo?
+t|d|x|0|What makes you feel safe with someone?||Ni iki gituma wumva utekanye ku muntu?
+t|d|x|0|What is a part of yourself you only show to someone you love?||Ni ikihe gice cyawe ugaragariza gusa uwo ukunda?
+t|d|x|0|What did love feel like the first time you were sure of it?||Urukundo wumvise ute bwa mbere wizeye neza ko ukunda?
+t|d|x|0|What is a fear you have about getting close to someone?||Ni ubuhe bwoba ugira bwo kwegera umuntu cyane?
+t|d|x|0|What did you learn from your biggest heartbreak?||Wize iki mu gukomereka k'umutima gukomeye kurusha?
+t|d|x|0|What does a good partner do when you are sad?||Umukunzi mwiza akora iki iyo ubabaye?
+t|d|x|0|What is something you wish your past partners understood about you?||Ni iki wifuza ko abo mwakundanye mbere bari kumenya kuri wowe?
+t|d|x|0|What is your biggest dream for your future love life?||Ni iyihe nzozi zawe nini ku rukundo rwawe rw'ejo hazaza?
+t|d|x|0|How do you show love when words are hard?||Ugaragaza ute urukundo iyo amagambo agoye?
+t|d|x|0|What is something you forgave in love that was hard to forgive?||Ni iki wababariye mu rukundo cyari kigoye kubabarira?
+t|d|x|0|When do you feel most loved?||Ni ryari wumva ukunzwe cyane?
+t|d|x|0|What is something you will never accept in a relationship?||Ni iki utazigera wemera mu rukundo?
+t|d|x|0|What is the most honest thing you have said to someone you loved?||Ni ikihe kintu cy'ukuri kurusha ibindi wabwiye uwo wakundaga?
+t|d|x|0|What makes you lose interest in someone?||Ni iki gituma utakaza ubushake ku muntu?
+t|d|x|0|What is something you are still healing from in love?||Ni iki ukomeje gukira mu rukundo?
+t|d|x|0|Who taught you the most about love, and how?||Ni nde wakwigishije byinshi ku rukundo, kandi ate?
+t|d|x|0|What does respect look like in a romantic relationship?||Kubahana bigaragara bite mu rukundo?
+t|d|x|0|What do you want a partner to know about you from day one?||Ni iki wifuza ko umukunzi yamenya kuri wowe kuva ku munsi wa mbere?
+t|d|x|0|How do you handle it when someone you like does not like you back?||Ubyitwaramo ute iyo umuntu ukunda atagukunda?
+t|d|x|0|What is the bravest thing you have done for love?||Ni ikihe kintu cy'ubutwari kurusha wakoze kubera urukundo?
+t|d|x|0|What kind of love did you see growing up, and how did it shape you?||Ni urukundo rumeze rute wabonye ukura, kandi rwaguhinduye rute?
+t|d|x|0|What do you think makes attraction last for years?||Ni iki ubona gituma gukururana kumara imyaka myinshi?
+t|d|x|0|What would you do differently if you could restart your last relationship?||Wakora iki mu bundi buryo uramutse utangiye bundi bushya urukundo uheruka?
+t|d|x|0|What is a promise you want to make to your future partner?||Ni irihe sezerano wifuza kuzaha umukunzi wawe w'ejo hazaza?
+t|d|x|0|What is the hardest thing for you to say in love?||Ni iki kigoye kurusha ibindi kuvuga mu rukundo kuri wowe?
+t|d|x|0|What makes you feel close to someone without touching?||Ni iki gituma wumva wegereye umuntu mutakoranaho?
+t|d|x|0|How do you know you can trust someone with a secret about your heart?||Umenya ute ko ushobora kwizera umuntu ukamubwira ibanga ry'umutima wawe?
+t|d|x|0|What is a love song that describes your life right now?||Ni iyihe ndirimbo y'urukundo isobanura ubuzima bwawe ubu?
+t|d|x|0|What is one thing you need to hear more often from people who love you?||Ni iki kimwe ukeneye kumva kenshi ku bagukunda?
+t|d|x|0|What is the biggest sacrifice you would make for love?||Ni ikihe gitambo kinini wakwigomwa kubera urukundo?
+t|d|x|0|What is a moment you felt truly seen by someone?||Ni ikihe gihe wumvise umuntu akubona by'ukuri?
+t|d|x|0|What do you think love should never cost you?||Ni iki ubona urukundo rutagomba kugutwara?
+t|d|x|0|When did you last feel butterflies? What caused them?||Ni ryari uheruka kumva umutima utera cyane kubera urukundo? Byatewe n'iki?
+t|d|x|0|What is something you hope never changes about how you love?||Ni iki wifuza ko kitazahinduka mu buryo ukunda?
+t|d|x|0|What is a question you are afraid someone will ask you on a date?||Ni ikihe kibazo utinya ko umuntu yakubaza musohokanye?
+t|d|x|0|What is the kindest thing an ex did for you?||Ni ikihe kintu cyiza kurusha uwo mwakundanye mbere yakugiriye?
+t|d|x|0|How has your idea of love changed since you were a teenager?||Igitekerezo cyawe ku rukundo cyahindutse gute kuva ukiri ingimbi cyangwa umwangavu?
+t|d|x|0|What makes you feel desired without any words?||Ni iki gituma wumva wifuzwa nta magambo?
