@@ -4,6 +4,25 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versions: [Sem
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-05
+
+### Added
+- Full deck: 3,234 cards. Shy, friends (boys and girls) and couples 500+ each; elders, children and 18+ 400+ each. Half truths, half dares; levels easy/medium/deep 40/35/25.
+- Couples: sweet tier (touch 0-2) and close tier behind the 18+ switch (touch 3: kisses, forehead touch, whispers).
+- 18+ mode: flirty, non-explicit truths and dares; all touch is with the asker and passes the "Is this okay?" step.
+- Content targets and the 400-round simulation are now enforced in CI.
+
+### Changed
+- Web bundle budget raised to 700 KB gzip (D-018).
+
+## [0.2.0] - 2026-12-05
+
+### Added
+- Touch levels 0-3 with "Is this okay?" consent step; Skip swaps the card silently.
+- "Are you a couple?" question for 2 players; group-only cards hidden for 2 players.
+- No repeats across sessions, timer button with a gentle chime, how-to slides, larger text, forget history.
+- Talk-only dares removed; dares are actions.
+
 ## [0.1.0] - 2026-12-05
 
 ### Added
