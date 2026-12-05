@@ -82,6 +82,8 @@ jobs:
           CODE: ${{ steps.v.outputs.code }}
         run: |
           [ -d android ] || npx cap add android
+          J=android/app/src/main/java/rw/boring/app
+          mkdir -p "$J" && cp native/android/*.java "$J/"
           M=android/app/src/main/AndroidManifest.xml
           grep -q screenOrientation "$M" || sed -i '0,/<activity /s//<activity android:screenOrientation="portrait" /' "$M"
           sed -i -E "s/versionCode [0-9]+/versionCode $CODE/; s/versionName \"[^\"]*\"/versionName \"$V\"/" android/app/build.gradle

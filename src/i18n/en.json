@@ -137,5 +137,6 @@
   "settings.forget.done": "Done. All cards are new again.",
   "room.pair.q": "Just the two of you. Are you a couple?",
   "room.pair.yes": "Yes, we are",
-  "room.pair.no": "No, friends"
+  "room.pair.no": "No, friends",
+  "settings.vibration.test": "Test vibration"
 }

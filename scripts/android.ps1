@@ -30,6 +30,11 @@ if ($xml -notmatch 'screenOrientation') {
     Write-Host '    SKIP already set'
 }
 
+Write-Host '    Copying native code (keep-awake plugin)...'
+$javaDir = Join-Path $root 'android\app\src\main\java\rw\boring\app'
+New-Item -ItemType Directory -Force -Path $javaDir | Out-Null
+Copy-Item -Force (Join-Path $root 'native\android\*.java') $javaDir
+
 Write-Host '4/5 Syncing and building debug APK...'
 npx cap sync android
 if ($LASTEXITCODE -ne 0) { throw 'npx cap sync failed.' }

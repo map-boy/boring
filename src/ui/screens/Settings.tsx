@@ -1,7 +1,7 @@
 import { useApp } from '../context';
 import { LANG_LABELS } from '../../i18n';
 import { LANGS } from '../../engine';
-import { canVibrate } from '../../platform/feedback';
+import { canVibrate, vibrate } from '../../platform/feedback';
 import { clearSeen } from '../../platform/storage';
 import { useState } from 'react';
 
@@ -48,6 +48,11 @@ export function Settings({ onBack }: { onBack: () => void }) {
           {!vib && <small className="muted"> — {t('settings.vibration.ios')}</small>}
         </span>
       </label>
+      {vib && (
+        <button type="button" className="btn ghost small" onClick={() => vibrate(300)}>
+          📳 {t('settings.vibration.test')}
+        </button>
+      )}
       <label className="switch">
         <input
           type="checkbox"
