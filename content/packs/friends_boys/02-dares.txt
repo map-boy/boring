@@ -1,0 +1,125 @@
+# mode: friends_boys | batch 02 | dares, easy and medium
+# format: type|level|age|touch|en|fr|rw
+d|e|a|0|Do 15 push-ups. If you cannot, do knee push-ups and own it.|Fais 15 pompes. Sinon, sur les genoux, avec fierté.|Kora gusunika hasi inshuro 15. Niba bitashoboka, upfukame ubikore wishimye.
+d|e|a|0|Juggle a ball or a rolled-up sock with your feet 5 times.|Jongle 5 fois avec un ballon ou une chaussette roulée.|Konga umupira cyangwa isogisi izingiye ukoresheje ibirenge inshuro 5.
+d|e|a|0|Celebrate an imaginary goal like it won the World Cup.|Célèbre un but imaginaire comme une victoire en Coupe du monde.|Ishimire igitego cy'ibihimbano nk'aho cyatsindiye igikombe cy'isi.
+d|e|a|0|Move like a broken robot that keeps restarting for 20 seconds.|Bouge comme un robot cassé qui redémarre sans cesse pendant 20 secondes.|Genda nka robo yapfuye ihora yongera kwaka amasegonda 20.
+d|e|a|0|Walk like a bodybuilder to the door and back.|Marche comme un bodybuilder jusqu'à la porte et retour.|Genda nk'umuntu w'imikaya myinshi ugere ku rugi ugaruke.
+d|e|a|0|Speak like a sports commentator until your next turn.|Parle comme un commentateur sportif jusqu'à ton prochain tour.|Vuga nk'umusobanuzi w'imikino kugeza igihe uzongera gukina.
+d|e|a|0|Do 20 seconds of shadow boxing.|Fais 20 secondes de boxe dans le vide.|Igana kurwana iteramakofe mu kirere amasegonda 20.
+d|e|a|0|Do your best impression of a strict teacher.|Imite un prof très strict.|Igana mwarimu ukomeye cyane.
+d|e|a|0|Pose like a footballer on a sticker card for 10 seconds.|Prends la pose d'un footballeur sur une carte à collectionner 10 secondes.|Hagarara nk'umukinnyi w'umupira uri ku ifoto y'ikarita amasegonda 10.
+d|e|a|0|Air-drum your favourite song for 20 seconds.|Joue de la batterie imaginaire sur ta chanson préférée 20 secondes.|Igana kuvuza ingoma za kijyambere ku ndirimbo ukunda amasegonda 20.
+d|e|a|0|Do 10 squats with a cushion on your head.|Fais 10 flexions avec un coussin sur la tête.|Icara uhaguruke inshuro 10 ufite umusego ku mutwe.
+d|e|a|0|Spin a coin and catch it 3 times in a row.|Fais tourner une pièce et attrape-la 3 fois de suite.|Zunguza igiceri ugifate inshuro 3 zikurikirana.
+d|e|a|0|Do your best motorbike-taxi driver impression.|Imite un chauffeur de moto-taxi.|Igana umumotari.
+d|e|a|0|Walk like a penguin in a hurry.|Marche comme un pingouin pressé.|Genda nk'inyoni yo mu rubura yihuta.
+d|e||0|Rap 4 lines about the person on your left.|Rappe 4 lignes sur la personne à ta gauche.|Raperera umuntu uri ibumoso bwawe imirongo 4.
+d|e|a|0|Do a slow-motion penalty kick with commentary.|Tire un penalty au ralenti en commentant.|Tera penaliti gahoro cyane unasobanura.
+d|e|a|0|Hold a plank for 30 seconds.|Tiens la planche 30 secondes.|Rambura umubiri hasi amasegonda 30.
+d|e|a|0|Do your best dab, then your best old-school dance move.|Fais ton meilleur dab, puis ton meilleur pas de danse old-school.|Kora "dab" yawe nziza, hanyuma intambwe y'imbyino ya kera.
+d|e|a|0|Act like you just saw your crush walk in.|Fais comme si tu voyais entrer ton coup de cœur.|Igana umuntu ubonye uwo akunda yinjira.
+d|e|a|0|Make the sound of a crowd cheering for 10 seconds.|Fais le bruit d'une foule qui acclame pendant 10 secondes.|Kora urusaku rw'abafana bishimye amasegonda 10.
+d|e|a|0|Show your best muscle pose for a photo.|Montre ta meilleure pose musclée pour une photo.|Hagarara werekana imikaya yawe ufotorwa.
+d|e|a|0|Do 10 jumping jacks while counting backwards.|Fais 10 sauts écartés en comptant à l'envers.|Simbuka urambura amaboko inshuro 10 ubara usubira inyuma.
+d|e||1|Give the asker your best handshake-hug combo, the brother way.|Fais à celui qui demande ta meilleure accolade de frère.|Ramukanya n'uwakubajije umuhobere nk'abavandimwe.
+d|e|a|0|Pretend to be a goalkeeper diving for a save in slow motion.|Fais le gardien qui plonge au ralenti.|Igana umuzamu usimbuka afata umupira gahoro cyane.
+d|e|a|0|Do your best DJ intro for the next song.|Fais ta meilleure intro de DJ pour la prochaine chanson.|Kora intangiriro nziza nk'umuvanzi w'imiziki ku ndirimbo ikurikira.
+d|e|a|0|Wear your cap or a hat backwards until your next turn.|Porte ta casquette ou un chapeau à l'envers jusqu'à ton prochain tour.|Ambara ingofero uyihinduye kugeza igihe uzongera gukina.
+d|e|a|0|Do a dramatic slow-motion run across the room.|Cours de façon dramatique au ralenti à travers la pièce.|Iruka gahoro cyane mu buryo bukabije hakurya y'icyumba.
+d|e|a|0|Do your best wrestler entrance.|Fais ton entrée de catcheur.|Injira nk'umukinnyi w'imikino yo kurwana.
+d|e||0|Copy the walk of someone in the room until someone guesses who.|Imite la démarche de quelqu'un ici jusqu'à ce qu'on devine qui.|Igana uko umuntu uri hano agenda kugeza bamenye uwo ari we.
+d|e|a|0|Do 5 burpees.|Fais 5 burpees.|Kora imyitozo ya burpee inshuro 5.
+d|e|a|0|Make your best "I scored" face and hold it for 10 seconds.|Fais ta meilleure tête « j'ai marqué » et garde-la 10 secondes.|Kora isura y'"natsinze igitego" uyigumane amasegonda 10.
+d|e|a|0|Balance on one leg and do 5 arm circles.|Tiens sur une jambe et fais 5 cercles de bras.|Hagarara ku kaguru kamwe uzunguze amaboko inshuro 5.
+d|e|a|0|Act like a lion that just woke up and is hungry.|Fais le lion qui vient de se réveiller et a faim.|Igana intare ikangutse ishonje.
+d|e|a|0|Pretend to be a waiter balancing 5 plates.|Fais le serveur qui tient 5 assiettes en équilibre.|Igana umuseriveri utwaye amasahani 5 atagwa.
+d|e|a|0|Do a 15-second freestyle dance.|Fais 15 secondes de danse freestyle.|Bina uko wishakiye amasegonda 15.
+d|e||2|Arm wrestle the asker. Loser does 5 push-ups.|Bras de fer avec celui qui demande. Le perdant fait 5 pompes.|Mwe n'uwakubajije murushanwe imbaraga z'ukuboko. Utsinzwe asunike hasi inshuro 5.
+d|e|a|0|Do your best airplane-landing impression.|Imite un avion qui atterrit.|Igana indege imanuka.
+d|e|a|0|Sing the chorus of a song in a deep voice.|Chante le refrain d'une chanson avec une voix grave.|Ririmba inyikirizo y'indirimbo mu ijwi rinini.
+d|e|a|0|Pretend to be a nervous groom waiting at the wedding.|Fais le marié nerveux qui attend à son mariage.|Igana umukwe ufite ubwoba ategereje mu bukwe.
+d|e|a|0|Do 10 high knees, then 10 star jumps.|Fais 10 montées de genoux, puis 10 sauts en étoile.|Zamura amavi inshuro 10, hanyuma usimbuke urambura amaguru n'amaboko inshuro 10.
+d|e|a|0|Act out your favourite action movie scene in 15 seconds.|Joue ta scène d'action préférée en 15 secondes.|Erekana agace ka filime y'imirwano ukunda mu masegonda 15.
+d|e|a|0|Do your best slow-motion football tackle on a cushion.|Fais ton meilleur tacle au ralenti sur un coussin.|Igana gukuramo umupira umusego gahoro cyane.
+d|e|a|0|Pretend to lift the heaviest weight in the world.|Fais semblant de soulever le poids le plus lourd du monde.|Igana uteruye ikintu kiremereye kurusha ibindi ku isi.
+d|e||1|Do a fist bump with every player with a different sound each time.|Fais un check du poing avec chaque joueur avec un bruit différent.|Hura igipfunsi na buri mukinnyi ukora ijwi ritandukanye buri gihe.
+d|e|a|0|Do the worm, or try your best version of it.|Fais la chenille au sol, ou ta meilleure tentative.|Igana ikinyabwoya kigenda hasi uko ushoboye.
+d|e|a|0|Pretend you are a superstar arriving at the airport.|Fais la superstar qui arrive à l'aéroport.|Igana icyamamare kigeze ku kibuga cy'indege.
+d|e|a|0|Make a paper ball and score it in a cup from 2 metres.|Fais une boule de papier et marque dans un gobelet à 2 mètres.|Kora umupira w'urupapuro uwinjize mu gikombe uri muri metero 2.
+d|e|a|0|Pretend you are a chef whose cake just collapsed.|Fais le chef dont le gâteau vient de s'effondrer.|Igana umutetsi umaze kubona agatsima ke kagwa.
+d|e|a|0|Hold the most serious face you can while the group makes animal sounds for 20 seconds.|Garde ton air le plus sérieux pendant que le groupe fait des cris d'animaux 20 secondes.|Gumana isura ikomeye cyane mu gihe itsinda rikora amajwi y'inyamaswa amasegonda 20.
+d|e|a|0|Do your best moonwalk across the room.|Fais ton meilleur moonwalk à travers la pièce.|Genda usubira inyuma nko muri moonwalk hakurya y'icyumba.
+d|e|a|0|Act like a dog that wants to go for a walk.|Fais le chien qui veut aller se promener.|Igana imbwa ishaka gutembera.
+d|e|a|0|Do 10 sit-ups while humming a song.|Fais 10 abdos en fredonnant.|Kora imyitozo yo kwicara inshuro 10 uhongera.
+d|e|a|0|Pretend to be a tired student after a long exam.|Fais l'étudiant épuisé après un long examen.|Igana umunyeshuri unaniwe nyuma y'ikizamini kirekire.
+d|e|a|0|Do a victory walk around the room with your arms up.|Fais un tour de victoire dans la pièce bras levés.|Zenguruka icyumba uzamuye amaboko nk'uwatsinze.
+d|e|a|0|Pretend to be a news reporter at a crazy football match.|Fais le reporter à un match de foot fou.|Igana umunyamakuru uri ku mukino w'umupira udasanzwe.
+d|e|a|0|Do your best karate kick in slow motion.|Fais ton meilleur coup de pied de karaté au ralenti.|Tera umugeri wa karate gahoro cyane.
+d|e|a|0|Wear sunglasses or pretend to, and act cool until your next turn.|Porte des lunettes de soleil (ou fais semblant) et fais le cool jusqu'à ton tour.|Ambara amadarubindi y'izuba cyangwa ubyigane, wigire nk'umusore w'umunyamujyi kugeza igihe uzongera gukina.
+d|e|a|0|Do a tiny dance using only your eyebrows and shoulders.|Fais une petite danse seulement avec tes sourcils et tes épaules.|Bina ukoresheje ingohe n'intugu gusa.
+d|e||0|Pretend to be the asker scoring a goal.|Imite celui qui demande en train de marquer un but.|Igana uwakubajije atsinda igitego.
+d|e|a|0|Do 3 forward lunges and 3 backward lunges.|Fais 3 fentes avant et 3 fentes arrière.|Tera intambwe nini 3 imbere na 3 inyuma upfukamisha ivi.
+d|e|a|0|Pretend to be a taxi driver stuck in the worst traffic jam.|Fais le chauffeur de taxi coincé dans le pire embouteillage.|Igana umushoferi wa tagisi waheze mu muvundo ukomeye.
+d|e|a|0|Make your best "boss" face for a photo.|Fais ta meilleure tête de « boss » pour une photo.|Kora isura y'umuyobozi ukomeye ufotorwa.
+d|e|a|0|Do a dramatic fake injury like a footballer.|Simule une blessure dramatique comme un footballeur.|Igana umukinnyi w'umupira wigira nk'uwakomeretse.
+d|e|a|0|Pretend you are a referee giving a red card to a chair.|Fais l'arbitre qui donne un carton rouge à une chaise.|Igana umusifuzi uha intebe ikarita itukura.
+d|e|a|0|Do your best "too cool for school" walk.|Fais ta démarche « trop cool ».|Genda nk'umusore wiyemera cyane.
+d|e|a|0|Do a 10-second breakdance move, or a safe attempt.|Fais 10 secondes de breakdance, ou un essai prudent.|Kora intambwe ya breakdance amasegonda 10, cyangwa ugerageze witonze.
+d|e|a|0|Pretend to be a car salesman selling a cushion.|Fais le vendeur de voitures qui vend un coussin.|Igana umucuruzi w'imodoka ugurisha umusego.
+d|e|a|0|Act like you are in a music video for 15 seconds.|Fais comme si tu étais dans un clip pendant 15 secondes.|Igana umuntu uri muri videwo y'indirimbo amasegonda 15.
+d|e|a|1|Show the asker your best handshake and teach it to them.|Montre ta meilleure poignée de main à celui qui demande et apprends-la-lui.|Ereka uwakubajije uko uramukanya neza kurusha ubundi uramukanye na we.
+d|e|a|0|Do 20 seconds of fast feet like a footballer training.|Fais 20 secondes de pieds rapides comme à l'entraînement.|Kandagira vuba vuba nk'umukinnyi wiga amasegonda 20.
+d|e|a|0|Pretend you are a famous rapper leaving a party.|Fais le rappeur célèbre qui quitte une fête.|Igana umuraperi w'icyamamare uva mu birori.
+d|e|a|0|Do your best gorilla impression.|Imite un gorille.|Igana ingagi.
+d|e|a|0|Balance a phone or a book on your hand while you sit and stand.|Tiens un livre en équilibre sur ta main en t'asseyant et te levant.|Shyira igitabo ku kiganza wicare uhaguruke kitaguye.
+d|e|a|0|Pretend to be a security guard who takes his job too seriously.|Fais le vigile qui prend son travail trop au sérieux.|Igana umurinzi ufata akazi ke uko katari.
+d|e|a|0|Do your best wedding dance move.|Fais ton meilleur pas de danse de mariage.|Kora intambwe yawe nziza y'imbyino y'ubukwe.
+d|e|a|0|Pretend to be a cat chasing a laser dot.|Fais le chat qui poursuit un point laser.|Igana injangwe yirukankana akarebe k'urumuri.
+d|e|a|0|Do a superhero landing and hold it for 5 seconds.|Fais un atterrissage de super-héros et tiens 5 secondes.|Igwa hasi nk'intwari idasanzwe uhagarare amasegonda 5.
+d|e||0|Do 10 jumping jacks while the group counts in French.|Fais 10 sauts écartés pendant que le groupe compte en français.|Simbuka urambura amaboko inshuro 10 itsinda ribara mu Gifaransa.
+d|e|a|0|Act like you just won a phone in a raffle.|Fais comme si tu venais de gagner un téléphone à une tombola.|Igana umuntu utsindiye telefoni muri tombola.
+d|e|a|0|Pretend you are trying to sneak into your house late at night.|Fais semblant de rentrer discrètement chez toi tard le soir.|Igana umuntu winjira mu rugo yihishe nijoro.
+d|e|a|0|Do a slow-motion high jump over an imaginary bar.|Fais un saut en hauteur au ralenti.|Simbuka hejuru gahoro cyane nk'usimbuka umugozi utagaragara.
+d|e|a|0|Act out the end of a long day in fast-forward.|Mime la fin d'une longue journée en accéléré.|Erekana impera z'umunsi muremure vuba cyane.
+d|e|a|0|Pretend you are a coach giving a half-time speech, with gestures only.|Fais l'entraîneur à la mi-temps, seulement avec des gestes.|Igana umutoza utanga ijambo mu karuhuko ukoresheje ibimenyetso gusa.
+d|e|a|0|Do 10 calf raises and 10 toe taps.|Fais 10 montées sur la pointe des pieds et 10 tapes d'orteils.|Zamuka ku mano inshuro 10, hanyuma ukomange amano hasi inshuro 10.
+d|e|a|0|Pretend you are a soldier marching in a parade.|Fais le soldat qui défile.|Igana umusirikare ugenda mu karasisi.
+d|e|a|0|Strike 3 model poses in 10 seconds.|Prends 3 poses de mannequin en 10 secondes.|Hagarara mu buryo 3 bw'abanyamideli mu masegonda 10.
+d|e|a|0|Pretend to be a bodyguard protecting the asker for 20 seconds.|Fais le garde du corps de celui qui demande pendant 20 secondes.|Igana umurinzi w'uwakubajije amasegonda 20.
+d|e|a|0|Do your best old man walk.|Fais ta meilleure démarche de vieux monsieur.|Genda nk'umusaza.
+d|e|a|0|Pretend to be a mechanic fixing a car under a table.|Fais le mécanicien qui répare une voiture sous la table.|Igana umukanishi ukora imodoka munsi y'ameza.
+d|e|a|0|Throw a balled-up paper into a bin from 3 metres like a basketball star.|Lance une boule de papier dans une poubelle à 3 mètres comme une star du basket.|Tera urupapuro ruzingiye mu gakoni ka myanda uri muri metero 3 nk'umukinnyi wa basketi.
+d|e|a|0|Pretend to be a nervous student giving a presentation.|Fais l'élève nerveux qui fait un exposé.|Igana umunyeshuri ufite ubwoba utanga ikiganiro.
+d|e|a|0|Do a happy dance like your team just got promoted.|Fais une danse de joie comme si ton équipe montait de division.|Bina wishimye nk'aho ikipe yawe izamutse mu cyiciro.
+d|e|a|0|Pretend you are walking barefoot on sharp little stones.|Fais semblant de marcher sans chaussures sur de petits cailloux pointus.|Igana umuntu ugenda adakwese ku tubuye dutyaye.
+d|m||2|Tickle the asker's raised arm with your fingertips for 60 seconds while they try not to laugh.|Chatouille le bras levé de celui qui demande 60 secondes pendant qu'il essaie de ne pas rire.|Kirigita ukuboko uwakubajije yazamuye ukoresheje intoki amasegonda 60 agerageza kudaseka.
+d|m||2|Do push-ups while the asker counts and tries to make you laugh. Go until you laugh.|Fais des pompes pendant que celui qui demande compte et essaie de te faire rire. Jusqu'au premier rire.|Sunika hasi uwakubajije abara agerageza kugusetsa. Komeza kugeza usetse.
+d|m||0|Put earphones on the asker with loud music so they sing without hearing themselves. Record it on your own phone and play it back.|Mets des écouteurs à celui qui demande avec de la musique forte pour qu'il chante sans s'entendre. Filme sur ton téléphone et repasse.|Shyira utwumvirizo ku wakubajije umuziki uvuga cyane aririmbe atiyumva. Bifate kuri telefoni yawe hanyuma mubyumve.
+d|m||0|Have a no-blink contest with the asker. Loser does a twirl.|Concours sans cligner avec celui qui demande. Le perdant tourne sur lui-même.|Mwe n'uwakubajije murushanwe kudahumbya. Utsinzwe yizunguruka.
+d|m||2|Let the asker style your hair any way they want and keep it for the rest of the game.|Laisse celui qui demande te coiffer comme il veut et garde la coiffure jusqu'à la fin.|Reka uwakubajije agusokoze uko ashaka ugumane uwo musatsi kugeza umukino urangiye.
+d|m||0|Move and sound like a pirate until your next turn.|Bouge et parle comme un pirate jusqu'à ton prochain tour.|Kora nka rushimusi wo mu nyanja mu migendere no mu ijwi kugeza igihe uzongera gukina.
+d|m||1|Play thumb war with each friend. Lose once and you do 10 squats.|Fais une guerre des pouces avec chaque ami. Une défaite et tu fais 10 flexions.|Kina intambara y'igikumwe na buri nshuti. Utsinzwe rimwe ukora kwicara uhaguruka inshuro 10.
+d|m||0|Do your best impression of a friend here until they guess it is them.|Imite un ami ici jusqu'à ce qu'il devine que c'est lui.|Igana inshuti iri hano kugeza imenye ko ari yo.
+d|m||0|Dance with no music for 1 minute like it is your favourite song.|Danse sans musique 1 minute comme sur ta chanson préférée.|Bina nta muziki mu munota 1 nk'aho ari indirimbo ukunda.
+d|m||0|Lip-sync a love song to your friend on the right with full drama.|Fais un play-back d'une chanson d'amour à l'ami à ta droite, avec beaucoup de drame.|Igana kuririmbira inshuti iri iburyo bwawe indirimbo y'urukundo n'amarangamutima menshi.
+d|m||2|Feed the asker a spoon of something while both of you keep a straight face.|Donne une cuillerée à celui qui demande en gardant tous les deux votre sérieux.|Gaburira uwakubajije ikiyiko kimwe cy'ikiryo mwembi mutaseka.
+d|m||0|Wear your socks on your ears until your next turn.|Mets tes chaussettes sur tes oreilles jusqu'à ton prochain tour.|Shyira amasogisi ku matwi kugeza igihe uzongera gukina.
+d|m||0|Sing the national anthem or a school song in a funny voice, respectfully.|Chante un chant d'école avec une voix drôle, avec respect.|Ririmba indirimbo yo ku ishuri mu ijwi risekeje, wubaha.
+d|m||0|Hold a wall sit for 45 seconds.|Tiens la chaise contre le mur 45 secondes.|Icara ku ntebe itagaragara wegamiye urukuta amasegonda 45.
+d|m||2|Arm wrestle with your other hand. Loser sings a chorus.|Bras de fer avec ton autre main. Le perdant chante un refrain.|Murushanwe imbaraga z'ukuboko mukoresheje ikindi kiganza. Utsinzwe aririmba inyikirizo.
+d|m||0|Present your outfit like it is a world fashion show.|Présente ta tenue comme à un grand défilé mondial.|Erekana imyambaro yawe nk'uri mu imurika ry'imideli ry'isi.
+d|m||1|Invent a 5-move handshake with the asker and do it without a mistake.|Inventez une poignée de main en 5 mouvements et faites-la sans erreur.|Mwe n'uwakubajije muhimbe uburyo bwo kuramukanya bw'intambwe 5 mububike nta kwibeshya.
+d|m||0|Do 20 squats while the group sings for you.|Fais 20 flexions pendant que le groupe chante pour toi.|Icara uhaguruke inshuro 20 itsinda rikuririmbira.
+d|m||0|Mime a whole football match in 30 seconds, including the fans.|Mime un match de foot entier en 30 secondes, supporters compris.|Erekana umukino wose w'umupira mu masegonda 30, harimo n'abafana.
+d|m||0|Do your best catwalk while everyone hums runway music.|Défile pendant que tout le monde fredonne une musique de défilé.|Genda nk'umunyamideli abandi bahongera umuziki w'imurika.
+d|m||0|Dance to whatever song the asker hums for 30 seconds.|Danse 30 secondes sur la chanson que fredonne celui qui demande.|Bina ku ndirimbo uwakubajije ahongera amasegonda 30.
+d|m||0|Do 10 push-ups, clapping after each one if you can.|Fais 10 pompes, en tapant des mains après chacune si tu peux.|Sunika hasi inshuro 10, ukoma amashyi nyuma ya buri imwe niba ubishoboye.
+d|m||0|Show the last meme you saved and explain it with gestures only.|Montre le dernier mème enregistré et explique-le avec des gestes.|Erekana ishusho isekeje uheruka kubika uyisobanure ukoresheje ibimenyetso gusa.
+d|m||0|Pretend to propose to the asker with a bottle cap ring.|Fais semblant de demander celui qui demande en mariage avec une bague en capsule.|Igana gusaba uwakubajije kukubera umugeni ukoresheje impeta y'umufuniko.
+d|m||0|Do a 30-second stand-up routine about your worst haircut.|Fais 30 secondes de stand-up sur ta pire coupe de cheveux.|Kora urwenya rw'amasegonda 30 ku kogoshwa kubi wigeze ugira.
+d|m||0|Pretend to be a drill sergeant leading everyone in 10 jumping jacks.|Fais le sergent qui fait faire 10 sauts écartés à tout le monde.|Igana umusirikare ukomeye uyobora bose gusimbuka inshuro 10.
+d|m||0|Balance a cup on your head and walk 5 steps.|Tiens un gobelet sur ta tête et fais 5 pas.|Shyira igikombe ku mutwe utere intambwe 5 kitaguye.
+d|m||0|Do your best slow-motion action movie fight with the asker, no contact.|Combat de film au ralenti avec celui qui demande, sans contact.|Rwana gahoro cyane n'uwakubajije nko muri filime mudakoranyeho.
+d|m||0|Pretend you are a famous chef rating the asker's breakfast.|Fais le chef célèbre qui note le petit-déjeuner de celui qui demande.|Igana umutetsi w'icyamamare utanga amanota ku mafunguro ya mu gitondo y'uwakubajije.
+d|m||0|Draw a portrait of the asker with your eyes closed and give it to them.|Dessine celui qui demande les yeux fermés et donne-lui le dessin.|Shushanya uwakubajije uhumirije umuhe iyo shusho.

@@ -1,0 +1,225 @@
+# mode: friends_boys | batch 01 | truths, easy, medium, deep
+# format: type|level|age|touch|en|fr|rw
+t|e||0|Which footballer's skills would you steal for one match? No need to name them, describe the move.|Quel geste de footballeur volerais-tu pour un match ? Décris le geste.|Ni ubuhe buhanga bw'umukinnyi w'umupira wakwiba mu mukino umwe? Sobanura uko akina.
+t|e||0|What is the most you have ever eaten in one sitting?|Quelle est la plus grosse quantité que tu as mangée d'un coup ?|Ni ibiryo bingana iki byinshi kurusha ibindi wariye icyarimwe?
+t|e||0|Who here would win a race to the shop?|Qui ici gagnerait une course jusqu'à la boutique ?|Ni nde hano wasiganwa akagera ku iduka mbere?
+t|e||0|What is your secret skill in the kitchen, if any?|Quel est ton talent secret en cuisine, s'il y en a un ?|Ni ubuhe buhanga bwawe bw'ibanga mu gikoni, niba buhari?
+t|e||0|What is the best game you ever played on a console or phone?|Quel est le meilleur jeu vidéo auquel tu as joué ?|Ni uwuhe mukino mwiza kurusha iyindi wakinnye kuri konsole cyangwa telefoni?
+t|e||0|Which shoes do you love the most?|Quelles chaussures aimes-tu le plus ?|Ni izihe nkweto ukunda kurusha izindi?
+t|e||0|Who in this group has the best laugh?|Qui dans ce groupe a le meilleur rire ?|Ni nde muri iri tsinda useka neza kurusha abandi?
+t|e||0|What is the funniest thing you have seen at a match?|Quelle est la chose la plus drôle vue à un match ?|Ni ikihe kintu gisekeje kurusha ibindi wabonye ku mukino?
+t|e||0|What is your favourite thing to do on a free afternoon?|Que préfères-tu faire un après-midi libre ?|Ni iki ukunda gukora nyuma ya saa sita idafite akazi?
+t|e||0|If you had your own YouTube channel, what would it be about?|Si tu avais ta chaîne vidéo, de quoi parlerait-elle ?|Uramutse ufite umuyoboro wawe wa videwo, wavuga ku ki?
+t|e||0|Which team do you support, and why?|Quelle équipe soutiens-tu, et pourquoi ?|Ni iyihe kipe ufana, kandi kubera iki?
+t|e||0|What would your wrestling or boxing ring name be?|Quel serait ton nom de catcheur ou de boxeur ?|Wakwitwa irihe zina mu mikino yo kurwana?
+t|e||0|Who here is the best dancer, honestly?|Qui ici danse le mieux, honnêtement ?|Mu by'ukuri, ni nde hano uzi kubyina kurusha abandi?
+t|e||0|What is the most useless thing you own?|Quel est l'objet le plus inutile que tu possèdes ?|Ni ikihe kintu kitagira akamaro kurusha ibindi utunze?
+t|e||0|What is your go-to meal when you cook alone?|Quel est ton plat de base quand tu cuisines seul ?|Ni ibihe biryo uhora uteka iyo uri wenyine?
+t|e||0|Which song gets you hyped before a game or exam?|Quelle chanson te motive avant un match ou un examen ?|Ni iyihe ndirimbo igutera imbaraga mbere y'umukino cyangwa ikizamini?
+t|e||0|What is the coolest place you have been to?|Quel est l'endroit le plus cool où tu es allé ?|Ni ahantu he heza kurusha ahandi wigeze ujya?
+t|e||0|Who here takes the longest to get ready?|Qui ici met le plus de temps à se préparer ?|Ni nde hano umara igihe kirekire yitegura?
+t|e||0|What car or motorbike would you buy first?|Quelle voiture ou moto achèterais-tu en premier ?|Ni iyihe modoka cyangwa moto wagura mbere?
+t|e||0|What is your best excuse ever for being late?|Quelle est ta meilleure excuse pour un retard ?|Ni iyihe mpamvu nziza kurusha izindi wigeze utanga ukererewe?
+t|e||0|What snack would you fight for?|Pour quel en-cas te battrais-tu ?|Ni ikihe kiryo cyoroheje warwanira?
+t|e||0|What is the best nickname in this group?|Quel est le meilleur surnom de ce groupe ?|Ni irihe zina ry'akabyiniriro ryiza kurusha ayandi muri iri tsinda?
+t|e||0|What was your favourite cartoon growing up?|Quel était ton dessin animé préféré en grandissant ?|Ni iyihe filime y'amashusho wakundaga ukura?
+t|e||0|What sport would you be terrible at?|Dans quel sport serais-tu nul ?|Ni uwuhe mukino utashobora na gato?
+t|e||0|Who here would survive the longest without a phone?|Qui ici survivrait le plus longtemps sans téléphone ?|Ni nde hano wamara igihe kirekire nta telefoni?
+t|e||0|What is your favourite chapati or brochette spot?|Quel est ton endroit préféré pour les chapatis ou brochettes ?|Ni ahantu he ukunda kurira chapati cyangwa burusheti?
+t|e||0|What is the best film you watched with friends?|Quel est le meilleur film vu avec des amis ?|Ni iyihe filime nziza kurusha izindi warebanye n'inshuti?
+t|e||0|What is a dance move you are secretly proud of?|De quel pas de danse es-tu secrètement fier ?|Ni iyihe ntambwe y'imbyino wishimira mu ibanga?
+t|e||0|If you could master one instrument overnight, which one?|Si tu pouvais maîtriser un instrument en une nuit, lequel ?|Uramutse ushobora kumenya gucuranga igikoresho kimwe mu ijoro rimwe, cyaba ikihe?
+t|e||0|What job would you be great at but never tried?|Dans quel métier serais-tu excellent sans jamais l'avoir essayé ?|Ni uwuhe murimo wakora neza utarigeze ugerageza?
+t|e||0|What is the best thing about your neighbourhood?|Quelle est la meilleure chose de ton quartier ?|Ni ikihe kintu cyiza kurusha ibindi ku gace utuyemo?
+t|e||0|Who here would be the best leader of the group chat?|Qui ici serait le meilleur chef du groupe de discussion ?|Ni nde hano wayobora neza itsinda ryanyu ryo kuganirira kuri telefoni?
+t|e||0|What is the hardest exam you ever passed?|Quel est l'examen le plus dur que tu as réussi ?|Ni ikihe kizamini gikomeye kurusha ibindi watsinze?
+t|e||0|What was your best goal or best play ever?|Quel a été ton plus beau but ou ta meilleure action ?|Ni ikihe gitego cyiza cyangwa umukino mwiza kurusha iyindi wigeze ukina?
+t|e||0|What do you always order at a party?|Que prends-tu toujours à une fête ?|Ni iki uhora ufata mu birori?
+t|e||0|Which superhero is the most overrated?|Quel super-héros est le plus surcoté ?|Ni iyihe ntwari yo muri filime ihabwa agaciro karenze?
+t|e||0|What would your dream room look like?|À quoi ressemblerait ta chambre de rêve ?|Icyumba cyawe urota cyaba kimeze gite?
+t|e||0|What is a sport you want to try?|Quel sport veux-tu essayer ?|Ni uwuhe mukino wifuza kugerageza?
+t|e||0|What is the best advice an older brother or cousin gave you?|Quel est le meilleur conseil d'un grand frère ou cousin ?|Ni iyihe nama nziza kurusha izindi mukuru wawe cyangwa mubyara wawe yakugiriye?
+t|e||0|Who here would you pick first for a football team?|Qui ici choisirais-tu en premier pour une équipe de foot ?|Ni nde hano wahitamo mbere mu ikipe y'umupira?
+t|e||0|What is your favourite way to spend a rainy weekend?|Comment aimes-tu passer un week-end pluvieux ?|Ukunda kumara ute impera z'icyumweru imvura igwa?
+t|e||0|What is the most fun free thing to do in your town?|Quelle est l'activité gratuite la plus fun de ta ville ?|Ni ikihe gikorwa gishimishije kidasaba ikiguzi mu mujyi wanyu?
+t|e||0|Which game do you always lose?|À quel jeu perds-tu toujours ?|Ni uwuhe mukino uhora utsindwa?
+t|e||0|What is your dream holiday with the boys?|Quelles seraient tes vacances de rêve entre potes ?|Ni ikihe kiruhuko urota hamwe n'inshuti zawe z'abahungu?
+t|e||0|What is the best haircut you ever had?|Quelle a été ta meilleure coupe de cheveux ?|Ni ukuhe kogoshwa kwiza kurusha ukundi wigeze ugira?
+t|e||0|Which family dish do you miss when you are away?|Quel plat familial te manque quand tu es loin ?|Ni ibihe biryo byo mu rugo ukumbura iyo uri kure?
+t|e||0|What is the best gift you ever got from a friend?|Quel est le plus beau cadeau d'un ami ?|Ni iyihe mpano nziza kurusha izindi wahawe n'inshuti?
+t|e||0|What is your favourite way to cool down after sport?|Comment aimes-tu récupérer après le sport ?|Ukunda kuruhuka ute nyuma y'imikino?
+t|e||0|Who in this group is the best storyteller?|Qui dans ce groupe raconte le mieux les histoires ?|Ni nde muri iri tsinda uzi kuvuga inkuru kurusha abandi?
+t|e||0|Which TV series could you watch all over again?|Quelle série pourrais-tu revoir entièrement ?|Ni uruhe rukurikirane rwa filime wakongera kureba rwose?
+t|e||0|What is a trend you never understood?|Quelle mode n'as-tu jamais comprise ?|Ni iyihe moderi utigeze wumva?
+t|e||0|What is your loudest celebration ever?|Quelle a été ta célébration la plus bruyante ?|Ni ibihe byishimo byawe byasakuje kurusha ibindi?
+t|e||0|If you could swap lives with someone here for a day, who?|Si tu pouvais échanger ta vie avec quelqu'un ici un jour, qui ?|Uramutse ushobora guhinduranya ubuzima n'umuntu uri hano umunsi umwe, yaba nde?
+t|e||0|What is a food you will never try?|Quel aliment ne goûteras-tu jamais ?|Ni ibihe biryo utazigera usogongera?
+t|e||0|Who here is most likely to become famous?|Qui ici a le plus de chances de devenir célèbre ?|Ni nde hano ushobora kuzaba icyamamare?
+t|e||0|What is a skill you taught yourself?|Quelle compétence as-tu apprise seul ?|Ni ubuhe bumenyi wiyigishije?
+t|e||0|What is your morning routine in 3 words?|Quelle est ta routine du matin en 3 mots ?|Ibyo ukora mu gitondo ni ibihe mu magambo 3?
+t|e||0|What is your favourite outfit to go out in?|Quelle est ta tenue préférée pour sortir ?|Ni iyihe myambaro ukunda gusohokana?
+t|e||0|What is a game from childhood you still play?|Quel jeu d'enfance joues-tu encore ?|Ni uwuhe mukino wo mu bwana ugikina?
+t|e||0|What is the strangest thing in your bag right now?|Quelle est la chose la plus étrange dans ton sac maintenant ?|Ni ikihe kintu kidasanzwe kiri mu gikapu cyawe ubu?
+t|e||0|Who here gives the worst advice?|Qui ici donne les pires conseils ?|Ni nde hano utanga inama mbi kurusha abandi?
+t|e||0|Which country would you love to play football in?|Dans quel pays aimerais-tu jouer au foot ?|Ni ikihe gihugu wifuza gukiniramo umupira?
+t|e||0|What is the best joke you heard this month?|Quelle est la meilleure blague entendue ce mois-ci ?|Ni uruhe rwenya rwiza kurusha urundi wumvise uku kwezi?
+t|e||0|What would you do with a full day off and no plans?|Que ferais-tu d'une journée libre sans projets ?|Wakora iki ufite umunsi wose w'ikiruhuko nta gahunda?
+t|e||0|What chore do you do the best?|Quelle tâche fais-tu le mieux ?|Ni uwuhe murimo wo mu rugo ukora neza kurusha iyindi?
+t|e||0|What is the most epic thing you saw this year?|Quelle est la chose la plus épique vue cette année ?|Ni ikihe kintu gitangaje kurusha ibindi wabonye uyu mwaka?
+t|e||0|Who here would you trust to cut your hair?|À qui ici confierais-tu ta coupe de cheveux ?|Ni nde hano wakwizera akakogosha?
+t|e||0|What is the most fun way to travel?|Quelle est la façon la plus amusante de voyager ?|Ni ubuhe buryo bushimishije kurusha ubundi bwo gukora urugendo?
+t|e||0|What is your favourite thing to do at a wedding?|Que préfères-tu faire à un mariage ?|Ni iki ukunda gukora mu bukwe?
+t|e||0|Which app would you delete if you had to pick one?|Quelle appli supprimerais-tu s'il fallait en choisir une ?|Ni iyihe porogaramu wasiba uramutse ugomba guhitamo imwe?
+t|e||0|What would your walk-out song be?|Quelle serait ta chanson d'entrée ?|Ni iyihe ndirimbo wakwinjiriraho nk'umukinnyi?
+t|e||0|Who here is the biggest foodie?|Qui ici est le plus gourmand ?|Ni nde hano ukunda ibiryo kurusha abandi?
+t|e||0|What is the best sound in the world?|Quel est le meilleur son du monde ?|Ni irihe jwi ryiza kurusha ayandi ku isi?
+t|e||0|What is your favourite drink at a party?|Quelle est ta boisson préférée en soirée ?|Ni iki ukunda kunywa mu birori?
+t|e||0|What is the best thing you cooked this year?|Quelle est la meilleure chose que tu as cuisinée cette année ?|Ni ibihe biryo byiza kurusha ibindi wateguye uyu mwaka?
+t|e||0|Which of your friends would win a dance battle?|Lequel de tes amis gagnerait une battle de danse ?|Ni iyihe nshuti yawe yatsinda irushanwa ry'imbyino?
+t|e||0|What would be your superhero weakness?|Quelle serait ta faiblesse de super-héros ?|Intege nke zawe zaba izihe uramutse uri intwari idasanzwe?
+t|e||0|Which sport looks easy but is not?|Quel sport a l'air facile mais ne l'est pas ?|Ni uwuhe mukino usa n'uworoshye kandi utoroshye?
+t|e||0|What is the first thing you would build with unlimited Lego?|Que construirais-tu en premier avec des Lego illimités ?|Ni iki wakubaka mbere ufite ibikinisho byo kubaka bitagira umupaka?
+t|e||0|What is a show you are embarrassed to love?|Quelle émission as-tu honte d'adorer ?|Ni ikihe kiganiro ukunda ariko kigutera isoni?
+t|e||0|Who here would be the best coach?|Qui ici serait le meilleur entraîneur ?|Ni nde hano waba umutoza mwiza?
+t|e||0|Which is better: beans with rice or beans with plantain?|C'est mieux : haricots et riz ou haricots et banane plantain ?|Ni iki cyiza: ibishyimbo n'umuceri cyangwa ibishyimbo n'ibitoki?
+t|e||0|What would you name your future dog?|Comment appellerais-tu ton futur chien ?|Wakwita ute imbwa yawe y'ejo hazaza?
+t|e||0|Who here has the worst taste in music?|Qui ici a les pires goûts musicaux ?|Ni nde hano ufite uburyohe bubi mu muziki?
+t|e||0|What is a hobby you started and quit?|Quel loisir as-tu commencé puis abandonné ?|Ni ikihe kintu cyo kwidagadura watangiye ukakireka?
+t|e||0|What do you like most about your group of boys?|Qu'aimes-tu le plus dans ta bande de garçons ?|Ni iki ukunda cyane ku itsinda ryawe ry'abahungu?
+t|e||0|What is a challenge you would take for fun?|Quel défi relèverais-tu pour le fun ?|Ni ikihe gikorwa gitinyutse wakora wishimisha?
+t|e||0|What was your first video game?|Quel a été ton premier jeu vidéo ?|Umukino wawe wa mbere wa videwo wari uwuhe?
+t|e||0|What is the coolest fact you know?|Quel est le fait le plus cool que tu connais ?|Ni ikihe kintu gitangaje kurusha ibindi uzi?
+t|e||0|What is the hardest workout you ever did?|Quel est l'entraînement le plus dur que tu as fait ?|Ni iyihe myitozo ikomeye kurusha iyindi wigeze ukora?
+t|m||0|Have you ever had a crush on someone's sister or cousin? Yes or no.|As-tu déjà craqué pour la sœur ou cousine d'un ami ? Oui ou non.|Wigeze ukunda mushiki cyangwa mubyara w'inshuti yawe? Yego cyangwa oya.
+t|m||0|What is the most embarrassing thing you did to impress someone?|Quelle est la chose la plus gênante faite pour impressionner quelqu'un ?|Ni ikihe kintu cyagukojeje isoni wakoze ushaka gushimisha umuntu?
+t|m||0|When did you last lie to your parents? About what?|Quand as-tu menti à tes parents pour la dernière fois ? Sur quoi ?|Ni ryari uheruka kubeshya ababyeyi bawe? Ku ki?
+t|m||0|What is the dumbest challenge you lost to a friend?|Quel est le défi le plus bête perdu contre un ami ?|Ni irihe rushanwa risekeje kurusha ayandi watsinzwe n'inshuti?
+t|m||0|Who in this group do you go to for advice?|À qui dans ce groupe demandes-tu conseil ?|Ni nde muri iri tsinda usaba inama?
+t|m||0|What is something you pretend not to care about?|Qu'est-ce que tu fais semblant de ne pas importer ?|Ni iki wigira nk'udahangayikishijwe na cyo?
+t|m||0|What is the worst thing you did at school that nobody found out?|Quelle est la pire chose faite à l'école sans que personne le sache ?|Ni ikihe kintu kibi wakoze ku ishuri ntawe ubimenye?
+t|m||0|What is a rumour about you that was not true?|Quelle rumeur sur toi était fausse ?|Ni ibihe bihuha byakuvuzweho bitari ukuri?
+t|m||0|Which friend here have you known the longest, and how did you meet?|Quel ami ici connais-tu depuis le plus longtemps, et comment vous êtes-vous rencontrés ?|Ni iyihe nshuti hano umaze igihe kirekire uzi, kandi mwahuye mute?
+t|m||0|What is your biggest insecurity about how you look?|Quel est ton plus grand complexe physique ?|Ni iki kigutera isoni kurusha ibindi ku bijyanye n'uko usa?
+t|m||0|What silly game do you still play with your boys?|À quel jeu idiot joues-tu encore avec tes potes ?|Ni uwuhe mukino w'ubusa ugikina n'inshuti zawe?
+t|m||0|Have you ever cried at a film? Which one?|As-tu déjà pleuré devant un film ? Lequel ?|Wigeze urira ureba filime? Iyihe?
+t|m||0|What is a dream you gave up on?|Quel rêve as-tu abandonné ?|Ni izihe nzozi wiretse?
+t|m||0|What is the worst text you ever sent?|Quel est le pire message que tu aies envoyé ?|Ni ubuhe butumwa bubi kurusha ubundi wigeze wohereza?
+t|m||0|Who here would you never lend your shoes to?|À qui ici ne prêterais-tu jamais tes chaussures ?|Ni nde hano utazigera utiza inkweto zawe?
+t|m||0|What is the best thing your dad or uncle taught you?|Quelle est la meilleure chose apprise de ton père ou ton oncle ?|Ni ikihe kintu cyiza kurusha ibindi so cyangwa nyokorome yakwigishije?
+t|m||0|Have you ever been dumped? How did you handle it?|T'es-tu déjà fait larguer ? Comment as-tu réagi ?|Wigeze utandukana n'uwo mukundana atari wowe ubishatse? Wabyakiriye ute?
+t|m||0|What is a habit of yours your friends make fun of?|Quelle habitude à toi tes amis moquent-ils ?|Ni iyihe ngeso yawe inshuti zawe zigusekaho?
+t|m||0|What is the most awkward moment you had with a girl you liked?|Quel a été ton moment le plus gênant avec une fille qui te plaisait ?|Ni ikihe gihe cyagukojeje isoni kurusha ibindi imbere y'umukobwa wakundaga?
+t|m||0|What is something you are better at than people think?|Dans quoi es-tu meilleur que les gens ne le pensent ?|Ni iki uzi gukora neza kurusha uko abantu babitekereza?
+t|m||0|What did you want to be at 12, and what happened?|Que voulais-tu être à 12 ans, et que s'est-il passé ?|Wifuzaga kuba iki ufite imyaka 12, kandi byagenze bite?
+t|m||0|What is the stupidest injury you ever had?|Quelle est ta blessure la plus bête ?|Ni ikihe gikomere gisekeje kurusha ibindi wigeze ugira?
+t|m||0|What is the biggest argument you had with a friend here?|Quelle a été ta plus grosse dispute avec un ami ici ?|Ni izihe mpaka zikomeye kurusha izindi wagiranye n'inshuti iri hano?
+t|m||0|Have you ever pretended to know a song you did not know?|As-tu déjà fait semblant de connaître une chanson ?|Wigeze wigira nk'uzi indirimbo utazi?
+t|m||0|What is your most used excuse to skip something?|Quelle est ton excuse préférée pour éviter quelque chose ?|Ni iyihe mpamvu ukunda gutanga ngo wikureho ikintu?
+t|m||0|What is the worst date or hangout you ever had?|Quel a été ton pire rendez-vous ou ta pire sortie ?|Ni ukuhe gusohoka kubi kurusha ukundi wigeze ugira?
+t|m||0|What is the most jealous you have ever been of a friend?|Quand as-tu été le plus jaloux d'un ami ?|Ni ryari wagiriye inshuti ishyari cyane?
+t|m||0|What is a secret talent you hide from your friends?|Quel talent caches-tu à tes amis ?|Ni iyihe mpano uhisha inshuti zawe?
+t|m||0|What would you do if you won a scholarship abroad tomorrow?|Que ferais-tu si tu gagnais une bourse à l'étranger demain ?|Wakora iki uramutse ubonye buruse yo kwiga hanze ejo?
+t|m||0|What is the meanest thing you said to someone and regret?|Quelle est la chose la plus méchante que tu as dite et regrettes ?|Ni ikihe kintu kibi kurusha ibindi wabwiye umuntu ukabyicuza?
+t|m||0|Who was your first crush? Just their first initial.|Qui a été ton premier coup de cœur ? Juste l'initiale.|Ni nde wakunze bwa mbere? Inyuguti ya mbere y'izina gusa.
+t|m||0|What is something your mum does that you secretly love?|Que fait ta mère que tu aimes en secret ?|Ni iki nyoko akora ukunda mu ibanga?
+t|m||0|What is the biggest risk you took this year?|Quel est le plus grand risque pris cette année ?|Ni ikihe kintu gitinyutse kurusha ibindi wakoze uyu mwaka?
+t|m||0|Which friend here would you want next to you in a fight for a good cause?|Quel ami ici voudrais-tu à tes côtés pour défendre une bonne cause ?|Ni iyihe nshuti hano wifuza ko yaba iruhande rwawe uharanira impamvu nziza?
+t|m||0|What is the strangest thing you believed as a kid?|Quelle est la chose la plus étrange que tu croyais enfant ?|Ni ikihe kintu kidasanzwe wemeraga ukiri umwana?
+t|m||0|What is the longest you have stayed angry at a friend?|Combien de temps es-tu resté fâché contre un ami au maximum ?|Ni igihe kingana iki kirekire wamaze urakariye inshuti?
+t|m||0|What was your most embarrassing moment at a party?|Quel a été ton moment le plus gênant en soirée ?|Ni ikihe gihe cyagukojeje isoni kurusha ibindi mu birori?
+t|m||0|What is the worst present you gave someone?|Quel est le pire cadeau que tu as offert ?|Ni iyihe mpano mbi kurusha izindi wahaye umuntu?
+t|m||0|Have you ever been scared of a girl's father or brother?|As-tu déjà eu peur du père ou du frère d'une fille ?|Wigeze utinya so cyangwa musaza w'umukobwa?
+t|m||0|What is a song you know every word to but would never admit?|Quelle chanson connais-tu par cœur sans jamais l'avouer ?|Ni iyihe ndirimbo uzi amagambo yayo yose ariko utakwemera?
+t|m||0|Which teacher's words still push you today?|Quels mots d'un prof te poussent encore aujourd'hui ?|Ni ayahe magambo ya mwarimu agikomeza kugutera imbaraga n'ubu?
+t|m||0|What is your biggest regret from school?|Quel est ton plus grand regret de l'école ?|Ni iki wicuza kurusha ibindi wakoze ku ishuri?
+t|m||0|Have you ever let a friend take the blame for you?|As-tu déjà laissé un ami prendre la faute pour toi ?|Wigeze ureka inshuti ikaryozwa ikosa ryawe?
+t|m||0|Who here would you call at 3 a.m.?|Qui ici appellerais-tu à 3 heures du matin ?|Ni nde hano wahamagara saa cyenda z'ijoro?
+t|m||0|What did you do with your first earnings?|Qu'as-tu fait de ton premier gain ?|Wakoresheje iki ibyo wahembwe bwa mbere?
+t|m||0|What is the biggest thing you pretended to understand?|Quelle est la plus grande chose que tu as fait semblant de comprendre ?|Ni ikihe kintu gikomeye wigize nk'uwumva kandi utumva?
+t|m||0|What is a weird habit you have when you are alone?|Quelle habitude bizarre as-tu quand tu es seul ?|Ni iyihe ngeso idasanzwe ugira iyo uri wenyine?
+t|m||0|What would you change about yourself if you could?|Que changerais-tu chez toi si tu pouvais ?|Wahindura iki kuri wowe uramutse ubishoboye?
+t|m||0|What is something you do to look tougher than you are?|Que fais-tu pour paraître plus dur que tu ne l'es ?|Ni iki ukora ngo ugaragare nk'ukomeye kurusha uko uri?
+t|m||0|What is a nickname you hated?|Quel surnom détestais-tu ?|Ni irihe zina ry'akabyiniriro wangaga?
+t|m||0|Who here do you think is secretly the smartest?|Qui ici est secrètement le plus intelligent selon toi ?|Utekereza ko ari nde hano ufite ubwenge bwinshi mu ibanga?
+t|m||0|Have you ever lost something a friend lent you?|As-tu déjà perdu quelque chose qu'un ami t'avait prêté ?|Wigeze utakaza ikintu inshuti yakugurije?
+t|m||0|What is the funniest thing you did when you were bored at school?|Quelle est la chose la plus drôle faite par ennui à l'école ?|Ni ikihe kintu gisekeje wakoze urambiwe ku ishuri?
+t|m||0|What is a big decision you are facing now?|À quelle grande décision fais-tu face maintenant ?|Ni ikihe cyemezo gikomeye ugomba gufata ubu?
+t|m||0|What would you do if you saw a friend being disrespected?|Que ferais-tu si tu voyais un ami manquer de respect ?|Wakora iki uramutse ubonye inshuti isuzugurwa?
+t|m||0|What is something you wish your friends asked you about?|De quoi aimerais-tu que tes amis te parlent ?|Ni iki wifuza ko inshuti zawe zakubaza?
+t|m||0|What is the funniest thing you did in front of a teacher?|Quelle est la chose la plus drôle faite devant un prof ?|Ni ikihe kintu gisekeje wakoze imbere ya mwarimu?
+t|m||0|What is a rule at home you always broke?|Quelle règle à la maison enfreignais-tu toujours ?|Ni irihe tegeko ryo mu rugo wahoraga urenga?
+t|m||0|What is your proudest moment in sport or a game?|Quel est ton moment le plus fier en sport ou en jeu ?|Ni ikihe gihe wishimiye kurusha ibindi mu mikino?
+t|m||0|Who here do you think will get married first?|Qui ici se mariera en premier selon toi ?|Utekereza ko ari nde hano uzabanza gushaka?
+t|m||0|What is the best way to cheer you up?|Quelle est la meilleure façon de te remonter le moral ?|Ni ubuhe buryo bwiza bwo kugushimisha iyo ubabaye?
+t|m||0|What hard lesson did you learn about saving?|Quelle dure leçon as-tu apprise sur l'épargne ?|Ni irihe somo rikomeye wize ku kuzigama?
+t|m||0|What is the worst food you ate just to be polite?|Quel est le pire plat mangé juste par politesse ?|Ni ibihe biryo bibi kurusha ibindi wariye ku bw'ikinyabupfura gusa?
+t|m||0|What is the bravest thing you did for a friend?|Quelle est la chose la plus courageuse faite pour un ami ?|Ni ikihe kintu cy'ubutwari kurusha ibindi wakoreye inshuti?
+t|m||0|What is the funniest misunderstanding in this group?|Quel est le malentendu le plus drôle de ce groupe ?|Ni ukuhe kutumvikana gusekeje kurusha ukundi muri iri tsinda?
+t|m||0|What is your plan B if your dream does not work out?|Quel est ton plan B si ton rêve ne marche pas ?|Ni iyihe gahunda yawe ya kabiri niba inzozi zawe zitagezweho?
+t|m||0|What is the most expensive thing you ever bought?|Quelle est la chose la plus chère que tu as achetée ?|Ni ikihe kintu gihenze kurusha ibindi waguze?
+t|d||0|What is something you have never told any of your friends?|Qu'est-ce que tu n'as jamais dit à aucun de tes amis ?|Ni iki utarigeze ubwira n'imwe mu nshuti zawe?
+t|d||0|When did you feel like you were not enough?|Quand t'es-tu senti pas à la hauteur ?|Ni ryari wumvise ko utari ku rwego rukwiye?
+t|d||0|When did a friend here show up for you when it mattered?|Quand un ami ici a-t-il été là pour toi au bon moment ?|Ni ryari inshuti iri hano yakubereye hafi igihe byari bikenewe?
+t|d||0|What does being a good man mean to you?|Que signifie être un homme bien pour toi ?|Kuba umugabo mwiza bisobanura iki kuri wowe?
+t|d||0|Who do you want to make proud?|Qui veux-tu rendre fier ?|Ni nde wifuza gutera ishema?
+t|d||0|What is something that stresses you that you never say?|Qu'est-ce qui te stresse sans que tu le dises jamais ?|Ni iki kiguhangayikisha utajya uvuga?
+t|d||0|When did you last ask for help, and how did it feel?|Quand as-tu demandé de l'aide pour la dernière fois, et comment c'était ?|Ni ryari uheruka gusaba ubufasha, kandi wumvise umeze ute?
+t|d||0|What is the hardest thing about growing up as a boy here?|Quelle est la chose la plus dure en grandissant comme garçon ici ?|Ni ikihe kintu kigoye kurusha ibindi mu gukura uri umuhungu hano?
+t|d||0|Which friendship in your life ended, and what did you learn?|Quelle amitié s'est terminée, et qu'en as-tu appris ?|Ni ubuhe bucuti bwarangiye mu buzima bwawe, kandi wize iki?
+t|d||0|What is a fear you have about the future?|Quelle peur as-tu pour l'avenir ?|Ni ubuhe bwoba ufite ku hazaza?
+t|d||0|What do you admire most about your father or the man who raised you?|Qu'admires-tu le plus chez ton père ou l'homme qui t'a élevé ?|Ni iki ushimira cyane kuri so cyangwa umugabo wakureze?
+t|d||0|When did a friend here surprise you in a good way?|Quand un ami ici t'a-t-il surpris en bien ?|Ni ryari inshuti iri hano yagutunguye mu buryo bwiza?
+t|d||0|What would you want your future children to say about you?|Que voudrais-tu que tes futurs enfants disent de toi ?|Ni iki wifuza ko abana bawe b'ejo hazaza bazakuvugaho?
+t|d||0|Who is someone you miss but never call?|Qui te manque sans que tu l'appelles jamais ?|Ni nde ukumbura ariko utajya uhamagara?
+t|d||0|What makes you feel respected?|Qu'est-ce qui te fait te sentir respecté ?|Ni iki gituma wumva wubashywe?
+t|d||0|What is a promise you want to keep to your family?|Quelle promesse veux-tu tenir envers ta famille ?|Ni irihe sezerano wifuza kubahiriza ku muryango wawe?
+t|d||0|When did you feel most proud of yourself?|Quand as-tu été le plus fier de toi ?|Ni ryari wiyishimiye kurusha ibindi bihe?
+t|d||0|What do you do when you feel sad but cannot show it?|Que fais-tu quand tu es triste sans pouvoir le montrer ?|Ukora iki iyo ubabaye ariko udashobora kubigaragaza?
+t|d||0|What is something you want to apologise to a friend for?|Pour quoi veux-tu t'excuser auprès d'un ami ?|Ni iki wifuza gusabira imbabazi inshuti?
+t|d||0|What kind of husband or partner do you want to be?|Quel genre de mari ou partenaire veux-tu être ?|Ni umugabo cyangwa umukunzi umeze ute wifuza kuba?
+t|d||0|What is the best advice you would give a younger boy?|Quel meilleur conseil donnerais-tu à un garçon plus jeune ?|Ni iyihe nama nziza wagira umuhungu ukiri muto?
+t|d||0|What is something you are working hard on that nobody sees?|Sur quoi travailles-tu dur sans que personne le voie ?|Ni iki urimo gukorana umwete ntawe ubibona?
+t|d||0|What is one moment you wish you could do again differently?|Quel moment aimerais-tu refaire autrement ?|Ni ikihe gihe wifuza kongera gukora mu buryo butandukanye?
+t|d||0|What do you need more of in your life right now?|De quoi as-tu besoin davantage dans ta vie maintenant ?|Ni iki ukeneye kurushaho mu buzima bwawe ubu?
+t|d||0|Which friend here do you think understands you the best?|Quel ami ici te comprend le mieux selon toi ?|Ni iyihe nshuti hano ubona ikumva neza kurusha izindi?
+t|d||0|What does loyalty mean to you?|Que signifie la loyauté pour toi ?|Ubudahemuka busobanura iki kuri wowe?
+t|d||0|What did a hard time in your family teach you?|Qu'est-ce qu'un moment difficile en famille t'a appris ?|Ni iki ibihe bikomeye mu muryango wawe byakwigishije?
+t|d||0|What is one thing you want to stop hiding?|Qu'est-ce que tu veux arrêter de cacher ?|Ni ikihe kintu wifuza kureka guhisha?
+t|d||0|Who would you like to thank tonight but never have?|Qui aimerais-tu remercier ce soir sans l'avoir jamais fait ?|Ni nde wifuza gushimira uyu mugoroba utarigeze ushimira?
+t|d||0|What is the biggest lesson your mother taught you?|Quelle est la plus grande leçon de ta mère ?|Ni irihe somo rikomeye kurusha ayandi nyoko yakwigishije?
+t|d||0|What helps you when you feel angry?|Qu'est-ce qui t'aide quand tu es en colère ?|Ni iki kigufasha iyo urakaye?
+t|d||0|What is something you would like this group to do together one day?|Qu'aimerais-tu que ce groupe fasse ensemble un jour ?|Ni iki wifuza ko iri tsinda rizakorera hamwe umunsi umwe?
+t|d||0|When did you feel truly free?|Quand t'es-tu senti vraiment libre ?|Ni ryari wumvise wisanzuye by'ukuri?
+t|d||0|What would you chase if fear was not a thing?|Que poursuivrais-tu si la peur n'existait pas ?|Ni iki wakurikira uramutse udafite ubwoba na buke?
+t|d||0|What is the kindest thing you have done that nobody saw?|Quelle est ta plus grande gentillesse que personne n'a vue ?|Ni ikihe gikorwa cyiza kurusha ibindi wakoze ntawe ubibonye?
+t|d||0|What do you hope people say about you when you leave a room?|Qu'espères-tu que les gens disent de toi quand tu sors ?|Ni iki wifuza ko abantu bakuvugaho iyo usohotse mu cyumba?
+t|d||0|What is something you are learning about respect for women?|Qu'apprends-tu sur le respect des femmes ?|Ni iki urimo kwiga ku kubaha abagore?
+t|d||0|Which friend here has changed most since you met?|Quel ami ici a le plus changé depuis votre rencontre ?|Ni iyihe nshuti hano yahindutse cyane kuva muhuye?
+t|d||0|What is the hardest truth you had to accept?|Quelle est la vérité la plus dure que tu as dû accepter ?|Ni uwuhe kuri gukomeye kurusha ukundi wagombye kwakira?
+t|d||0|What scares you about falling in love?|Qu'est-ce qui te fait peur dans le fait de tomber amoureux ?|Ni iki kigutera ubwoba mu gukunda umuntu?
+t|d||0|What is one goal you want this group to hold you to?|Quel objectif veux-tu que ce groupe te rappelle ?|Ni iyihe ntego wifuza ko iri tsinda rizakwibutsa?
+t|d||0|When did you feel left out by friends?|Quand t'es-tu senti exclu par des amis ?|Ni ryari wumvise inshuti zaguheje?
+t|d||0|What makes a friend a brother to you?|Qu'est-ce qui fait d'un ami un frère pour toi ?|Ni iki gituma inshuti iba umuvandimwe kuri wowe?
+t|d||0|What do you wish you could tell your father?|Qu'aimerais-tu pouvoir dire à ton père ?|Ni iki wifuza kubwira so?
+t|d||0|Which of your habits do you want to pass on?|Laquelle de tes habitudes veux-tu transmettre ?|Ni iyihe ngeso yawe wifuza kuraga abandi?
+t|d||0|What does success look like for you at thirty?|À quoi ressemble le succès pour toi à trente ans ?|Gutsinda bimeze bite kuri wowe ufite imyaka mirongo itatu?
+t|d||0|What is a weakness you are proud of working on?|Quelle faiblesse es-tu fier de travailler ?|Ni iyihe ntege nke wishimira ko urimo kuyikosora?
+t|d||0|What is the most meaningful thing someone said to you?|Quelle est la chose la plus marquante qu'on t'ait dite ?|Ni ikihe kintu gifite igisobanuro gikomeye kurusha ibindi umuntu yakubwiye?
+t|d||0|What do you think this group needs more of?|De quoi ce groupe a-t-il besoin davantage selon toi ?|Utekereza ko iri tsinda rikeneye iki kurushaho?
+t|d||0|What part of your story do you want to rewrite?|Quelle partie de ton histoire veux-tu réécrire ?|Ni ikihe gice cy'inkuru yawe wifuza kwandika bundi bushya?
+t|d||0|When did you feel you let someone down?|Quand as-tu senti que tu avais déçu quelqu'un ?|Ni ryari wumvise ko wababaje umuntu wari ukwizeye?
+t|d||0|What does peace of mind look like for you?|À quoi ressemble la paix intérieure pour toi ?|Amahoro yo mu mutima ameze ate kuri wowe?
+t|d||0|What do you want to get better at as a friend?|Dans quoi veux-tu t'améliorer en tant qu'ami ?|Ni iki wifuza kunoza nk'inshuti?
+t|d||0|What is one thing you love about this group?|Qu'aimes-tu dans ce groupe ?|Ni ikihe kintu kimwe ukunda kuri iri tsinda?
+t|m||0|What is the most awkward thing you said in front of a girl's parents?|Quelle est la chose la plus gênante dite devant les parents d'une fille ?|Ni ikihe kintu cyagukojeje isoni wavuze imbere y'ababyeyi b'umukobwa?
+t|m||0|What is a fashion choice you regret?|Quel choix de mode regrettes-tu ?|Ni iyihe myambarire wicuza?
+t|m||0|What is the longest you have gone without talking to your best friend?|Combien de temps as-tu passé sans parler à ton meilleur ami ?|Ni igihe kingana iki kirekire wamaze utavugana n'inshuti yawe magara?
+t|m||0|Which friend here owes you a favour?|Quel ami ici te doit un service ?|Ni iyihe nshuti hano ikurimo ineza?
+t|m||0|What is the most dramatic thing you did after losing a game?|Quelle est la chose la plus dramatique faite après une défaite ?|Ni ikihe kintu gikabije wakoze umaze gutsindwa umukino?
+t|m||0|What is something you used to think was cool but now find cringe?|Qu'est-ce que tu trouvais cool et qui te gêne maintenant ?|Ni iki wabonaga ari cyiza ubu kigutera isoni?
+t|m||0|What did you hide in your room as a teenager?|Que cachais-tu dans ta chambre adolescent ?|Ni iki wahishaga mu cyumba cyawe ukiri ingimbi?
+t|m||0|Have you ever pretended to be sick to miss a match or class?|As-tu déjà fait semblant d'être malade pour rater un match ou un cours ?|Wigeze wigira nk'urwaye ngo usibe umukino cyangwa isomo?
+t|m||0|What is a skill you lie about having?|Quelle compétence prétends-tu avoir ?|Ni ubuhe bumenyi ubeshya ko ufite?
+t|m||0|Which friend here makes the worst decisions?|Quel ami ici prend les pires décisions ?|Ni iyihe nshuti hano ifata ibyemezo bibi kurusha izindi?
+t|m||0|What is a moment you were proud of your little brother or sister?|Quand as-tu été fier de ton petit frère ou ta petite sœur ?|Ni ryari watewe ishema na murumuna wawe?
+t|m||0|What is the weirdest place you fell asleep?|Quel est l'endroit le plus bizarre où tu t'es endormi ?|Ni ahantu he hadasanzwe wigeze usinzirira?
