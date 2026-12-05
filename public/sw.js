@@ -34,7 +34,8 @@ self.addEventListener('fetch', (event) => {
   event.respondWith(
     caches.open(VERSION).then(async (cache) => {
       const key = req.mode === 'navigate' ? './index.html' : req;
-      const cached = await cache.match(key, { ignoreSearch: req.mode === 'navigate' });
+      // ignoreVary: some hosts send "Vary: Origin", which would make every offline lookup miss.
+      const cached = await cache.match(key, { ignoreSearch: req.mode === 'navigate', ignoreVary: true });
       const network = fetch(req)
         .then((res) => {
           if (res.ok) cache.put(key, res.clone());
