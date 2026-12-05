@@ -25,4 +25,4 @@ export const MAX_CHARS = 140;
  * Turns on the size checks in the content checker and the 400-round simulation test.
  * Set to true once the full deck is written; CI then fails if any bucket is too small.
  */
-export const CONTENT_COMPLETE = false;
+export const CONTENT_COMPLETE = true;
