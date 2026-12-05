@@ -1,0 +1,223 @@
+# mode: couples | batch 01 | truths, easy, medium, deep (rw + en)
+# format: type|level|age|touch|en|fr|rw   (age blank = sweet tier, x = close tier 18+)
+t|e||0|What did you think the first time you heard my voice?||Watekereje iki ubwa mbere wumvise ijwi ryanjye?
+t|e||0|Which outfit of mine is your favourite?||Ni iyihe myambaro yanjye ukunda kurusha indi?
+t|e||0|What is the cutest thing I do without noticing?||Ni ikihe kintu cyiza nkora ntabizi?
+t|e||0|Where would you take me for a perfect Saturday?||Wanjyana he ku wa gatandatu mwiza?
+t|e||0|What is our song, or what should it be?||Indirimbo yacu ni iyihe, cyangwa yakwiye kuba iyihe?
+t|e||0|Which of my nicknames do you like most?||Ni irihe zina ry'akabyiniriro ryanjye ukunda kurusha ayandi?
+t|e||0|What food should we cook together soon?||Ni ibihe biryo twateka hamwe vuba?
+t|e||0|What was your first impression of my smile?||Wabonye ute inseko yanjye ubwa mbere?
+t|e||0|What is your favourite photo of us?||Ni iyihe foto yacu ukunda kurusha izindi?
+t|e||0|What is the funniest thing that happened on one of our dates?||Ni ikihe kintu gisekeje kurusha ibindi cyabaye dusohokanye?
+t|e||0|Which animal am I most like?||Nsa n'iyihe nyamaswa kurusha izindi?
+t|e||0|What do you love about my laugh?||Ni iki ukunda ku buryo nseka?
+t|e||0|What is a small gift that would make you very happy?||Ni iyihe mpano nto yagushimisha cyane?
+t|e||0|What would our dream holiday look like?||Ikiruhuko cyacu twarota cyaba kimeze gite?
+t|e||0|What is my best quality, in one word?||Imico yanjye myiza ni iyihe, mu ijambo rimwe?
+t|e||0|Which love song would you dedicate to me on the radio?||Ni iyihe ndirimbo y'urukundo wanture kuri radiyo?
+t|e||0|What would you name our future pet?||Twakwita ute itungo ryacu ry'ejo hazaza?
+t|e||0|Who said "I like you" first, really?||Mu by'ukuri, ni nde wabanje kuvuga ati "ndagukunda"?
+t|e||0|What is your favourite thing to do together on a rainy day?||Ni iki ukunda ko dukorera hamwe iyo imvura iguye?
+t|e||0|What snack do you always want to share with me?||Ni ikihe kiryo uhora ushaka ko dusangira?
+t|e||0|Which movie should we watch together next?||Ni iyihe filime twareba hamwe ubutaha?
+t|e||0|What is my most annoying cute habit?||Ni iyihe ngeso yanjye nziza ariko ikurakaza?
+t|e||0|What is the best message I ever sent you?||Ni ubuhe butumwa bwiza kurusha ubundi nakoherereje?
+t|e||0|Morning dates or evening dates?||Gusohokana mu gitondo cyangwa nimugoroba?
+t|e||0|Which place in Rwanda should we visit together?||Ni ahantu he mu Rwanda twasura hamwe?
+t|e||0|What do you think I was like as a child?||Utekereza ko nari meze nte nkiri umwana?
+t|e||0|What colour reminds you of me?||Ni irihe bara rigutekereza njye?
+t|e||0|What would our couple name be?||Izina ryacu twembi ryaba irihe?
+t|e||0|What is the sweetest thing I said to you?||Ni ikihe kintu cyiza kurusha ibindi nakubwiye?
+t|e||0|What is your favourite way I say your name?||Ni ubuhe buryo ukunda mvugamo izina ryawe?
+t|e||0|What is one thing we both hate?||Ni ikihe kintu kimwe twembi twanga?
+t|e||0|What job do you think I would be great at?||Utekereza ko nakora neza uwuhe murimo?
+t|e||0|What is your favourite memory of our first month?||Ni uruhe rwibutso ukunda kurusha izindi rw'ukwezi kwacu kwa mbere?
+t|e||0|What do you love most about my style?||Ni iki ukunda cyane ku myambarire yanjye?
+t|e||0|What would you cook to impress me?||Wateka iki ushaka kunshimisha?
+t|e||0|Which of my friends do you like most?||Ni iyihe nshuti yanjye ukunda kurusha izindi?
+t|e||0|What is the cutest text you ever got from me?||Ni ubuhe butumwa bwiza kurusha ubundi wakiriye bwanjye?
+t|e||0|What would you do if we had a free day tomorrow?||Twakora iki uramutse ejo tubonye umunsi w'ubuntu?
+t|e||0|What is your favourite thing about our talks?||Ni iki ukunda cyane ku biganiro byacu?
+t|e||0|What is one hobby we should try together?||Ni ikihe kintu cyo kwidagadura twagerageza hamwe?
+t|e||0|What do I do that always makes you laugh?||Ni iki nkora gihora kigusetsa?
+t|e||0|What is your favourite way to start a day with me?||Ukunda gutangira umunsi nanjye ute?
+t|e||0|What do you think my favourite food is?||Utekereza ko ibiryo nkunda ari ibihe?
+t|e||0|What is the best gift I ever gave you?||Ni iyihe mpano nziza kurusha izindi naguhaye?
+t|e||0|Which of my habits did you pick up?||Ni iyihe ngeso yanjye wafashe?
+t|e||0|Which dance should we learn together?||Ni iyihe mbyino twakwiga hamwe?
+t|e||0|What do you think about when you miss me?||Utekereza iki iyo unkumbuye?
+t|e||0|What is your favourite place to sit with me?||Ni ahantu he ukunda kwicarana nanjye?
+t|e||0|Which word describes us as a couple?||Ni irihe jambo risobanura urukundo rwacu?
+t|e||0|What would you write on a card for my birthday?||Wakwandika iki ku ikarita y'isabukuru yanjye?
+t|e||0|What is the most fun we had without spending anything?||Ni ibihe byishimo byinshi twagize nta kiguzi?
+t|e||0|What is your favourite thing I cook or bring you?||Ni iki ukunda kurusha ibindi ntegura cyangwa nkuzanira?
+t|e||0|What would our dream house have?||Inzu twarota yaba irimo iki?
+t|e||0|Which of my outfits should I wear more often?||Ni iyihe myambaro nakwiye kwambara kenshi?
+t|e||0|What do you think we will laugh about in ten years?||Utekereza ko tuzaseka iki mu myaka icumi?
+t|e||0|What was the first thing you noticed about me?||Ni ikihe kintu cya mbere wabonye kuri njye?
+t|e||0|Which of my friends could be our matchmaker?||Ni iyihe nshuti yanjye yashoboraga kuduhuza?
+t|e||0|What is one thing you want to learn from me?||Ni ikihe kintu wifuza kunyigiraho?
+t|e||0|Tea date, ice-cream date or walk date?||Gusohokana tunywa icyayi, turya ice cream cyangwa tugenda n'amaguru?
+t|e||0|What is my best photo pose?||Ni ubuhe buryo bwanjye bwiza bwo guhagarara ku ifoto?
+t|e||0|What would you name a song about us?||Indirimbo itureba wayita ute?
+t|e||0|What is the most romantic thing you saw in a film?||Ni ikihe kintu cy'urukundo kurusha ibindi wabonye muri filime?
+t|e||0|What is your favourite way to say goodnight to me?||Ukunda kumbwira uramuke ute?
+t|e||0|Which of my family members do you get along with best?||Ni nde mu muryango wanjye mwumvikana kurusha abandi?
+t|e||0|What would you pack for a picnic with me?||Watwara iki tugiye kurira hanze twembi?
+t|e||0|What do you think I dream about?||Utekereza ko ndota iki?
+t|e||0|What is your favourite thing about weekends with me?||Ni iki ukunda cyane ku mpera z'icyumweru turi kumwe?
+t|e||0|What is the silliest argument we ever had?||Ni izihe mpaka zisekeje kurusha izindi twigeze kugira?
+t|e||0|Which superhero couple are we most like?||Dusa na ba nde mu ntwari zikundana zo muri filime?
+t|e||0|What would you call me if you had to give me a new nickname today?||Wanyita irihe zina rishya ry'akabyiniriro uyu munsi?
+t|e||0|What is one thing about me that surprised you?||Ni ikihe kintu kuri njye cyagutunguye?
+t|e||0|What would be our perfect date night at home?||Umugoroba wacu mwiza wo mu rugo waba umeze ute?
+t|e||0|What do you think my love language is?||Utekereza ko ururimi rwanjye rw'urukundo ari uruhe?
+t|e||0|What is your favourite way to spend a holiday with me?||Ukunda kumarana nanjye ikiruhuko ute?
+t|e||0|What do you love about how I dress for special days?||Ni iki ukunda ku buryo nambara ku minsi idasanzwe?
+t|e||0|What would you do if I surprised you at work or school?||Wakora iki ndamutse nguteye ku kazi cyangwa ku ishuri ntunguranye?
+t|e||0|What is the best thing about being with me in public?||Ni ikihe kintu cyiza kurusha ibindi mu kuba turi kumwe imbere y'abantu?
+t|e||0|What is your favourite thing I wear when I want to look my best?||Ni iki ukunda nambara iyo nshaka kugaragara neza cyane?
+t|e||0|What is the first thing you would buy for our home?||Ni ikihe kintu cya mbere wagurira urugo rwacu?
+t|e||0|What would you do on our anniversary?||Wakora iki ku isabukuru y'urukundo rwacu?
+t|e||0|Who is the better dancer, you or me?||Ni nde uzi kubyina kurusha undi, wowe cyangwa njye?
+t|e||0|Who is the better cook, honestly?||Mu by'ukuri, ni nde uteka neza kurusha undi?
+t|e||0|What is a place you dream of kissing me one day?||Ni ahantu he urota kuzansomera umunsi umwe?
+t|e||0|Which of my expressions do you find funniest?||Ni iyihe sura yanjye igusetsa kurusha izindi?
+t|e||0|What would you do if we got lost on a trip?||Wakora iki turamutse tuyobye mu rugendo?
+t|e||0|What is my best talent?||Impano yanjye nziza ni iyihe?
+t|e||0|What do you think I love most about you?||Utekereza ko nkukundira iki kurusha ibindi?
+t|e||0|What is the most "us" thing we do?||Ni ikihe kintu gikorwa natwe twenyine kurusha ibindi?
+t|e||0|What is one tradition we should start?||Ni uwuhe muco twakwiye gutangiza?
+t|e||0|What would make you blush right now?||Ni iki cyatuma ugira isoni ubu ngubu?
+t|e||0|What do you love about how I take care of people?||Ni iki ukunda ku buryo nita ku bantu?
+t|m||0|When did you know this was more than a crush?||Ni ryari wamenye ko atari ugukunda by'akanya gato?
+t|m||0|What is one thing I do that makes you feel safe?||Ni ikihe kintu nkora gituma wumva utekanye?
+t|m||0|What was the hardest moment for us so far?||Ni ikihe gihe cyatugoye kurusha ibindi kugeza ubu?
+t|m||0|What is something you were scared to tell me?||Ni iki watinyaga kumbwira?
+t|m||0|What do you think we do better than other couples?||Utekereza ko dukora iki neza kurusha abandi bakundana?
+t|m||0|What did you learn about love from your parents?||Ni iki wize ku rukundo ku babyeyi bawe?
+t|m||0|When did you feel most proud of me?||Ni ryari wantewe ishema cyane?
+t|m||0|What is one thing you would change about how we argue?||Ni ikihe kintu wahindura ku buryo tujya impaka?
+t|m||0|What is a dream of yours you want me to be part of?||Ni izihe nzozi zawe wifuza ko nazigiramo uruhare?
+t|m||0|When do you feel closest to me?||Ni ryari wumva unyegereye cyane?
+t|m||0|What did you think the first time we held hands?||Watekereje iki ubwa mbere dufatanye ibiganza?
+t|m||0|Have you ever been jealous because of me? When?||Wigeze ugira ishyari kubera njye? Ryari?
+t|m||0|What is something new you learned about me this month?||Ni ikihe kintu gishya wamenye kuri njye uku kwezi?
+t|m||0|What is the bravest thing you did for us?||Ni ikihe kintu cy'ubutwari wakoze kubera twe?
+t|m||0|What do you hope we never stop doing?||Ni iki wifuza ko tutazigera turekeraho gukora?
+t|m||0|What is one fear you have about our future?||Ni ubuhe bwoba ufite ku hazaza hacu?
+t|m||0|What would you want our families to know about us?||Ni iki wifuza ko imiryango yacu itumenyaho?
+t|m||0|What do I do when I am stressed that you notice?||Ni iki nkora iyo mpangayitse ubona?
+t|m||0|What is a habit of mine you would miss if we were apart?||Ni iyihe ngeso yanjye wakumbura turamutse dutandukanye?
+t|m||0|What was the moment you felt I really listened to you?||Ni ikihe gihe wumvise ko nakumvise by'ukuri?
+t|m||0|What do you think I need more of from you?||Utekereza ko nkeneye iki kurushaho kuri wowe?
+t|m||0|What is the nicest thing someone said about us as a couple?||Ni ikihe kintu cyiza kurusha ibindi umuntu yavuze kuri twe?
+t|m||0|What is one habit you want us to build together this year?||Ni iyihe ngeso nziza wifuza ko twubaka hamwe uyu mwaka?
+t|m||0|What part of my day do you wish you were in?||Ni ikihe gice cy'umunsi wanjye wifuza kubamo?
+t|m||0|What is one goal we should work on together?||Ni iyihe ntego twakwiye gukorera hamwe?
+t|m||0|What did you think of me after our first long talk?||Watekereje iki kuri njye nyuma y'ikiganiro cyacu cya mbere kirekire?
+t|m||0|What would you do if I was sad and did not say why?||Wakora iki ndamutse mbabaye ntavuze impamvu?
+t|m||0|Which of my dreams do you believe in most?||Ni izihe nzozi zanjye wizera kurusha izindi?
+t|m||0|What do you want to do better as a partner?||Ni iki wifuza gukora neza kurushaho nk'umukunzi?
+t|m||0|When did I surprise you in a good way?||Ni ryari nagutunguye mu buryo bwiza?
+t|m||0|What is a small thing I do that means a lot to you?||Ni akahe kantu gato nkora gafite agaciro kanini kuri wowe?
+t|m||0|What is something you love that I have not tried yet?||Ni iki ukunda ntaragerageza?
+t|m||0|What does a perfect apology look like to you?||Gusaba imbabazi gutunganye kumeze gute kuri wowe?
+t|m||0|What did you tell your best friend about me at first?||Wabwiye iki inshuti yawe magara kuri njye mbere na mbere?
+t|m||0|When did you last think about our future?||Ni ryari uheruka gutekereza ku hazaza hacu?
+t|m||0|What would you want our first home to feel like?||Wifuza ko urugo rwacu rwa mbere rwumvikana rute?
+t|m||0|What is a song you want us to dance to one day?||Ni iyihe ndirimbo wifuza ko tuzabyina umunsi umwe?
+t|m||0|What did you think when you first saw me cry or upset?||Watekereje iki ubwa mbere umbonye ndira cyangwa mbabaye?
+t|m||0|What is one thing about me you would never change?||Ni ikihe kintu kuri njye utazigera uhindura?
+t|m||0|What makes you feel respected by me?||Ni iki gituma wumva nkubaha?
+t|m||0|What would you do if we could not see each other for a month?||Wakora iki turamutse tumaze ukwezi tutabonana?
+t|m||0|What is the best advice about love you ever got?||Ni iyihe nama nziza ku rukundo wigeze uhabwa?
+t|m||0|What do you think my biggest fear is?||Utekereza ko ubwoba bwanjye bukomeye ari ubuhe?
+t|m||0|What part of our story would you tell our grandchildren?||Ni ikihe gice cy'inkuru yacu wabwira abuzukuru bacu?
+t|m||0|What is one time I made you feel really special?||Ni ikihe gihe natumye wumva uri uw'agaciro cyane?
+t|m||0|What is the funniest misunderstanding between us?||Ni ukuhe kutumvikana gusekeje kurusha ukundi kwabaye hagati yacu?
+t|m||0|What do you think I am secretly good at?||Utekereza ko nzi gukora iki neza mu ibanga?
+t|m||0|What is the best way to cheer me up?||Ni ubuhe buryo bwiza bwo kunshimisha iyo mbabaye?
+t|m||0|What should we stop doing as a couple?||Ni iki twakwiye kureka gukora nk'abakundana?
+t|m||0|Which of my family stories made you laugh most?||Ni iyihe nkuru yo mu muryango wanjye yagusekeje kurusha izindi?
+t|m||0|What do you love about how we make up after a fight?||Ni iki ukunda ku buryo twiyunga nyuma y'impaka?
+t|m||0|When did you feel you could really trust me?||Ni ryari wumvise ko unyizera by'ukuri?
+t|m||0|What is a habit of yours you hide from me?||Ni iyihe ngeso yawe umpisha?
+t|m||0|What would you write in our love story's first chapter?||Wakwandika iki mu gice cya mbere cy'inkuru y'urukundo rwacu?
+t|m||0|Which couple you know do you admire, and why?||Ni abahe bakundana uzi ushimira, kandi kubera iki?
+t|m||0|What do you want us to be like in five years?||Wifuza ko tuzaba tumeze dute mu myaka itanu?
+t|m||0|What is one thing you want to plan for us this month?||Ni ikihe kintu wifuza kudutegurira uku kwezi?
+t|m||0|What did you love about our last real date?||Ni iki wakunze ku gusohokana kwacu guheruka?
+t|m||0|Which of my words stay in your head the longest?||Ni ayahe magambo yanjye aguma mu mutwe wawe igihe kirekire?
+t|m||0|What do you think makes me fall for you more each time?||Utekereza ko ari iki gituma ngukunda kurushaho buri gihe?
+t|m||0|What is the most romantic thing you planned but never did?||Ni ikihe kintu cy'urukundo wateguye ariko ntugikore?
+t|m||0|What do you do when you miss me at night?||Ukora iki iyo unkumbuye nijoro?
+t|m||0|When did you last feel butterflies because of me?||Ni ryari uheruka kumva umutima utera cyane kubera njye?
+t|m||0|What is a compliment from me that you remember?||Ni iyihe shimwe ryanjye wibuka?
+t|m||0|What would you do if my parents invited you for dinner tomorrow?||Wakora iki ababyeyi banjye bagutumiye ku meza ejo?
+t|m||0|What is one thing you wish I asked you more often?||Ni ikihe kintu wifuza ko nakubaza kenshi?
+t|m||0|What would make our relationship more fun?||Ni iki cyatuma urukundo rwacu rurushaho gushimisha?
+t|m||0|Which moment with me would you replay if you could?||Ni ikihe gihe twagiranye wasubiramo uramutse ubishoboye?
+t|m||0|What would you want me to do on your hardest day?||Wifuza ko nakora iki ku munsi wawe ukomeye kurusha iyindi?
+t|m||0|How do you know when I am happy without words?||Umenya ute ko nishimye ntavuze?
+t|m||0|What is a dream date you are too shy to ask for?||Ni ukuhe gusohokana urota ariko utinya gusaba?
+t|m|x|0|What is the most romantic kiss you imagine us having?||Ni uwuhe musomo w'urukundo wiyumvisha ko tuzagira?
+t|m|x|0|Where on your face do you most like to be kissed?||Ni he mu maso ukunda gusomwa kurusha ahandi?
+t|m|x|0|What is the most attractive thing I do without trying?||Ni ikihe kintu gikurura kurusha ibindi nkora ntabigambiriye?
+t|m|x|0|When did you first want to kiss me?||Ni ryari wifuje kunsoma ubwa mbere?
+t|m|x|0|What outfit of mine makes your heart beat faster?||Ni iyihe myambaro yanjye ituma umutima wawe utera vuba?
+t|m|x|0|What kind of hug do you like most from me?||Ni uwuhe muhoberano wanjye ukunda kurusha iyindi?
+t|d||0|What do you need from me to feel loved every day?||Ukeneye iki kuri njye ngo wumve ukunzwe buri munsi?
+t|d||0|What is a fear about love you have never told me?||Ni ubuhe bwoba ku rukundo utarigeze umbwira?
+t|d||0|How do you know I value you, even on a bad day?||Umenya ute ko nguha agaciro, n'iyo ari ku munsi mubi?
+t|d||0|What was the moment you chose me?||Ni ikihe gihe wahisemo njye?
+t|d||0|What do you want me to never forget about you?||Ni iki wifuza ko ntazigera nibagirwa kuri wowe?
+t|d||0|Which couple in your family taught you the most about staying together?||Ni abahe bashakanye mu muryango wawe bakwigishije byinshi ku kubana?
+t|d||0|What is something you forgive me for?||Ni iki umbabarira?
+t|d||0|What part of you are you still learning to show me?||Ni ikihe gice cyawe ukiga kunyereka?
+t|d||0|What would you do if we disagreed about something big?||Wakora iki turamutse tutumvikanye ku kintu gikomeye?
+t|d||0|What dream do you want us to build together?||Ni izihe nzozi wifuza ko twubakira hamwe?
+t|d||0|When did you feel I truly understood you?||Ni ryari wumvise ko nakumvise by'ukuri?
+t|d||0|What does commitment mean to you?||Kwiyemeza mu rukundo bisobanura iki kuri wowe?
+t|d||0|What would make you feel more secure with me?||Ni iki cyatuma wumva utekanye kurushaho uri kumwe nanjye?
+t|d||0|What is the biggest lesson our love taught you?||Ni irihe somo rikomeye urukundo rwacu rwakwigishije?
+t|d||0|What do you admire about how I treat others?||Ni iki ushimira ku buryo nitwara ku bandi?
+t|d||0|What scares you most about losing me?||Ni iki kigutera ubwoba cyane ku kuntakaza?
+t|d||0|What is the kindest thing I did that you never thanked me for?||Ni ikihe gikorwa cyiza kurusha ibindi nakoze utarigeze unshimira?
+t|d||0|How do you want us to handle hard times?||Wifuza ko twitwara dute mu bihe bikomeye?
+t|d||0|What kind of parent do you think I would be?||Utekereza ko naba umubyeyi umeze ute?
+t|d||0|What do you hope our love looks like when we are old?||Wifuza ko urukundo rwacu ruzaba rumeze rute dushaje?
+t|d||0|What is one thing you want to heal so you can love better?||Ni ikihe kintu wifuza gukira ngo ukunde neza kurushaho?
+t|d||0|When did you feel alone even with me there?||Ni ryari wumvise uri wenyine n'ubwo nari mpari?
+t|d||0|What do you think makes our love strong?||Utekereza ko ari iki gikomeza urukundo rwacu?
+t|d||0|What is a promise you will never break?||Ni irihe sezerano utazigera wica?
+t|d||0|What do you want our families to say about us one day?||Ni iki wifuza ko imiryango yacu izatuvugaho umunsi umwe?
+t|d||0|What do you think I still do not know about you?||Utekereza ko ari iki ntaramenya kuri wowe?
+t|d||0|What would you thank my parents for?||Washimira iki ababyeyi banjye?
+t|d||0|When did I make you feel truly chosen?||Ni ryari natumye wumva watoranyijwe by'ukuri?
+t|d||0|What does forgiveness look like between us?||Imbabazi hagati yacu zimeze zite?
+t|d||0|What is one thing you want us to protect, no matter what?||Ni ikihe kintu wifuza ko turinda uko byagenda kose?
+t|d||0|What do you think God, life or luck meant by bringing us together?||Utekereza ko Imana, ubuzima cyangwa amahirwe byashakaga kuvuga iki biduhuza?
+t|d||0|What is something hard you want to tell me, gently?||Ni ikihe kintu gikomeye wifuza kumbwira gahoro?
+t|d||0|What part of my story touches you most?||Ni ikihe gice cy'inkuru yanjye kigukora ku mutima cyane?
+t|d||0|What would you do if I made a big mistake?||Wakora iki ndamutse nkoze ikosa rikomeye?
+t|d||0|What is the moment you knew you could build a home with me?||Ni ikihe gihe wamenye ko ushobora kubakana nanjye urugo?
+t|d||0|What would you tell your younger self about love, now that you have me?||Wabwira iki wowe ukiri muto ku rukundo, ubu ufite njye?
+t|d||0|What is a sacrifice you would make for us?||Ni ikihe gitambo wakwemera kubera twe?
+t|d||0|What do you want me to do when you are angry?||Wifuza ko nakora iki iyo urakaye?
+t|d||0|Which of your wounds do you want me to be gentle with?||Ni ikihe gikomere cyawe wifuza ko nakwitondera?
+t|d||0|What do you think love asks of us this year?||Utekereza ko urukundo rudusaba iki uyu mwaka?
+t|d||0|How do you want to be loved when you are sick or tired?||Wifuza gukundwa ute iyo urwaye cyangwa unaniwe?
+t|d||0|What is the best thing about who you are when you are with me?||Ni ikihe kintu cyiza kurusha ibindi ku muntu uba uri iyo turi kumwe?
+t|d||0|What is one boundary you want me to always respect?||Ni uwuhe murongo wifuza ko nzahora nubaha?
+t|d||0|What do you hope we teach our children about love?||Ni iki wifuza ko tuzigisha abana bacu ku rukundo?
+t|d||0|When did you feel most at peace with me?||Ni ryari wumvise ufite amahoro cyane turi kumwe?
+t|d||0|What is something you want to give me that is not a thing?||Ni ikihe kintu wifuza kumpa kitari ikintu gifatika?
+t|d||0|How has loving me changed you?||Kunkunda byaguhinduye bite?
+t|d||0|What would you say to me if this was our last day together?||Wambwira iki iyi iramutse ari yo minsi yacu ya nyuma turi kumwe?
+t|d|x|0|What does closeness mean to you, beyond words?||Kwegerana bisobanura iki kuri wowe, birenze amagambo?
+t|d|x|0|What makes you feel desired by me, in a respectful way?||Ni iki gituma wumva nkwifuza mu buryo bwubaha?
+t|d|x|0|What is one thing about romance you want us to try?||Ni ikihe kintu cy'urukundo wifuza ko tugerageza?
+t|d|x|0|How do you want us to keep the spark alive for years?||Wifuza ko tubungabunga urukundo rwacu rukomeza kugurumana ute imyaka myinshi?
+t|m||0|What would you do to make me smile on a long bus ride?||Wakora iki ngo nsetse turi mu rugendo rurerure muri bisi?

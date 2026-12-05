@@ -56,8 +56,10 @@ for (const c of cards) {
   if (c.touch > 0 && c.type === 'truth') errors.push(`${where(c)} truths cannot have a touch level`);
 }
 
-// Near-duplicates: same idea reworded. Compared across the whole deck (mixed room mixes modes).
+// Near-duplicates: same idea reworded. Only pairs that can meet in one game matter:
+// same mode, or both eligible for the mixed room (which mixes modes).
 const toks = cards.map((c) => tokens(c.text.en));
+const mixedOk = cards.map((c) => isMixedRoomCard(c));
 for (let i = 0; i < cards.length; i++) {
   const a = toks[i];
   if (a.size < 3) continue;
@@ -65,6 +67,7 @@ for (let i = 0; i < cards.length; i++) {
     const b = toks[j];
     if (b.size < 3 || Math.abs(a.size - b.size) > a.size) continue;
     if (cards[i].type !== cards[j].type) continue;
+    if (cards[i].mode !== cards[j].mode && !(mixedOk[i] && mixedOk[j])) continue;
     const s = jaccard(a, b);
     if (s >= NEAR_DUP) {
       errors.push(`${where(cards[i])} near-duplicate of ${where(cards[j])} (${s.toFixed(2)}): "${cards[i].text.en}" ~ "${cards[j].text.en}"`);
