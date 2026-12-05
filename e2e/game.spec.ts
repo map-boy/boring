@@ -129,3 +129,113 @@ test('works offline after the first visit', async ({ page, context }) => {
   await page.reload();
   await expect(page.getByRole('button', { name: 'Tangira umukino' })).toBeVisible();
 });
+
+test('two players are asked "Are you a couple?"; yes picks Couples', async ({ page }) => {
+  await page.goto('./');
+  await page.getByRole('button', { name: 'English' }).click();
+  await play(page);
+  for (const n of ['Aline', 'Eric']) {
+    await page.getByLabel('Name').fill(n);
+    await page.getByRole('button', { name: 'Add', exact: true }).click();
+  }
+  await page.getByRole('button', { name: /Choose the room/ }).click();
+  await expect(page.getByText('Are you a couple?')).toBeVisible();
+  await page.getByRole('button', { name: /Yes, we are/ }).click();
+  await expect(page.getByRole('radio', { name: /Couples/ })).toBeChecked();
+  await expect(page.getByText('Are you a couple?')).toHaveCount(0);
+});
+
+/** Play dares until a touch card asks "is this okay?". Returns false if none came up. */
+async function reachConsent(page: Page): Promise<boolean> {
+  const consent = page.getByRole('heading', { name: /is this okay\?/ });
+  for (let i = 0; i < 25; i++) {
+    const spin = page.getByRole('button', { name: /Spin/ });
+    const next = page.getByRole('button', { name: /Next turn/ });
+    if (await spin.isVisible().catch(() => false)) await spin.click();
+    else if (await next.isVisible().catch(() => false)) await next.click();
+    await page.getByRole('button', { name: 'Dare' }).click({ timeout: 12000 });
+    await expect(page.locator('article.card')).toBeVisible();
+    if (await consent.isVisible().catch(() => false)) return true;
+    await page.getByRole('button', { name: /Done/ }).click();
+  }
+  return false;
+}
+
+test('touch cards ask "is this okay?"; Skip swaps in a card without touch', async ({ page }) => {
+  test.setTimeout(240_000);
+  await setup(page, ['Aline', 'Eric'], 'Couples');
+  expect(await reachConsent(page)).toBe(true);
+  await expect(page.getByLabel('Involves touch')).toBeVisible();
+  await expect(page.getByRole('button', { name: /Done/ })).toHaveCount(0);
+  await page.getByRole('button', { name: 'Skip', exact: true }).click();
+  await expect(page.getByRole('heading', { name: /is this okay\?/ })).toHaveCount(0);
+  await expect(page.locator('article.card')).toBeVisible();
+  await expect(page.getByLabel('Involves touch')).toHaveCount(0);
+});
+
+test('touch cards: Yes shows the card with Done', async ({ page }) => {
+  test.setTimeout(240_000);
+  await setup(page, ['Aline', 'Eric'], 'Couples');
+  expect(await reachConsent(page)).toBe(true);
+  await page.getByRole('button', { name: 'Yes', exact: true }).click();
+  await expect(page.getByRole('button', { name: /Done/ })).toBeVisible();
+  await expect(page.getByLabel('Involves touch')).toBeVisible();
+});
+
+/** Every button, link and form field has an accessible name; images have alt text. */
+async function expectNamed(page: Page) {
+  const problems = await page.evaluate(() => {
+    const bad: string[] = [];
+    const named = (el: Element) => {
+      const aria = el.getAttribute('aria-label')?.trim();
+      const by = el.getAttribute('aria-labelledby');
+      const byText = by ? by.split(/\s+/).map((id) => document.getElementById(id)?.textContent ?? '').join('').trim() : '';
+      const text = (el as HTMLElement).innerText?.trim();
+      const input = el as HTMLInputElement;
+      const label = input.labels ? Array.from(input.labels).map((l) => l.textContent ?? '').join('').trim() : '';
+      return Boolean(aria || byText || text || label || el.getAttribute('title'));
+    };
+    document.querySelectorAll('button, a[href], input:not([type=hidden]), select, textarea').forEach((el) => {
+      if (!named(el)) bad.push(el.outerHTML.slice(0, 80));
+    });
+    document.querySelectorAll('img').forEach((img) => {
+      if (!img.hasAttribute('alt')) bad.push(img.outerHTML.slice(0, 80));
+    });
+    if (!document.documentElement.lang) bad.push('html has no lang');
+    return bad;
+  });
+  expect(problems).toEqual([]);
+}
+
+test('accessibility: every control is named on each screen', async ({ page }) => {
+  await page.goto('./');
+  await expectNamed(page);
+  await page.getByRole('button', { name: 'English' }).click();
+  await play(page);
+  await expectNamed(page);
+  for (const n of ['Aline', 'Eric', 'Keza']) {
+    await page.getByLabel('Name').fill(n);
+    await page.getByRole('button', { name: 'Add', exact: true }).click();
+  }
+  await page.getByRole('button', { name: /Choose the room/ }).click();
+  await expectNamed(page);
+  await page.getByRole('button', { name: /Read the contract/ }).click();
+  await expectNamed(page);
+  for (const n of ['Aline', 'Eric', 'Keza']) await hold(page, n);
+  await page.getByRole('button', { name: /Start the game/ }).click();
+  await expectNamed(page);
+  await page.getByRole('button', { name: /Spin/ }).click();
+  await page.getByRole('button', { name: 'Truth' }).click({ timeout: 12000 });
+  await expectNamed(page);
+});
+
+test('accessibility: large text setting enlarges the card text', async ({ page }) => {
+  await page.goto('./');
+  await page.getByRole('button', { name: 'English' }).click();
+  const html = page.locator('html');
+  const before = await html.evaluate((el) => parseFloat(getComputedStyle(el).fontSize));
+  await page.getByRole('button', { name: /Settings/ }).click();
+  await page.getByLabel(/Larger text/).check();
+  const after = await html.evaluate((el) => parseFloat(getComputedStyle(el).fontSize));
+  expect(after).toBeGreaterThan(before);
+});
