@@ -1,0 +1,195 @@
+# mode: elders | batch 02 | dares, easy, medium, deep
+# format: type|level|age|touch|en|fr|rw
+d|e||0|Mime carrying a water jar on your head across the room.|Mime le transport d'une cruche d'eau sur la tête à travers la pièce.|Erekana utavuga uko bikorera ikibindi cy'amazi ku mutwe ugenda mu cyumba.
+d|e||0|Sing the first line of a song from your youth.|Chante la première phrase d'une chanson de ta jeunesse.|Ririmba umurongo wa mbere w'indirimbo yo mu busore bwawe.
+d|e||0|Clap the rhythm of a wedding song and let everyone join.|Tape le rythme d'une chanson de mariage et laisse tout le monde suivre.|Koma amashyi mu njyana y'indirimbo y'ubukwe abandi bose bagukurikire.
+d|e||0|Show us how you greeted elders when you were a child.|Montre-nous comment tu saluais les aînés quand tu étais enfant.|Twereke uko wasuhuzaga abakuru ukiri umwana.
+d|e||0|Mime grinding grain the old way for 20 seconds.|Mime le broyage du grain à l'ancienne pendant 20 secondes.|Erekana uko basyaga ku rusyo amasegonda 20.
+d|e||0|Hum a lullaby for 15 seconds.|Fredonne une berceuse pendant 15 secondes.|Hongera indirimbo yo guhozahoza umwana amasegonda 15.
+d|e||0|Do the arm movements of a traditional dance while seated.|Fais les gestes des bras d'une danse traditionnelle assis.|Kora uko babyina bakoresha amaboko wicaye.
+d|e||0|Show us your best proud walk from your youth.|Montre-nous ta plus fière démarche de jeunesse.|Twereke uko wagendaga wishimye ukiri muto.
+d|e||0|Mime milking a cow and let the youngest guess what you are doing.|Mime la traite d'une vache et laisse le plus jeune deviner.|Erekana uko bakama inka, umuto kurusha abandi akeke icyo ukora.
+d|e||0|Pretend to tune an old radio until you find music.|Fais semblant de régler une vieille radio jusqu'à trouver de la musique.|Igana umuntu ushakisha umuziki kuri radiyo ya kera.
+d|e||1|Shake the asker's hand the way people did in your youth.|Serre la main de celui qui demande comme on le faisait dans ta jeunesse.|Ramukanya n'uwakubajije uko byakorwaga mu busore bwawe.
+d|e||0|Mime weaving a basket for 20 seconds.|Mime le tressage d'un panier pendant 20 secondes.|Erekana uko baboha agaseke amasegonda 20.
+d|e||0|Show the youngest player how to sit politely in front of elders.|Montre au plus jeune comment s'asseoir poliment devant les aînés.|Erekana umuto kurusha abandi uko bicara neza imbere y'abakuru.
+d|e||0|Whistle or hum a tune and let the others guess it.|Siffle ou fredonne un air et laisse les autres deviner.|Vuza ifirimbi cyangwa uhongere injyana abandi bakeke iyo ari yo.
+d|e||0|Mime cooking your favourite dish from start to finish.|Mime la cuisson de ton plat préféré du début à la fin.|Erekana utavuga uko uteka ibiryo ukunda kuva utangiye kugeza urangije.
+d|e||0|Pretend to be a market seller from your youth calling customers.|Fais le vendeur du marché de ta jeunesse qui appelle les clients.|Igana umucuruzi wo ku isoko ryo mu busore bwawe ahamagara abaguzi.
+d|e||0|Show us a dance step that was popular when you were twenty.|Montre-nous un pas de danse à la mode quand tu avais vingt ans.|Twereke intambwe y'imbyino yari igezweho ufite imyaka makumyabiri.
+d|e||0|Mime carrying a baby on your back the traditional way.|Mime le portage d'un bébé sur le dos à la manière traditionnelle.|Erekana uko bahekaga umwana mu mugongo.
+d|e||0|Wave goodbye the way people waved at the bus long ago.|Fais au revoir comme on saluait le bus autrefois.|Puza nk'uko abantu bapuzaga bisi kera.
+d|e||0|Copy the asker's clapping pattern three times.|Copie le rythme de mains de celui qui demande trois fois.|Igana uko uwakubajije akoma amashyi inshuro eshatu.
+d|e||0|Mime planting beans in a field.|Mime la plantation de haricots dans un champ.|Erekana uko batera ibishyimbo mu murima.
+d|e||0|Pretend to read the news on an old radio station.|Fais semblant de lire les nouvelles sur une vieille radio.|Igana umunyamakuru usoma amakuru kuri radiyo ya kera.
+d|e||0|Do a slow, proud bow to everyone.|Fais une révérence lente et fière à tout le monde.|Unama gahoro wishimye imbere ya bose.
+d|e||0|Mime sweeping the yard in the early morning.|Mime le balayage de la cour tôt le matin.|Erekana uko bakubura imbuga mu gitondo cya kare.
+d|e||0|Hum the tune your family sang at celebrations.|Fredonne l'air que ta famille chantait aux fêtes.|Hongera injyana umuryango wanyu waririmbaga mu birori.
+d|e||0|Pretend to bargain at the market for a basket of tomatoes.|Fais semblant de marchander un panier de tomates.|Igana umuntu uciririkanya ku isoko agura agaseke k'inyanya.
+d|e||0|Mime lighting a fire and cooking on three stones.|Mime l'allumage d'un feu et la cuisson sur trois pierres.|Erekana uko bacana umuriro bagateka ku mashyiga atatu.
+d|e||0|Show us the hand signal you used to wave to a friend from far away.|Montre-nous le signe de la main pour saluer un ami de loin.|Twereke ikimenyetso cy'ukuboko wakoreshaga uhamagara inshuti iri kure.
+d|e||1|Give the youngest player a gentle hug if they want one.|Fais un doux câlin au plus jeune joueur s'il le veut.|Hobera gahoro umuto kurusha abandi niba abishaka.
+d|e||0|Mime washing clothes by the river.|Mime la lessive au bord de la rivière.|Erekana uko bameshera ku mugezi.
+d|e||0|Pretend you are a proud farmer showing off a big harvest.|Fais l'agriculteur fier qui montre une grosse récolte.|Igana umuhinzi wishimye werekana umusaruro mwinshi.
+d|e||0|Do 5 slow arm circles while humming.|Fais 5 cercles lents avec les bras en fredonnant.|Zunguza amaboko gahoro inshuro 5 uhongera.
+d|e||0|Mime the first time you saw a car.|Mime la première fois que tu as vu une voiture.|Erekana uko wari umeze ubwa mbere ubonye imodoka.
+d|e||0|Show us how you carried school books long ago.|Montre-nous comment tu portais tes livres d'école autrefois.|Twereke uko mwatwaraga ibitabo by'ishuri kera.
+d|e||0|Pretend to be a proud parent at a child's graduation.|Fais le parent fier à la remise de diplôme de son enfant.|Igana umubyeyi wishimye mu muhango wo guhabwa impamyabumenyi kw'umwana we.
+d|e||0|Tap a drum rhythm on your knees for 15 seconds.|Tape un rythme de tambour sur tes genoux pendant 15 secondes.|Vuza ingoma ku mavi yawe amasegonda 15.
+d|e||0|Mime peeling and eating a sugar cane.|Mime l'épluchage et la dégustation d'une canne à sucre.|Erekana uko bahata bakarya igisheke.
+d|e||0|Pretend you are calling the family for dinner the old way.|Fais semblant d'appeler la famille pour le dîner à l'ancienne.|Igana uko bahamagaraga umuryango ngo uze kurya kera.
+d|e||0|Smile at everyone one by one without saying a word.|Souris à chacun l'un après l'autre sans dire un mot.|Mwenyurira buri wese umwe umwe utavuze ijambo.
+d|e||0|Mime sewing a button on a shirt.|Mime la couture d'un bouton sur une chemise.|Erekana uko badoda igipesu ku ishati.
+d|e||0|Show us how people danced at the end of harvest.|Montre-nous comment on dansait à la fin de la récolte.|Twereke uko babyinaga nyuma y'isarura.
+d|e||0|Pretend to be a teacher from your school days writing on the board.|Fais le maître de ton enfance qui écrit au tableau.|Igana mwarimu wo mu gihe wigaga yandika ku kibaho.
+d|e||0|Mime catching a chicken that ran away.|Mime la capture d'une poule qui s'est échappée.|Erekana uko bafata inkoko yacitse.
+d|e||0|Do the walk of a proud bride or groom.|Fais la démarche d'une mariée ou d'un marié fier.|Genda nk'umugeni cyangwa umukwe wishimye.
+d|e||0|Pretend to ride an old bicycle up a hill.|Fais semblant de monter une colline sur un vieux vélo.|Igana umuntu uzamuka umusozi ku igare rya kera.
+d|e||0|Mime pouring tea for every player.|Mime le service du thé à chaque joueur.|Erekana uko usuka icyayi buri mukinnyi.
+d|e||0|Clap three times, stamp twice, and let the asker copy you.|Tape trois fois des mains, deux fois du pied, et laisse celui qui demande copier.|Koma amashyi gatatu, ukandagire hasi kabiri, uwakubajije akwigane.
+d|e||0|Show the dance move you did when your team won.|Montre le pas de danse que tu faisais quand ton équipe gagnait.|Erekana intambwe y'imbyino wakoraga iyo ikipe yawe yatsinze.
+d|e||0|Mime the way you held a pen when you learned to write.|Mime ta façon de tenir un stylo quand tu apprenais à écrire.|Erekana uko wafataga ikaramu igihe wigaga kwandika.
+d|e||0|Pretend to wake up on a cold morning in your childhood home.|Fais semblant de te réveiller un matin froid dans la maison de ton enfance.|Igana uko wabyukaga mu gitondo gikonje mu rugo rwo mu bwana bwawe.
+d|e||0|Hum a church or school song for 15 seconds.|Fredonne un chant d'église ou d'école pendant 15 secondes.|Hongera indirimbo yo mu rusengero cyangwa yo ku ishuri amasegonda 15.
+d|e||0|Mime shelling peas or beans with great speed.|Mime l'écossage des petits pois ou des haricots très vite.|Erekana uko bahata ibishyimbo vuba cyane.
+d|e||0|Pretend to be a proud cow herder walking the herd home.|Fais le berger fier qui ramène le troupeau.|Igana umushumba wishimye ucyura inka.
+d|e||0|Show us how you would dress up for a wedding long ago.|Montre-nous comment tu t'habillais pour un mariage autrefois.|Twereke uko mwambaraga mujya mu bukwe kera.
+d|e||0|Mime writing a letter and sealing the envelope.|Mime l'écriture d'une lettre et la fermeture de l'enveloppe.|Erekana uko bandika ibaruwa bakayifunga mu ibahasha.
+d|e||0|Pretend to dance at a wedding while holding a basket.|Fais semblant de danser à un mariage en tenant un panier.|Igana umuntu ubyina mu bukwe afashe agaseke.
+d|e||0|Make the sound of rain on an iron roof with your fingers.|Fais le bruit de la pluie sur un toit de tôle avec tes doigts.|Kora ijwi ry'imvura ku mabati ukoresheje intoki.
+d|e||0|Mime fetching firewood and carrying it home.|Mime le ramassage du bois et son transport à la maison.|Erekana uko batashya inkwi bakazicyura.
+d|e||0|Pretend to be a radio football commentator from long ago.|Fais le commentateur de foot à la radio d'autrefois.|Igana umusobanuzi w'umupira kuri radiyo ya kera.
+d|e||0|Show us your favourite way to say "welcome" without words.|Montre-nous ta façon préférée de dire « bienvenue » sans mots.|Twereke uko ukunda kuvuga "murakaza neza" utavuze.
+d|e||1|Hold hands with the asker and swing your arms like children for 10 seconds.|Tiens la main de celui qui demande et balancez les bras comme des enfants 10 secondes.|Fata uwakubajije ibiganza muzunguze amaboko nk'abana amasegonda 10.
+d|e||0|Mime looking at stars on a clear night.|Mime l'observation des étoiles par une nuit claire.|Erekana uko bitegereza inyenyeri ijoro rirabagirana.
+d|e||0|Pretend to be a shy young person meeting a crush in your time.|Fais le jeune timide qui rencontre son coup de cœur à ton époque.|Igana umusore cyangwa inkumi ifite isoni ihura n'uwo ikunda mu gihe cyanyu.
+d|e||0|Mime counting cows coming back in the evening.|Mime le comptage des vaches qui rentrent le soir.|Erekana uko babara inka zitaha nimugoroba.
+d|e||0|Do a gentle seated dance to a song someone hums.|Fais une douce danse assise sur une chanson que quelqu'un fredonne.|Bina gahoro wicaye ku ndirimbo umuntu ahongera.
+d|e||0|Show us how people carried shopping home from the market.|Montre-nous comment on rapportait les courses du marché.|Twereke uko batwaraga ibyo baguze bava ku isoko.
+d|e||0|Pretend to wind up an old clock and listen to it tick.|Fais semblant de remonter une vieille horloge et d'écouter son tic-tac.|Igana umuntu uhindura isaha ya kera akumva ikaraga.
+d|e||0|Mime the dance of a happy child who just got new shoes.|Mime la danse d'un enfant heureux qui vient d'avoir des chaussures neuves.|Erekana imbyino y'umwana wishimye uhawe inkweto nshya.
+d|e||0|Pretend you are a postman delivering good news.|Fais le facteur qui apporte une bonne nouvelle.|Igana umutwara amabaruwa uzanye inkuru nziza.
+d|e||0|Mime pounding cassava leaves for isombe.|Mime le pilage des feuilles de manioc pour l'isombe.|Erekana uko basekura isombe.
+d|e||0|Do the proud stance of an intore dancer for 10 seconds.|Prends la pose fière d'un danseur intore pendant 10 secondes.|Hagarara nk'intore yishimye amasegonda 10.
+d|e||0|Pretend to take a photo of the whole family with an old camera.|Fais semblant de prendre en photo toute la famille avec un vieil appareil.|Igana umuntu ufotora umuryango wose na kamera ya kera.
+d|e||0|Mime drinking hot porridge too fast.|Mime une bouillie chaude bue trop vite.|Erekana umuntu unywa igikoma gishyushye yihuta.
+d|e||0|Show us your best "I am very surprised" face from your youth.|Montre-nous ta meilleure tête « je suis très surpris » de jeunesse.|Twereke uko wasaga iyo watunguwe cyane ukiri muto.
+d|e||0|Pretend to make a phone call on the very first phone you ever used.|Fais semblant d'appeler quelqu'un avec le tout premier téléphone que tu as utilisé.|Igana umuntu uhamagara kuri telefoni ya mbere wakoresheje.
+d|m||0|Teach the group the arm moves of a traditional dance in 30 seconds.|Apprends au groupe les gestes de bras d'une danse traditionnelle en 30 secondes.|Igisha itsinda uko babyina bakoresha amaboko mu masegonda 30.
+d|m||0|Sing a full verse of a song from your youth.|Chante un couplet entier d'une chanson de ta jeunesse.|Ririmba igitero cyose cy'indirimbo yo mu busore bwawe.
+d|m||0|Act out a proverb without words. Others guess which one.|Mime un proverbe sans paroles. Les autres devinent lequel.|Erekana umugani utavuga. Abandi bakeke uwo ari wo.
+d|m||0|Lead the group in a call-and-response song.|Dirige le groupe dans un chant à questions-réponses.|Yobora itsinda mu ndirimbo y'umwe utera abandi bakikiriza.
+d|m||0|Mime your first day at work. Others guess the job.|Mime ton premier jour de travail. Les autres devinent le métier.|Erekana umunsi wawe wa mbere mu kazi. Abandi bakeke umurimo.
+d|m||0|Show the youngest player how to carry something on their head.|Montre au plus jeune comment porter quelque chose sur la tête.|Erekana umuto kurusha abandi uko bikorera ikintu ku mutwe.
+d|m||0|Do the dance you did at your own wedding or a family wedding.|Fais la danse de ton mariage ou d'un mariage de famille.|Bina nk'uko wabyinnye mu bukwe bwawe cyangwa ubwo mu muryango.
+d|m||0|Pretend to be your own mother or father calling you home.|Fais ta propre mère ou ton père qui t'appelle à la maison.|Igana nyoko cyangwa so aguhamagara ngo utahe.
+d|m||0|Teach the asker a hand game you played as a child.|Apprends à celui qui demande un jeu de mains de ton enfance.|Igisha uwakubajije umukino w'amaboko wakinaga ukiri umwana.
+d|m||1|Hold the youngest player's hands and teach them a clapping song.|Tiens les mains du plus jeune et apprends-lui une comptine avec les mains.|Fata umuto kurusha abandi ibiganza umwigishe indirimbo yo gukoma amashyi.
+d|m||0|Mime a whole market day: arriving, buying, chatting, going home.|Mime toute une journée de marché : arriver, acheter, bavarder, rentrer.|Erekana umunsi wose w'isoko: kuhagera, kugura, kuganira, gutaha.
+d|m||0|Let the youngest player dress you with a scarf or hat and pose for a photo.|Laisse le plus jeune t'habiller d'un foulard ou d'un chapeau et pose pour une photo.|Reka umuto kurusha abandi akwambike igitambaro cyangwa ingofero, uhagarare bagufotore.
+d|m||0|Show the dance step your parents loved.|Montre le pas de danse que tes parents aimaient.|Erekana intambwe y'imbyino ababyeyi bawe bakundaga.
+d|m||0|Pretend to give a wedding speech using only gestures.|Fais un discours de mariage seulement avec des gestes.|Igana umuntu utanga ijambo mu bukwe ukoresheje ibimenyetso gusa.
+d|m||0|Mime how you learned to ride a bicycle, including the falls.|Mime ton apprentissage du vélo, chutes comprises.|Erekana uko wize gutwara igare, harimo no kugwa.
+d|m||0|Imitate the laugh of a family member until the others guess who.|Imite le rire d'un membre de la famille jusqu'à ce qu'on devine qui.|Igana uko umuntu wo mu muryango aseka kugeza abandi bamenye uwo ari we.
+d|m||0|Lead a slow stretching exercise for everyone for 30 seconds.|Dirige un étirement lent pour tout le monde pendant 30 secondes.|Yobora bose mu myitozo yo kurambura umubiri gahoro amasegonda 30.
+d|m||0|Pretend to be a village elder settling a funny argument about a goat.|Fais le sage du village qui règle une dispute drôle sur une chèvre.|Igana umukuru w'umudugudu ukemura impaka zisekeje ku ihene.
+d|m||0|Mime building a house the old way, from mud to roof.|Mime la construction d'une maison à l'ancienne, de la boue au toit.|Erekana uko bubakaga inzu kera, kuva ku byondo kugeza ku gisenge.
+d|m||0|Do your best impression of a famous old radio voice, no names.|Imite une voix célèbre de la radio d'autrefois, sans nom.|Igana ijwi ryamamaye rya radiyo ya kera, nta zina uvuze.
+d|m||0|Let the youngest player teach you a new dance move, then do it together.|Laisse le plus jeune t'apprendre un pas de danse, puis faites-le ensemble.|Reka umuto kurusha abandi akwigishe intambwe nshya y'imbyino, hanyuma muyibyinane.
+d|m||0|Pretend you are cooking for a big celebration and everyone is late.|Fais semblant de cuisiner pour une grande fête et tout le monde est en retard.|Igana umuntu utekera ibirori binini abantu bose bakererewe.
+d|m||0|Draw your childhood home on paper in 1 minute and show it.|Dessine la maison de ton enfance sur papier en 1 minute et montre-la.|Shushanya inzu yo mu bwana bwawe ku rupapuro mu munota 1 uyerekane.
+d|m||0|Show how your mother or grandmother tied a headscarf.|Montre comment ta mère ou grand-mère nouait son foulard.|Erekana uko nyoko cyangwa nyogokuru yahambiraga igitambaro ku mutwe.
+d|m||0|Mime a funny moment from your school days. Others guess what happened.|Mime un moment drôle de ton école. Les autres devinent ce qui s'est passé.|Erekana agace gasekeje ko mu gihe wigaga. Abandi bakeke ibyabaye.
+d|m||0|Lead everyone in a slow clap that gets faster and faster.|Fais faire à tous un applaudissement lent qui accélère.|Yobora bose bakome amashyi gahoro, hanyuma vuba vuba.
+d|m||0|Pretend to be a proud grandparent showing photos of grandchildren.|Fais le grand-parent fier qui montre des photos de ses petits-enfants.|Igana sogokuru cyangwa nyogokuru wishimye werekana amafoto y'abuzukuru.
+d|m||0|Show the youngest how to greet with both hands and a bow.|Montre au plus jeune comment saluer avec les deux mains et une révérence.|Erekana umuto uko basuhuza bakoresheje ibiganza byombi bunamye.
+d|m||0|Pretend to be a herder singing to the cows in the evening.|Fais le berger qui chante aux vaches le soir.|Igana umushumba uririmbira inka nimugoroba.
+d|m||1|Hold hands with the asker and walk together like a couple at an old-time wedding.|Tiens la main de celui qui demande et marchez comme un couple à un mariage d'autrefois.|Fata uwakubajije ikiganza mugende nk'abageni bo mu bukwe bwa kera.
+d|m||0|Pretend to argue with a goat that ate your vegetables.|Fais semblant de te disputer avec une chèvre qui a mangé tes légumes.|Igana umuntu utongana n'ihene yariye imboga ze.
+d|m||0|Do a slow-motion version of your best dance move.|Fais ton meilleur pas de danse au ralenti.|Kora intambwe yawe nziza y'imbyino gahoro cyane.
+d|m||0|Let the others hum while you show a traditional dance for 30 seconds.|Les autres fredonnent pendant que tu montres une danse traditionnelle 30 secondes.|Abandi bahongere mu gihe wowe ubyina imbyino gakondo amasegonda 30.
+d|m||0|Pretend you are teaching a city child to milk a cow.|Fais semblant d'apprendre à un enfant de la ville à traire une vache.|Igana umuntu wigisha umwana wo mu mujyi gukama inka.
+d|m||0|Mime the moment you got your first job news.|Mime le moment où tu as appris que tu avais ton premier travail.|Erekana uko wari umeze umenye ko ubonye akazi ka mbere.
+d|m||0|Make up a short dance with the youngest player and show it.|Invente une petite danse avec le plus jeune et montrez-la.|Mwe n'umuto kurusha abandi muhimbe imbyino ngufi muyerekane.
+d|m||0|Pretend to be a shopkeeper weighing sugar on an old scale.|Fais le commerçant qui pèse du sucre sur une vieille balance.|Igana umucuruzi upima isukari ku munzani wa kera.
+d|m||0|Mime the best meal you ever had, spoon by spoon.|Mime le meilleur repas de ta vie, bouchée par bouchée.|Erekana ifunguro ryiza kurusha ayandi wariye, ikiyiko ku kindi.
+d|m||0|Pretend to be a proud football player from your youth scoring a goal.|Fais le footballeur fier de ta jeunesse qui marque un but.|Igana umukinnyi w'umupira wo mu busore bwawe utsinda igitego.
+d|m||0|Show how you used to whistle for a friend, then teach the youngest.|Montre comment tu sifflais pour appeler un ami, puis apprends-le au plus jeune.|Erekana uko wahamagaraga inshuti ukoresheje ifirimbi, hanyuma ubyigishe umuto.
+d|m||0|Do the dance from your favourite celebration with a scarf.|Fais la danse de ta fête préférée avec un foulard.|Bina imbyino y'ibirori ukunda ukoresheje igitambaro.
+d|m||0|Pretend to be a school headmaster checking uniforms.|Fais le directeur d'école qui contrôle les uniformes.|Igana umuyobozi w'ishuri ugenzura impuzankano.
+d|m||0|Mime a rainy day trip to the market with a big umbrella.|Mime un trajet au marché sous la pluie avec un grand parapluie.|Erekana urugendo rujya ku isoko imvura igwa ufite umutaka munini.
+d|m||0|Draw the family tree on paper as far back as you remember.|Dessine l'arbre généalogique sur papier aussi loin que tu te souviens.|Shushanya igiti cy'umuryango ku rupapuro kugeza aho wibuka.
+d|m||0|Pretend to be a proud cook tasting your own sauce.|Fais le cuisinier fier qui goûte sa propre sauce.|Igana umutetsi wishimye usogongera isosi ye.
+d|m||0|Pretend you are winning a dance competition in your youth.|Fais semblant de gagner un concours de danse dans ta jeunesse.|Igana umuntu utsinda irushanwa ry'imbyino mu busore bwe.
+d|m||1|Give each player a warm handshake with both hands.|Serre chaleureusement la main de chaque joueur à deux mains.|Ramukanya na buri mukinnyi n'ibiganza byombi mu bushyuhe.
+d|m||0|Mime a fisherman on Lake Kivu at dawn.|Mime un pêcheur sur le lac Kivu à l'aube.|Erekana umurobyi ku kiyaga cya Kivu mu museke.
+d|m||0|Pretend to be your favourite teacher giving a lesson about the moon.|Fais ton enseignant préféré qui donne une leçon sur la lune.|Igana mwarimu wakundaga utanga isomo ku kwezi.
+d|m||0|Make a crown from paper for the youngest player and crown them.|Fabrique une couronne en papier et couronne le plus jeune.|Kora ikamba ry'urupapuro uryambike umuto kurusha abandi.
+d|m||0|Show us how you danced when you were happiest.|Montre-nous comment tu dansais quand tu étais le plus heureux.|Twereke uko wabyinaga igihe wari wishimye cyane.
+d|m||0|Pretend you are an old car that will not start, then finally starts.|Fais la vieille voiture qui ne démarre pas, puis démarre enfin.|Igana imodoka ya kera yanga kwaka, hanyuma ikaka.
+d|m||0|Mime the moment a baby took its first steps in your family.|Mime le moment où un bébé de la famille a fait ses premiers pas.|Erekana igihe umwana wo mu muryango yatera intambwe za mbere.
+d|m||0|Lead everyone in a stand-up, sit-down game for 30 seconds.|Dirige tout le monde dans un jeu debout-assis pendant 30 secondes.|Yobora bose mu mukino wo guhaguruka no kwicara amasegonda 30.
+d|m||0|Pretend you are judging the best dancer in the room.|Fais le juge qui choisit le meilleur danseur de la pièce.|Igana umucamanza uhitamo ubyina neza kurusha abandi mu cyumba.
+d|m||0|Pretend to be your younger self on the first day of school.|Fais le toi plus jeune au premier jour d'école.|Igana wowe ukiri muto ku munsi wa mbere w'ishuri.
+d|m||0|Pretend to plant a tree for your grandchildren.|Fais semblant de planter un arbre pour tes petits-enfants.|Igana umuntu utera igiti agenera abuzukuru be.
+d|m||0|Show the proper way to hand something to an elder.|Montre la bonne façon de tendre quelque chose à un aîné.|Erekana uko bahereza umukuru ikintu mu buryo bukwiye.
+d|m||0|Pretend you are the master of ceremonies at a family party.|Fais le maître de cérémonie d'une fête de famille.|Igana umusangiza w'amagambo mu birori by'umuryango.
+d|m||0|Mime opening a letter with great news from far away.|Mime l'ouverture d'une lettre pleine de bonnes nouvelles de loin.|Erekana umuntu ufungura ibaruwa irimo inkuru nziza ivuye kure.
+d|m||0|Make a paper bird or boat in 1 minute and give it to the youngest.|Fais un oiseau ou un bateau en papier en 1 minute et offre-le au plus jeune.|Kora inyoni cyangwa ubwato bw'urupapuro mu munota 1 ubihe umuto.
+d|m||0|Do your best "proud parent" dance.|Fais ta meilleure danse de « parent fier ».|Bina nk'umubyeyi wishimiye abana be.
+d|m||0|Pretend to carry a heavy sack of potatoes up a hill.|Fais semblant de porter un lourd sac de pommes de terre en montée.|Igana umuntu uzamura umusozi yikoreye umufuka uremereye w'ibirayi.
+d|m||0|Mime your favourite sport from your youth for 20 seconds.|Mime ton sport préféré de jeunesse pendant 20 secondes.|Erekana umukino wakundaga ukiri muto amasegonda 20.
+d|m||0|Pretend you are a radio host announcing a family birthday.|Fais l'animateur radio qui annonce un anniversaire de famille.|Igana umunyamakuru wa radiyo utangaza isabukuru y'umuntu wo mu muryango.
+d|d||1|Hold the hands of the youngest player and give them a silent blessing with a smile.|Tiens les mains du plus jeune et donne-lui une bénédiction silencieuse avec un sourire.|Fata umuto kurusha abandi ibiganza umuhe umugisha bucece umwenyura.
+d|d||0|Sing a full song your parents sang to you, start to end.|Chante en entier une chanson que tes parents te chantaient.|Ririmba indirimbo yose ababyeyi bawe bakuririmbiraga, kuva itangiye kugeza irangiye.
+d|d||0|Teach everyone a traditional dance for 1 minute and dance it together.|Apprends à tous une danse traditionnelle pendant 1 minute et dansez ensemble.|Igisha bose imbyino gakondo mu munota 1 muyibyinane.
+d|d||1|Give a long, warm hug to someone in this family you are thankful for.|Fais un long câlin chaleureux à quelqu'un de cette famille que tu remercies.|Hobera igihe kirekire umuntu wo muri uyu muryango ushimira.
+d|d||0|Write a short blessing on paper for the youngest player and hand it to them.|Écris une courte bénédiction sur papier pour le plus jeune et donne-la-lui.|Andika umugisha mugufi ku rupapuro ugenera umuto kurusha abandi uwumuhe.
+d|d||0|Act out the story of how you met someone you love, without words.|Mime l'histoire de ta rencontre avec quelqu'un que tu aimes, sans mots.|Erekana utavuga inkuru y'uko wahuye n'umuntu ukunda.
+d|d||0|Lead a family song with everyone holding hands in a circle.|Dirige un chant de famille, tout le monde en cercle main dans la main.|Yobora indirimbo y'umuryango bose bafatanye ibiganza bazengurutse.
+d|d||1|Hold hands with everyone in a circle while someone hums a song.|Faites un cercle main dans la main pendant que quelqu'un fredonne.|Mufatane ibiganza mwese muzenguruke mu gihe umuntu ahongera indirimbo.
+d|d||0|Dance with the youngest player for 1 minute to a song you choose.|Danse avec le plus jeune pendant 1 minute sur une chanson de ton choix.|Byinana n'umuto kurusha abandi mu munota 1 ku ndirimbo uhisemo.
+d|d||0|Look each player in the eyes and nod with respect, one by one.|Regarde chaque joueur dans les yeux et fais un signe de respect, un par un.|Reba buri mukinnyi mu maso wunamire umutwe wubaha, umwe umwe.
+d|d||0|Draw something that makes you think of your family and give it a title.|Dessine quelque chose qui te fait penser à ta famille et donne-lui un titre.|Shushanya ikintu kigutekereza umuryango wawe ugihe izina.
+d|d||0|Do the dance of your proudest day for 30 seconds.|Fais la danse de ton plus beau jour pendant 30 secondes.|Bina imbyino y'umunsi wishimiye kurusha iyindi amasegonda 30.
+d|d||1|Hug the asker and keep the hug for 10 seconds.|Fais un câlin à celui qui demande et tiens-le 10 secondes.|Hobera uwakubajije mugumane amasegonda 10.
+d|d||0|Teach the youngest player a song line by line until they can sing it.|Apprends une chanson au plus jeune ligne par ligne jusqu'à ce qu'il la chante.|Igisha umuto kurusha abandi indirimbo umurongo ku wundi kugeza ayiririmbye.
+d|d||0|Mime the hardest work you ever did and let everyone guess it.|Mime le travail le plus dur que tu aies fait et laisse tout le monde deviner.|Erekana umurimo ukomeye kurusha iyindi wakoze abandi bakeke.
+d|d||0|Lead a moment of silence with closed eyes for 20 seconds for people you miss.|Dirige 20 secondes de silence, yeux fermés, pour les personnes qui te manquent.|Yobora umwanya wo guceceka uhumirije amasegonda 20 tuzirikana abo ukumbura.
+d|d||1|Place your hand on the shoulder of each player and smile at them.|Pose ta main sur l'épaule de chaque joueur et souris-lui.|Shyira ikiganza ku rutugu rwa buri mukinnyi umumwenyurire.
+d|d||0|Sing a song of thanks and let everyone join the chorus.|Chante un chant de remerciement et laisse tout le monde reprendre le refrain.|Ririmba indirimbo yo gushimira abandi bose bikirize.
+d|d||0|Make a small gift from paper for the person who raised you, or for someone here.|Fabrique un petit cadeau en papier pour la personne qui t'a élevé, ou pour quelqu'un ici.|Kora impano nto mu rupapuro ugenera uwakureze cyangwa umuntu uri hano.
+d|d||0|Show the youngest player how you were taught to bow to elders, and do it together.|Montre au plus jeune comment on t'a appris à saluer les aînés, et faites-le ensemble.|Erekana umuto uko wigishijwe kunamira abakuru, hanyuma mubikorane.
+d|d||0|Sway with a scarf while everyone hums, like a bride or groom at a wedding.|Balance-toi avec un foulard pendant que tous fredonnent, comme un marié.|Nyeganyega ufite igitambaro abandi bahongera, nk'umugeni cyangwa umukwe mu bukwe.
+d|d||1|Give a two-handed handshake and a smile to the person you know the longest.|Serre à deux mains la main de la personne que tu connais depuis le plus longtemps, avec un sourire.|Ramukanya n'ibiganza byombi n'umuntu umaze igihe kirekire uzi, umwenyura.
+d|d||0|Lead everyone in a stretch and a deep breath, three times.|Fais faire à tous un étirement et une grande respiration, trois fois.|Yobora bose barambure umubiri bahumeke cyane, inshuro eshatu.
+d|d||0|Hum the song that reminds you of your first love while everyone listens.|Fredonne la chanson qui te rappelle ton premier amour pendant que tout le monde écoute.|Hongera indirimbo ikwibutsa urukundo rwawe rwa mbere abandi bose bumva.
+d|d||0|Mime your whole life story in 1 minute: baby, child, youth, today.|Mime toute ta vie en 1 minute : bébé, enfant, jeune, aujourd'hui.|Erekana ubuzima bwawe bwose mu munota 1: uruhinja, umwana, urubyiruko, ubu.
+d|d||0|Let the youngest player lead you in a dance for 30 seconds.|Laisse le plus jeune te guider dans une danse pendant 30 secondes.|Reka umuto kurusha abandi akuyobore mu mbyino amasegonda 30.
+d|d||1|Hold the asker's hand while everyone sings a short song together.|Tiens la main de celui qui demande pendant que tout le monde chante une courte chanson.|Fata ikiganza cy'uwakubajije mu gihe bose baririmba indirimbo ngufi hamwe.
+d|d||0|Arrange everyone for a family photo like a real photographer.|Place tout le monde pour une photo de famille comme un vrai photographe.|Tegura bose ngo bafotorwe nk'umufotozi nyawe.
+d|d||0|Write three words for this family on paper and put it where everyone can see.|Écris trois mots pour cette famille sur papier et pose-le où tout le monde le voit.|Andika amagambo atatu agenewe uyu muryango ku rupapuro uyashyire aho bose bayabona.
+d|d||0|Teach a young person here to tie a traditional headscarf or wrap.|Apprends à un jeune ici à nouer un foulard ou un pagne traditionnel.|Igisha umusore cyangwa inkumi uri hano guhambira igitambaro cyangwa gukenyera gakondo.
+d|d||0|Dance a few steps with each player, one by one.|Danse quelques pas avec chaque joueur, l'un après l'autre.|Byinana intambwe nke na buri mukinnyi, umwe umwe.
+d|d||0|Light a candle or a phone torch and lead a quiet moment of thanks.|Allume une bougie ou une lampe de téléphone et dirige un moment de remerciement.|Cana buji cyangwa itara rya telefoni uyobore umwanya utuje wo gushimira.
+d|d||0|Draw the place you were born and give it to the youngest to keep.|Dessine l'endroit où tu es né et donne-le au plus jeune à garder.|Shushanya aho wavukiye ubihe umuto kurusha abandi abibike.
+d|d||0|Do a traditional victory dance for this family for 30 seconds.|Fais une danse traditionnelle de victoire pour cette famille pendant 30 secondes.|Bina imbyino gakondo y'intsinzi igenewe uyu muryango amasegonda 30.
+d|d||1|Give each grandchild or young player a gentle pat on the head and a smile.|Donne à chaque petit-enfant ou jeune joueur une petite tape sur la tête et un sourire.|Kora buri mwuzukuru cyangwa umukinnyi muto ku mutwe gahoro umumwenyurire.
+d|d||0|Sit in the middle while everyone sings you a short song of thanks.|Assieds-toi au milieu pendant que tout le monde te chante un court chant de merci.|Icara hagati mu gihe bose bakuririmbira indirimbo ngufi yo gushimira.
+d|d||0|Show the hardest dance move you could do when you were young, slowly.|Montre lentement le pas de danse le plus dur que tu savais faire jeune.|Erekana gahoro intambwe y'imbyino igoye kurusha izindi wabashaga ukiri muto.
+d|d||0|Lead everyone in a slow, proud walk around the room like a royal procession.|Mène tout le monde dans une marche lente et fière autour de la pièce comme un cortège royal.|Yobora bose mu rugendo rutuje kandi rw'ishema bazenguruka icyumba nk'abami.
+d|d||0|Pretend to plant a seed with the youngest and act out the tree growing.|Fais semblant de planter une graine avec le plus jeune et mimez l'arbre qui pousse.|Mwe n'umuto mugane gutera imbuto, hanyuma mwerekane igiti gikura.
+d|d||0|Write your best advice on a paper, fold it, and give it to someone here.|Écris ton meilleur conseil sur un papier, plie-le et donne-le à quelqu'un ici.|Andika inama yawe nziza ku rupapuro, urupfunyike uruhe umuntu uri hano.
+d|d||0|Hum and sway with everyone for 30 seconds, eyes closed.|Fredonnez et balancez-vous tous ensemble 30 secondes, yeux fermés.|Mwese muhongere munyeganyega gahoro amasegonda 30 muhumirije.
+d|d||1|Hug someone you have not hugged today.|Fais un câlin à quelqu'un que tu n'as pas encore serré aujourd'hui.|Hobera umuntu utarahobera uyu munsi.
+d|d||0|Act out your best memory with your father or mother. Others guess it.|Mime ton meilleur souvenir avec ton père ou ta mère. Les autres devinent.|Erekana urwibutso rwiza kurusha izindi ufitanye na so cyangwa nyoko. Abandi bakeke.
+d|d||0|Dance the way you will dance at your grandchild's wedding.|Danse comme tu danseras au mariage de ton petit-enfant.|Bina nk'uko uzabyina mu bukwe bw'umwuzukuru wawe.
+d|d||0|Lead a slow clap for each player, one at a time.|Dirige un applaudissement lent pour chaque joueur, un à la fois.|Yobora amashyi atuje kuri buri mukinnyi, umwe umwe.
+d|d||1|Put your hands together with the asker, palm to palm, and say a blessing in silence.|Mettez vos paumes l'une contre l'autre avec celui qui demande et faites une bénédiction en silence.|Mwe n'uwakubajije muhuze ibiganza, umuhe umugisha bucece.
+d|d||1|Sit back to back with the youngest and hum a song together.|Assieds-toi dos à dos avec le plus jeune et fredonnez une chanson ensemble.|Mwe n'umuto kurusha abandi mwicare mwegamiranye mu migongo muhongere indirimbo hamwe.
+d|m||0|Mime the way your family prepared for a visitor, from sweeping to serving.|Mime la préparation de la famille pour un visiteur, du balayage au service.|Erekana uko umuryango wanyu witeguraga umushyitsi, kuva gukubura kugeza kumwakira.
+d|m||0|Pretend you are a drummer at a big celebration for 20 seconds.|Fais le joueur de tambour à une grande fête pendant 20 secondes.|Igana umuvuzi w'ingoma mu birori bikomeye amasegonda 20.
+d|d||0|Teach everyone the song you sang most in your life and sing it together.|Apprends à tous la chanson que tu as le plus chantée de ta vie et chantez-la ensemble.|Igisha bose indirimbo waririmbye kurusha izindi mu buzima bwawe muyiririmbane.
+d|d||1|Hold the hands of two players and lead a slow circle walk around the room.|Tiens les mains de deux joueurs et mène une marche lente en cercle dans la pièce.|Fata ibiganza by'abakinnyi babiri muzenguruke icyumba gahoro.
+d|d||0|Draw a heart on paper, write the family name inside, and hang it up.|Dessine un cœur sur papier, écris le nom de la famille dedans et accroche-le.|Shushanya umutima ku rupapuro, wandikemo izina ry'umuryango uwumanike.
+d|d||0|Act out the day you became a parent or an aunt or uncle, without words.|Mime le jour où tu es devenu parent, tante ou oncle, sans mots.|Erekana utavuga umunsi wabaye umubyeyi, nyirasenge cyangwa nyirarume.

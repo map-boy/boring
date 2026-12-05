@@ -1,0 +1,175 @@
+# mode: elders | batch 01 | truths, easy, medium, deep
+# format: type|level|age|touch|en|fr|rw
+t|e||0|What was your favourite game to play with friends as a child?|À quel jeu préférais-tu jouer avec tes amis enfant ?|Ni uwuhe mukino wakundaga gukina n'inshuti ukiri umwana?
+t|e||0|What food did your mother cook that you still miss?|Quel plat de ta mère te manque encore ?|Ni ibihe biryo nyoko yatekaga ukumbura kugeza ubu?
+t|e||0|What time did you wake up when you were young, and why?|À quelle heure te levais-tu jeune, et pourquoi ?|Wabyukaga saa ngahe ukiri muto, kandi kubera iki?
+t|e||0|What was the first thing you ever bought with your own effort?|Quelle est la première chose que tu as achetée grâce à ton travail ?|Ni ikihe kintu cya mbere waguze ku mbaraga zawe?
+t|e||0|Which song made everyone dance at weddings in your time?|Quelle chanson faisait danser tout le monde aux mariages à ton époque ?|Ni iyihe ndirimbo yatumaga bose babyina mu bukwe mu gihe cyanyu?
+t|e||0|What was your nickname at school?|Quel était ton surnom à l'école ?|Bakwitaga irihe zina ry'akabyiniriro ku ishuri?
+t|e||0|What did your house look like when you were a child?|À quoi ressemblait ta maison quand tu étais enfant ?|Inzu yanyu yari imeze ite ukiri umwana?
+t|e||0|Who was the best storyteller in your family?|Qui était le meilleur conteur de ta famille ?|Ni nde wari uzi kuganira imigani kurusha abandi mu muryango wanyu?
+t|e||0|What was your favourite subject at school?|Quelle était ta matière préférée à l'école ?|Ni irihe somo wakundaga cyane ku ishuri?
+t|e||0|What did you do on Sunday afternoons when you were young?|Que faisais-tu le dimanche après-midi quand tu étais jeune ?|Wakoraga iki ku cyumweru nyuma ya saa sita ukiri muto?
+t|e||0|What was the longest walk you made as a child, and where to?|Quelle a été ta plus longue marche enfant, et vers où ?|Ni uruhe rugendo rurerure wakoze n'amaguru ukiri umwana, kandi wajyaga he?
+t|e||0|Which animal did your family keep, and did it have a name?|Quel animal ta famille élevait-elle, et avait-il un nom ?|Ni irihe tungo umuryango wanyu wororaga, kandi ryari rifite izina?
+t|e||0|What was the most popular hairstyle when you were twenty?|Quelle coiffure était à la mode quand tu avais vingt ans ?|Ni ubuhe buryo bwo gusokoza bwari bugezweho ufite imyaka makumyabiri?
+t|e||0|Which radio programme did your family never miss?|Quelle émission de radio ta famille ne ratait jamais ?|Ni ikihe kiganiro cya radiyo umuryango wanyu utaburaga na rimwe?
+t|e||0|What did children get as a treat in your day?|Quelle friandise avaient les enfants à ton époque ?|Abana bahabwaga iki cyiza mu gihe cyanyu?
+t|e||0|Who was the funniest person in your village?|Qui était la personne la plus drôle de ton village ?|Ni nde wari usetsa kurusha abandi mu mudugudu wanyu?
+t|e||0|What job did you dream about at ten years old?|De quel métier rêvais-tu à dix ans ?|Ni uwuhe murimo warotaga ufite imyaka icumi?
+t|e||0|What was your favourite fruit tree?|Quel était ton arbre fruitier préféré ?|Ni ikihe giti cy'imbuto wakundaga cyane?
+t|e||0|How did you keep cool on hot days when you were young?|Comment te rafraîchissais-tu les jours chauds dans ta jeunesse ?|Wahangaga ute n'ubushyuhe ukiri muto?
+t|e||0|What was the best gift you received as a child?|Quel est le plus beau cadeau que tu aies reçu enfant ?|Ni iyihe mpano nziza kurusha izindi wahawe ukiri umwana?
+t|e||0|What was your favourite dance move?|Quel était ton pas de danse préféré ?|Ni iyihe ntambwe y'imbyino wakundaga cyane?
+t|e||0|Which chore did you hate the most as a child?|Quelle tâche détestais-tu le plus enfant ?|Ni uwuhe murimo wo mu rugo wangaga kurusha iyindi ukiri umwana?
+t|e||0|What was your favourite way to spend a rainy day?|Comment aimais-tu passer un jour de pluie ?|Wakundaga gukora iki iyo imvura yagwaga umunsi wose?
+t|e||0|Who taught you to cook your best dish?|Qui t'a appris à cuisiner ton meilleur plat ?|Ni nde wakwigishije guteka ibiryo uteka neza kurusha ibindi?
+t|e||0|What did you love about market days?|Qu'aimais-tu les jours de marché ?|Ni iki wakundaga ku munsi w'isoko?
+t|e||0|What was your favourite place to sit and think?|Quel était ton endroit préféré pour t'asseoir et réfléchir ?|Ni ahantu he wakundaga kwicara ugatekereza?
+t|e||0|Which family tradition do you love the most?|Quelle tradition familiale aimes-tu le plus ?|Ni uwuhe muco wo mu muryango ukunda kurusha iyindi?
+t|e||0|What sweet thing did your grandmother make?|Quelle douceur ta grand-mère préparait-elle ?|Ni ikihe kintu kiryoshye nyogokuru yategurega?
+t|e||0|How did young people meet and talk in your time?|Comment les jeunes se rencontraient-ils à ton époque ?|Urubyiruko rwahuraga rute rukaganira mu gihe cyanyu?
+t|e||0|What was your best friend like when you were young?|Comment était ton meilleur ami quand tu étais jeune ?|Inshuti yawe magara yari imeze ite ukiri muto?
+t|e||0|Which song did your mother sing to you?|Quelle chanson ta mère te chantait-elle ?|Ni iyihe ndirimbo nyoko yakuririmbiraga?
+t|e||0|What was the most exciting news you heard as a young person?|Quelle a été la nouvelle la plus excitante de ta jeunesse ?|Ni iyihe nkuru ishimishije kurusha izindi wumvise ukiri muto?
+t|e||0|What did you wear on your best day out?|Que portais-tu pour tes plus belles sorties ?|Wambaraga iki iyo wasohokaga ku munsi mwiza?
+t|e||0|Who was the strongest person you knew as a child?|Qui était la personne la plus forte que tu connaissais enfant ?|Ni nde wari ufite imbaraga kurusha abandi wari uzi ukiri umwana?
+t|e||0|What did you call your teacher, and were you afraid of them?|Comment appelais-tu ton maître, et en avais-tu peur ?|Mwarimu wawe wamwitaga ute, kandi se wamutinyaga?
+t|e||0|What was the funniest thing you did as a teenager?|Quelle est la chose la plus drôle que tu as faite adolescent ?|Ni ikihe kintu gisekeje wakoze ukiri ingimbi cyangwa umwangavu?
+t|e||0|Which smell takes you back to your youth?|Quelle odeur te ramène à ta jeunesse ?|Ni uwuhe muhumuro ugusubiza mu busore bwawe?
+t|e||0|What was your favourite drink as a child: milk, juice or water?|Quelle était ta boisson préférée enfant : lait, jus ou eau ?|Ni iki wakundaga kunywa ukiri umwana: amata, umutobe cyangwa amazi?
+t|e||0|What was the best thing about your first job?|Quelle était la meilleure chose de ton premier travail ?|Ni ikihe kintu cyiza kurusha ibindi ku murimo wawe wa mbere?
+t|e||0|What did you do for fun when there was no TV?|Que faisais-tu pour t'amuser quand il n'y avait pas de télé ?|Mwakoraga iki ngo mwishimishe igihe nta televiziyo yabagaho?
+t|e||0|What was the most beautiful place you visited when you were young?|Quel est le plus bel endroit que tu as visité jeune ?|Ni ahantu he heza kurusha ahandi wasuye ukiri muto?
+t|e||0|Which proverb did your father repeat the most?|Quel proverbe ton père répétait-il le plus ?|Ni uwuhe mugani so yasubiragamo kenshi?
+t|e||0|What was your favourite sport to watch or play?|Quel était ton sport préféré à regarder ou à jouer ?|Ni uwuhe mukino wakundaga kureba cyangwa gukina?
+t|e||0|How did your family celebrate the new year?|Comment ta famille fêtait-elle le nouvel an ?|Umuryango wanyu wizihizaga ute umwaka mushya?
+t|e||0|What was your favourite thing to do with your siblings?|Qu'aimais-tu faire avec tes frères et sœurs ?|Ni iki wakundaga gukorana n'abavandimwe bawe?
+t|e||0|Which old saying makes you smile?|Quel vieux dicton te fait sourire ?|Ni iyihe mvugo ya kera igutera kumwenyura?
+t|e||0|What was your best school subject and your worst?|Quelle était ta meilleure et ta pire matière ?|Ni irihe somo wari uzi kurusha ayandi, n'iryo wari uzi gake?
+t|e||0|Who was the best dancer you ever knew?|Qui était le meilleur danseur que tu as connu ?|Ni nde wari uzi kubyina kurusha abandi wigeze umenya?
+t|e||0|What did you dream of owning when you were young?|Que rêvais-tu de posséder quand tu étais jeune ?|Ni iki warotaga kuzatunga ukiri muto?
+t|e||0|Which is better: the old days or today? Give one reason.|C'est mieux : autrefois ou aujourd'hui ? Donne une raison.|Ni ibihe byiza: ibya kera cyangwa iby'ubu? Tanga impamvu imwe.
+t|e||0|What was the first big city you ever visited?|Quelle a été la première grande ville que tu as visitée ?|Ni uwuhe mujyi munini wa mbere wasuye?
+t|e||0|What did you love to eat at celebrations?|Qu'aimais-tu manger aux fêtes ?|Ni iki wakundaga kurya mu birori?
+t|e||0|What made your parents laugh the most?|Qu'est-ce qui faisait le plus rire tes parents ?|Ni iki cyasetsaga ababyeyi bawe kurusha ibindi?
+t|e||0|Which board or card game were you best at?|À quel jeu de société ou de cartes étais-tu le meilleur ?|Ni uwuhe mukino w'ikibaho cyangwa w'amakarita wari uzi kurusha abandi?
+t|e||0|What is a word young people use today that makes you laugh?|Quel mot des jeunes d'aujourd'hui te fait rire ?|Ni irihe jambo urubyiruko rw'ubu rukoresha rigusetsa?
+t|e||0|What was your favourite time of year, and why?|Quelle était ta période préférée de l'année, et pourquoi ?|Ni ikihe gihe cy'umwaka wakundaga cyane, kandi kubera iki?
+t|e||0|What was the first reward you got for your own work?|Quelle a été ta première récompense pour ton propre travail ?|Ni ikihe gihembo cya mbere wahawe ku murimo wawe?
+t|e||0|What kind of music do you enjoy most now?|Quelle musique aimes-tu le plus aujourd'hui ?|Ni ubuhe bwoko bw'umuziki ukunda cyane ubu?
+t|e||0|What was the best day of your school years?|Quel a été le plus beau jour de tes années d'école ?|Ni uwuhe munsi mwiza kurusha iyindi mu myaka wize?
+t|e||0|What was a normal breakfast in your home?|Quel était le petit-déjeuner habituel chez toi ?|Ifunguro rya mu gitondo risanzwe ryari irihe iwanyu?
+t|e||0|Which elder did you visit most as a child?|Quel aîné visitais-tu le plus enfant ?|Ni uwuhe mukuru wasuraga kenshi ukiri umwana?
+t|e||0|What phone, radio or gadget amazed you the first time?|Quel téléphone, radio ou appareil t'a émerveillé la première fois ?|Ni iyihe telefoni, radiyo cyangwa igikoresho cyagutangaje ubwa mbere?
+t|e||0|What was your favourite outfit ever?|Quelle a été ta tenue préférée de tous les temps ?|Ni iyihe myambaro wakunze kurusha iyindi yose?
+t|e||0|Which game from your childhood should kids play today?|Quel jeu de ton enfance les enfants devraient-ils jouer aujourd'hui ?|Ni uwuhe mukino wo mu bwana bwawe abana b'ubu bakwiye gukina?
+t|e||0|What did your family do together in the evenings?|Que faisait ta famille ensemble le soir ?|Umuryango wanyu wakoraga iki hamwe nimugoroba?
+t|e||0|What was the most fun trip you took with friends?|Quel a été ton voyage le plus amusant avec des amis ?|Ni uruhe rugendo rushimishije kurusha izindi wakoranye n'inshuti?
+t|e||0|What did you dream of naming your children?|Quels prénoms rêvais-tu de donner à tes enfants ?|Ni ayahe mazina warotaga kuzita abana bawe?
+t|e||0|Who was your hero when you were young?|Qui était ton héros quand tu étais jeune ?|Ni nde wari intwari yawe ukiri muto?
+t|e||0|What is your favourite way to start the day now?|Quelle est ta façon préférée de commencer la journée maintenant ?|Ni ubuhe buryo ukunda gutangiramo umunsi ubu?
+t|e||0|What was the biggest crowd you were ever part of?|Quelle a été la plus grande foule dont tu as fait partie ?|Ni ikihe kivunge kinini kurusha ibindi wigeze ubamo?
+t|e||0|What was your favourite way to travel when young: walking, bicycle or bus?|Comment aimais-tu voyager jeune : à pied, à vélo ou en bus ?|Wakundaga kugenda ute ukiri muto: n'amaguru, igare cyangwa bisi?
+t|m||0|What is the best thing you learned from your grandparents?|Quelle est la meilleure chose apprise de tes grands-parents ?|Ni ikihe kintu cyiza kurusha ibindi wigiye kuri ba sogokuru?
+t|m||0|What was the hardest job you ever did?|Quel a été le travail le plus dur que tu aies fait ?|Ni uwuhe murimo ukomeye kurusha iyindi wigeze ukora?
+t|m||0|How did you meet your closest friend?|Comment as-tu rencontré ton ami le plus proche ?|Wahuye ute n'inshuti yawe ya hafi kurusha izindi?
+t|m||0|What was the biggest change you saw in your lifetime?|Quel a été le plus grand changement que tu aies vu de ta vie ?|Ni irihe hinduka rinini kurusha ayandi wabonye mu buzima bwawe?
+t|m||0|What did you do when you got in trouble as a child?|Que faisais-tu quand tu avais des ennuis enfant ?|Wakoraga iki iyo wabaga wakoze amakosa ukiri umwana?
+t|m||0|What advice would you give your twenty-year-old self?|Quel conseil donnerais-tu à toi à vingt ans ?|Ni iyihe nama wagira wowe ufite imyaka makumyabiri?
+t|m||0|What is a skill young people should learn from elders?|Quelle compétence les jeunes devraient-ils apprendre des aînés ?|Ni ubuhe bumenyi urubyiruko rukwiye kwigira ku bakuru?
+t|m||0|What did a good friendship look like in your youth?|À quoi ressemblait une bonne amitié dans ta jeunesse ?|Ubucuti bwiza bwari bumeze bute mu busore bwawe?
+t|m||0|Which elder did you respect most, and why?|Quel aîné respectais-tu le plus, et pourquoi ?|Ni uwuhe mukuru wubahaga kurusha abandi, kandi kubera iki?
+t|m||0|What was your proudest moment at work?|Quel a été ton moment le plus fier au travail ?|Ni ikihe gihe wishimiye kurusha ibindi mu kazi kawe?
+t|m||0|What did you learn from your first job?|Qu'as-tu appris de ton premier travail ?|Ni iki wigiye ku kazi kawe ka mbere?
+t|m||0|What custom from your youth do you wish had stayed?|Quelle coutume de ta jeunesse aurais-tu aimé garder ?|Ni uwuhe muco wo mu busore bwawe wifuza ko waba warakomeje?
+t|m||0|What was the funniest mistake you made at work?|Quelle a été ton erreur la plus drôle au travail ?|Ni irihe kosa risekeje wakoze mu kazi?
+t|m||0|What was the best advice your mother gave you?|Quel est le meilleur conseil que ta mère t'a donné ?|Ni iyihe nama nziza kurusha izindi nyoko yakugiriye?
+t|m||0|What did a perfect evening look like when you were young?|À quoi ressemblait une soirée parfaite dans ta jeunesse ?|Umugoroba mwiza wari umeze ute ukiri muto?
+t|m||0|Which friend from your youth would you love to see again?|Quel ami de jeunesse aimerais-tu revoir ?|Ni iyihe nshuti yo mu busore bwawe wifuza kongera kubona?
+t|m||0|What was the hardest goodbye you ever said?|Quel a été l'adieu le plus difficile de ta vie ?|Ni uwuhe muhango wo gusezera wakugoye kurusha iyindi?
+t|m||0|What made a person respected in your community?|Qu'est-ce qui rendait une personne respectée dans ta communauté ?|Ni iki cyatumaga umuntu yubahwa mu baturage banyu?
+t|m||0|How did families solve arguments when you were young?|Comment les familles réglaient-elles les disputes autrefois ?|Imiryango yakemuraga ite amakimbirane ukiri muto?
+t|m||0|What did your parents teach you about saving for later?|Qu'est-ce que tes parents t'ont appris sur l'épargne pour plus tard ?|Ababyeyi bawe bakwigishije iki ku kuzigamira ejo hazaza?
+t|m||0|What did you learn from the hardest year of your life?|Qu'as-tu appris de l'année la plus dure de ta vie ?|Ni iki wigiye ku mwaka ukomeye kurusha iyindi mu buzima bwawe?
+t|m||0|What is something young people do today that impresses you?|Qu'est-ce que les jeunes font aujourd'hui qui t'impressionne ?|Ni ikihe kintu urubyiruko rw'ubu rukora kigutangaza?
+t|m||0|What was your favourite story from the radio?|Quelle était ton histoire préférée à la radio ?|Ni iyihe nkuru wakundaga kumva kuri radiyo?
+t|m||0|What is the best decision you ever made?|Quelle est la meilleure décision que tu aies prise ?|Ni ikihe cyemezo cyiza kurusha ibindi wigeze ufata?
+t|m||0|What did you do to show respect to elders when you were young?|Que faisais-tu pour montrer ton respect aux aînés quand tu étais jeune ?|Wakoraga iki ngo wubahe abakuru ukiri muto?
+t|m||0|What did you fear most as a young adult?|Que craignais-tu le plus en tant que jeune adulte ?|Ni iki watinyaga cyane ukiri umusore cyangwa inkumi?
+t|m||0|What did your first home of your own look like?|À quoi ressemblait ta première maison à toi ?|Inzu yawe ya mbere yari imeze ite?
+t|m||0|What is the best meal you ever shared, and with whom?|Quel est le meilleur repas que tu aies partagé, et avec qui ?|Ni irihe funguro ryiza kurusha ayandi wigeze usangira, kandi n'abahe?
+t|m||0|How did you celebrate when something good happened in the family?|Comment fêtiez-vous les bonnes nouvelles en famille ?|Mwizihizaga mute iyo hari ikintu cyiza cyabaye mu muryango?
+t|m||0|What did the elders teach you about patience?|Qu'est-ce que les aînés t'ont appris sur la patience ?|Abakuru bakwigishije iki ku kwihangana?
+t|m||0|What hobby did you have that nobody here knows about?|Quel loisir avais-tu que personne ici ne connaît ?|Ni ikihe kintu cyo kwidagadura wakoraga ntawe hano ubizi?
+t|m||0|What was the most daring thing your parents did for the family?|Quelle est la chose la plus audacieuse que tes parents aient faite pour la famille ?|Ni ikihe kintu gitinyutse kurusha ibindi ababyeyi bawe bakoreye umuryango?
+t|m||0|What would you do with one free day and no duties?|Que ferais-tu d'une journée libre sans aucune obligation ?|Wakora iki ufite umunsi umwe w'ubuntu nta nshingano?
+t|m||0|How was school discipline different in your time?|En quoi la discipline à l'école était-elle différente à ton époque ?|Ikinyabupfura ku ishuri cyari gitandukanye gute mu gihe cyanyu?
+t|m||0|What is a lesson you only understood when you got older?|Quelle leçon n'as-tu comprise qu'en vieillissant ?|Ni irihe somo wumvise umaze gukura gusa?
+t|m||0|What was the first work you did to earn something of your own?|Quel a été ton premier travail pour gagner quelque chose à toi ?|Ni uwuhe murimo wa mbere wakoze ngo ubone ikintu cyawe bwite?
+t|m||0|What was the best party you ever went to?|Quelle a été la meilleure fête de ta vie ?|Ni ibihe birori byiza kurusha ibindi wigeze witabira?
+t|m||0|What did you and your friends dream about for the future?|De quoi rêviez-vous pour l'avenir, toi et tes amis ?|Wowe n'inshuti zawe mwarotaga iki ku hazaza?
+t|m||0|What is a song that always brings tears or smiles?|Quelle chanson te fait toujours pleurer ou sourire ?|Ni iyihe ndirimbo ihora ikuririza cyangwa ikagusekesha?
+t|m||0|What was the most important thing in a good marriage, according to your parents?|Selon tes parents, quelle était la chose la plus importante dans un bon mariage ?|Ababyeyi bawe babonaga ko ari iki cy'ingenzi mu rugo rwiza?
+t|m||0|What did people do for a sick neighbour in your village?|Que faisaient les gens pour un voisin malade dans ton village ?|Abantu bakoreraga iki umuturanyi urwaye mu mudugudu wanyu?
+t|m||0|What did you do when you missed home?|Que faisais-tu quand ta maison te manquait ?|Wakoraga iki iyo wakumburaga mu rugo?
+t|m||0|What was the hardest thing about growing up in your time?|Quelle était la chose la plus dure en grandissant à ton époque ?|Ni ikihe kintu cyari kigoye kurusha ibindi mu gukura mu gihe cyanyu?
+t|m||0|What would you love to learn if you could go back to school?|Qu'aimerais-tu apprendre si tu retournais à l'école ?|Wakwiga iki uramutse usubiye ku ishuri?
+t|m||0|Which family member are you most like?|À quel membre de la famille ressembles-tu le plus ?|Ni nde mu muryango usa nawe kurusha abandi?
+t|m||0|What made you laugh hardest in your life?|Qu'est-ce qui t'a fait le plus rire de ta vie ?|Ni iki cyagusekeje cyane kurusha ibindi mu buzima bwawe?
+t|m||0|What was your first trip by bus or car like?|Comment s'est passé ton premier trajet en bus ou en voiture ?|Urugendo rwawe rwa mbere muri bisi cyangwa mu modoka rwagenze rute?
+t|m||0|What is a recipe that should never be lost in this family?|Quelle recette ne doit jamais se perdre dans cette famille ?|Ni ubuhe buryo bwo guteka budakwiye kwibagirana muri uyu muryango?
+t|m||0|What did the old people say about the rain and the seasons?|Que disaient les anciens sur la pluie et les saisons ?|Abasaza bavugaga iki ku mvura n'ibihe by'umwaka?
+t|m||0|What did you learn from losing at something?|Qu'as-tu appris d'une défaite ?|Ni iki wize ku gutsindwa?
+t|m||0|Which teacher changed your life?|Quel enseignant a changé ta vie ?|Ni uwuhe mwarimu wahinduye ubuzima bwawe?
+t|m||0|How did you celebrate your wedding or a family wedding you loved?|Comment s'est passé ton mariage ou un mariage familial que tu as aimé ?|Ubukwe bwawe cyangwa ubukwe bwo mu muryango wakunze bwagenze bute?
+t|m||0|What would you put in a time capsule for your grandchildren?|Que mettrais-tu dans une capsule temporelle pour tes petits-enfants ?|Washyira iki mu isanduku y'urwibutso igenewe abuzukuru bawe?
+t|m||0|What was a hard rule your parents had that you now understand?|Quelle règle stricte de tes parents comprends-tu maintenant ?|Ni irihe tegeko rikomeye ababyeyi bawe bari bafite ubu wumva?
+t|m||0|When did you feel most free in your life?|Quand t'es-tu senti le plus libre de ta vie ?|Ni ryari wumvise wisanzuye kurusha ikindi gihe mu buzima bwawe?
+t|m||0|What did you love most about being young?|Qu'aimais-tu le plus dans le fait d'être jeune ?|Ni iki wakundaga cyane mu kuba ukiri muto?
+t|m||0|What is the best thing about this age of your life?|Quelle est la meilleure chose à cet âge de ta vie ?|Ni ikihe kintu cyiza kurusha ibindi kuri iki gihe cy'ubuzima bwawe?
+t|d||0|What was a moment when you felt truly loved?|Quel est un moment où tu t'es senti vraiment aimé ?|Ni ikihe gihe wumvise ukunzwe by'ukuri?
+t|d||0|What do you want the youngest person here to always remember?|Que veux-tu que la plus jeune personne ici retienne toujours ?|Ni iki wifuza ko umuto kurusha abandi hano azahora yibuka?
+t|d||0|Who helped you most when life was hard?|Qui t'a le plus aidé quand la vie était dure ?|Ni nde wagufashije cyane igihe ubuzima bwari bukomeye?
+t|d||0|What does forgiveness mean to you?|Que signifie le pardon pour toi ?|Imbabazi zisobanura iki kuri wowe?
+t|d||0|What is a promise you made to your parents?|Quelle promesse as-tu faite à tes parents ?|Ni irihe sezerano wahaye ababyeyi bawe?
+t|d||0|What are you most proud of in your children or in the young people around you?|De quoi es-tu le plus fier chez tes enfants ou les jeunes autour de toi ?|Ni iki ushimira cyane ku bana bawe cyangwa ku rubyiruko rukuzengurutse?
+t|d||0|What gave you strength in the hardest season of your life?|Qu'est-ce qui t'a donné de la force dans la période la plus dure de ta vie ?|Ni iki cyaguhaye imbaraga mu gihe gikomeye kurusha ibindi mu buzima bwawe?
+t|d||0|What do you hope people will say about you one day?|Qu'espères-tu que les gens diront de toi un jour ?|Ni iki wifuza ko abantu bazakuvugaho umunsi umwe?
+t|d||0|What is the most important value you try to live by?|Quelle est la valeur la plus importante que tu essaies de vivre ?|Ni iyihe ndangagaciro y'ingenzi kurusha izindi ugerageza kugenderaho?
+t|d||0|What do you wish you had asked your grandparents?|Qu'aurais-tu aimé demander à tes grands-parents ?|Ni iki wifuza ko waba warabajije ba sogokuru na ba nyogokuru?
+t|d||0|What is the hardest thing you ever forgave?|Quelle est la chose la plus difficile que tu aies pardonnée ?|Ni ikihe kintu gikomeye kurusha ibindi wigeze ubabarira?
+t|d||0|What does a good life look like to you now?|À quoi ressemble une bonne vie pour toi aujourd'hui ?|Ubuzima bwiza bumeze bute kuri wowe ubu?
+t|d||0|What do you wish you had done more when you were young?|Qu'aurais-tu aimé faire davantage dans ta jeunesse ?|Ni iki wifuza ko waba warakoze kenshi ukiri muto?
+t|d||0|What is the kindest thing a stranger ever did for you?|Quelle est la plus grande gentillesse qu'un inconnu t'ait faite ?|Ni ikihe gikorwa cyiza kurusha ibindi umuntu utazi yigeze agukorera?
+t|d||0|What do you want to say to the person who raised you?|Que veux-tu dire à la personne qui t'a élevé ?|Ni iki wifuza kubwira umuntu wakureze?
+t|d||0|What do you think makes a family strong?|Qu'est-ce qui rend une famille forte selon toi ?|Utekereza ko ari iki gikomeza umuryango?
+t|d||0|When did you understand what love really is?|Quand as-tu compris ce qu'est vraiment l'amour ?|Ni ryari wumvise icyo urukundo ari cyo by'ukuri?
+t|d||0|What is something you still want to do in your life?|Que veux-tu encore faire dans ta vie ?|Ni iki ukifuza gukora mu buzima bwawe?
+t|d||0|What would you tell a young couple starting their home?|Que dirais-tu à un jeune couple qui commence sa vie ?|Wabwira iki abashakanye bakiri bato batangiye urugo?
+t|d||0|What is a memory you hold very close to your heart?|Quel souvenir gardes-tu très près de ton cœur ?|Ni uruhe rwibutso ubitse hafi y'umutima wawe?
+t|d||0|What made you feel at peace with a difficult past?|Qu'est-ce qui t'a aidé à faire la paix avec un passé difficile ?|Ni iki cyagufashije kugira amahoro n'ibyahise bigoye?
+t|d||0|Who do you pray for or think about every day?|Pour qui pries-tu ou à qui penses-tu chaque jour ?|Ni nde usengera cyangwa utekereza buri munsi?
+t|d||0|What do you want this family to never forget?|Que veux-tu que cette famille n'oublie jamais ?|Ni iki wifuza ko uyu muryango utazigera wibagirwa?
+t|d||0|What does respect between young and old look like to you?|À quoi ressemble le respect entre jeunes et anciens pour toi ?|Kubahana hagati y'abato n'abakuru bigaragara bite kuri wowe?
+t|d||0|What do you admire about the person sitting next to you?|Qu'admires-tu chez la personne assise à côté de toi ?|Ni iki ushimira ku muntu wicaye iruhande rwawe?
+t|d||0|When did you choose kindness even when it was hard?|Quand as-tu choisi la gentillesse même quand c'était difficile ?|Ni ryari wahisemo kugira neza n'ubwo byari bigoye?
+t|d||0|What is the best thing about getting older?|Quelle est la meilleure chose en vieillissant ?|Ni ikihe kintu cyiza kurusha ibindi mu gusaza?
+t|d||0|What would you thank your younger self for?|Pour quoi remercierais-tu le toi plus jeune ?|Ni iki washimira wowe ukiri muto?
+t|d||0|Which dream did you let go, and how do you feel about it now?|Quel rêve as-tu laissé partir, et qu'en penses-tu aujourd'hui ?|Ni izihe nzozi wiretse, kandi ubu ubibona ute?
+t|d||0|What does home mean to you?|Que signifie « chez soi » pour toi ?|Mu rugo bisobanura iki kuri wowe?
+t|d||0|What is a lesson about saving and spending you want young people to know?|Quelle leçon sur l'épargne et les dépenses veux-tu transmettre aux jeunes ?|Ni irihe somo ku kuzigama no gukoresha neza wifuza ko urubyiruko rumenya?
+t|d||0|What made you strong enough to start again after a loss?|Qu'est-ce qui t'a rendu assez fort pour recommencer après une perte ?|Ni iki cyaguhaye imbaraga zo kongera gutangira nyuma yo gutakaza?
+t|d||0|What do you hope the youngest generation will do better than yours?|Qu'espères-tu que la plus jeune génération fasse mieux que la tienne ?|Ni iki wifuza ko abakiri bato bazakora neza kurusha igihe cyanyu?
+t|d||0|Who would you like to sit with for one more hour, if you could?|Avec qui aimerais-tu passer encore une heure, si tu pouvais ?|Ni nde wifuza kwicarana nawe indi saha imwe, uramutse ubishoboye?
+t|d||0|What do you wish your parents had told you?|Qu'aurais-tu aimé que tes parents te disent ?|Ni iki wifuza ko ababyeyi bawe baba barakubwiye?
+t|d||0|What is the best way you know to show love without words?|Quelle est la meilleure façon que tu connais de montrer l'amour sans mots ?|Ni ubuhe buryo bwiza uzi bwo kugaragaza urukundo utavuze?
+t|d||0|What do you want your grandchildren to know about you?|Que veux-tu que tes petits-enfants sachent de toi ?|Ni iki wifuza ko abuzukuru bawe bazakumenyaho?
+t|d||0|What is something you are still learning, even now?|Qu'apprends-tu encore, même maintenant ?|Ni iki ukiga n'ubu?
+t|d||0|What do you think the young people here need to hear today?|Que penses-tu que les jeunes ici ont besoin d'entendre aujourd'hui ?|Utekereza ko urubyiruko ruri hano rukeneye kumva iki uyu munsi?
+
+t|m||0|What did you and your friends do on the night before a big exam?|Que faisiez-vous, tes amis et toi, la veille d'un grand examen ?|Wowe n'inshuti zawe mwakoraga iki ijoro ribanziriza ikizamini gikomeye?
+t|m||0|Which neighbour in your childhood was like family?|Quel voisin de ton enfance était comme de la famille ?|Ni uwuhe muturanyi wo mu bwana bwawe wari nk'umuvandimwe?
+t|m||0|What is a funny thing you believed about cities before you saw one?|Que croyais-tu de drôle sur les villes avant d'en voir une ?|Ni ikihe kintu gisekeje wemeraga ku mijyi utarayibona?
+t|m||0|What was the best lesson you learned from a child?|Quelle est la meilleure leçon qu'un enfant t'ait apprise ?|Ni irihe somo ryiza kurusha ayandi wigiye ku mwana?
+t|d||0|Which of your habits would you love to see in your grandchildren?|Laquelle de tes habitudes aimerais-tu voir chez tes petits-enfants ?|Ni iyihe ngeso yawe wifuza kuzabona ku buzukuru bawe?
