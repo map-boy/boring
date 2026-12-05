@@ -41,6 +41,9 @@ export function cardId(mode: ContentMode, type: CardType, en: string): string {
   return `${mode}.${type[0]}.${h.slice(0, 8)}`;
 }
 
+/** Cards that only work with a group (3+ players). */
+export const CREW_WORDS = /\b(everyone|everybody|the group|each player|every player|all players|someone (here|in the room)|anyone here|in (this|the) room|the person (on|to) your (left|right)|the others|each person|other players)\b/i;
+
 /** Seconds named in a dare ("for 60 seconds", "for 1 minute", "one minute"). */
 export function timerFromText(en: string): number | undefined {
   const t = en.toLowerCase();
@@ -110,6 +113,7 @@ export function parsePacks(dir = PACKS_DIR): { cards: ParsedCard[]; issues: Pars
         if (rw) text.rw = rw;
         const id = cardId(mode, type, en);
         const card: ParsedCard = { ...at, id, mode, type, level, audience, touch, text, needs_review: !reviewed.has(id) };
+        if (CREW_WORDS.test(en)) card.crew = true;
         const timer = type === 'dare' ? timerFromText(en) : undefined;
         if (timer) card.timer = timer;
         cards.push(card);

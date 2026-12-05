@@ -177,3 +177,5 @@ input, select {
 .dots { display: flex; gap: 8px; justify-content: center; }
 .dots span { width: 10px; height: 10px; border-radius: 50%; background: var(--line); }
 .dots span.on { background: var(--dare); }
+.pair-ask { border: 2px solid var(--dare); border-radius: var(--radius); padding: 0.6rem 0.9rem; }
+.pair-ask p { margin: 0 0 0.5rem; font-weight: 700; }

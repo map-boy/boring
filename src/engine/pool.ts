@@ -66,6 +66,8 @@ export function cardPool(cards: readonly Card[], opts: RoomOptions): Card[] {
   if (opts.kidsPresent) pool = pool.filter((c) => c.audience === 'all');
   if (opts.kidsPresent || opts.eldersPresent) pool = pool.filter((c) => !ADULT_ONLY_MODES.includes(c.mode));
   if (!opts.adultsConfirmed) pool = pool.filter((c) => c.audience !== 'adult' && c.mode !== 'spicy_18_plus');
+  // Two players: no cards that need a group.
+  if (opts.playerCount === 2) pool = pool.filter((c) => !c.crew);
   // Level 3 is adult-only by definition, even if a card were mis-tagged.
   pool = pool.filter((c) => c.touch < 3 || (c.audience === 'adult' && opts.adultsConfirmed));
   return pool;

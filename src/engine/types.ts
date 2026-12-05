@@ -33,6 +33,8 @@ export interface Card {
   audience: Audience;
   /** 0 words/acting only, 1 light friendly contact, 2 playful touch, 3 romantic (adults only). */
   touch: TouchLevel;
+  /** Needs a group (3+ players), e.g. "everyone", "the person on your left". Hidden in 2-player games. */
+  crew?: boolean;
   /** Seconds, for dares that name a duration. Shows a timer button. */
   timer?: number;
   text: Partial<Record<Lang, string>> & { en: string };
@@ -52,4 +54,6 @@ export interface RoomOptions {
   eldersPresent: boolean;
   /** Set only after the 18+ age gate was accepted. */
   adultsConfirmed: boolean;
+  /** Number of players. With 2, group-only cards are hidden. */
+  playerCount?: number;
 }

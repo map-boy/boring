@@ -134,5 +134,8 @@
   "settings.large": "Texte plus grand",
   "settings.forget": "Oublier les cartes déjà jouées",
   "settings.forget.d": "Les cartes jouées sont mémorisées sur ce téléphone pour ne pas se répéter.",
-  "settings.forget.done": "Fait. Toutes les cartes sont nouvelles."
+  "settings.forget.done": "Fait. Toutes les cartes sont nouvelles.",
+  "room.pair.q": "Vous êtes deux. Êtes-vous un couple ?",
+  "room.pair.yes": "Oui",
+  "room.pair.no": "Non, amis"
 }

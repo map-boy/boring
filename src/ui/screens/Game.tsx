@@ -40,7 +40,7 @@ interface Props {
 export function Game({ players, room, cards, onEnd }: Props) {
   const { t, settings } = useApp();
   const rng = useMemo(() => cryptoSource(), []);
-  const pool = useMemo(() => cardPool(cards, room), [cards, room]);
+  const pool = useMemo(() => cardPool(cards, { ...room, playerCount: players.length }), [cards, room, players.length]);
   const byId = useMemo(() => new Map(players.map((p) => [p.id, p])), [players]);
 
   const turnOpts = { twoPlayerAutoReverse: settings.twoPlayerAutoReverse };

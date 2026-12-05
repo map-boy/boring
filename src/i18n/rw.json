@@ -135,5 +135,8 @@
   "settings.large": "Inyuguti nini",
   "settings.forget": "Ibagirwa amakarita yamaze gukinwa",
   "settings.forget.d": "Amakarita mwakinnye abikwa kuri iyi telefoni kugira ngo atisubiramo.",
-  "settings.forget.done": "Byakozwe. Amakarita yose ni mashya."
+  "settings.forget.done": "Byakozwe. Amakarita yose ni mashya.",
+  "room.pair.q": "Muri babiri gusa. Ese murakundana?",
+  "room.pair.yes": "Yego, turakundana",
+  "room.pair.no": "Oya, turi inshuti"
 }

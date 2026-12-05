@@ -134,5 +134,8 @@
   "settings.large": "Larger text",
   "settings.forget": "Forget cards already played",
   "settings.forget.d": "Cards you played are remembered on this phone so they do not repeat.",
-  "settings.forget.done": "Done. All cards are new again."
+  "settings.forget.done": "Done. All cards are new again.",
+  "room.pair.q": "Just the two of you. Are you a couple?",
+  "room.pair.yes": "Yes, we are",
+  "room.pair.no": "No, friends"
 }

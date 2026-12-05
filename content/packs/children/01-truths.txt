@@ -1,0 +1,102 @@
+# mode: children | batch 01 | truths, easy and medium
+# format: type|level|age|touch|en|fr|rw
+t|e||0|What is the silliest dream you ever had?|Quel est le rêve le plus bizarre que tu aies fait ?|Ni izihe nzozi zisekeje kurusha izindi wigeze kurota?
+t|e||0|If you could have any pet, even a dragon, what would it be?|Si tu pouvais avoir n'importe quel animal, même un dragon, lequel ?|Uramutse ushobora gutunga itungo iryo ari ryo ryose, n'ikiyoka, wahitamo irihe?
+t|e||0|What is your favourite thing to eat for breakfast?|Qu'aimes-tu le plus manger au petit-déjeuner ?|Ni iki ukunda kurya cyane mu gitondo?
+t|e||0|Which cartoon or story would you like to jump into?|Dans quel dessin animé ou histoire aimerais-tu sauter ?|Ni iyihe nkuru wifuza kwinjiramo ukaba umwe mu bayirimo?
+t|e||0|What is the best game to play in the rain?|Quel est le meilleur jeu à faire sous la pluie ?|Ni uwuhe mukino mwiza wo gukina imvura igwa?
+t|e||0|Do you like mornings or evenings more?|Tu préfères le matin ou le soir ?|Ukunda igitondo cyangwa umugoroba kurushaho?
+t|e||0|What sound makes you laugh every time?|Quel bruit te fait rire à chaque fois ?|Ni irihe jwi rigusetsa buri gihe?
+t|e||0|What is the funniest word you know?|Quel est le mot le plus drôle que tu connais ?|Ni irihe jambo risekeje kurusha ayandi uzi?
+t|e||0|If you were a fruit, which fruit would you be?|Si tu étais un fruit, lequel serais-tu ?|Uramutse uri urubuto, wari kuba uruhe?
+t|e||0|Which toy or game would you take to the moon?|Quel jouet emporterais-tu sur la lune ?|Ni ikihe gikinisho wajyana ku kwezi?
+t|e||0|What is your favourite song to sing loudly?|Quelle chanson aimes-tu chanter très fort ?|Ni iyihe ndirimbo ukunda kuririmba cyane mu ijwi riranguruye?
+t|e||0|Would you rather fly like a bird or swim like a fish?|Tu préfères voler comme un oiseau ou nager comme un poisson ?|Wahitamo kuguruka nk'inyoni cyangwa koga nk'ifi?
+t|e||0|What is the best thing about your best friend?|Quelle est la meilleure chose chez ton meilleur ami ?|Ni ikihe kintu cyiza kurusha ibindi ku nshuti yawe magara?
+t|e||0|What colour would you paint your bedroom?|De quelle couleur peindrais-tu ta chambre ?|Icyumba cyawe wagisiga irihe bara?
+t|e||0|What is your favourite day of the week, and why?|Quel est ton jour préféré de la semaine, et pourquoi ?|Ni uwuhe munsi w'icyumweru ukunda cyane, kandi kubera iki?
+t|e||0|What would you do with a magic wand for one day?|Que ferais-tu avec une baguette magique pendant un jour ?|Wakora iki ufite inkoni y'ubumaji umunsi umwe?
+t|e||0|Which animal sound can you make best?|Quel cri d'animal sais-tu le mieux imiter ?|Ni irihe jwi ry'inyamaswa uzi kwigana neza kurusha ayandi?
+t|e||0|What is the yummiest snack in the whole world?|Quel est le goûter le plus délicieux du monde ?|Ni ikihe kiryo cyoroheje kiryoshye kurusha ibindi ku isi?
+t|e||0|If you could talk to one animal, which one would it be?|Si tu pouvais parler à un animal, lequel choisirais-tu ?|Uramutse ushobora kuvugana n'inyamaswa imwe, yaba iyihe?
+t|e||0|What do you like to build with blocks, sand or mud?|Qu'aimes-tu construire avec des cubes, du sable ou de la boue ?|Ukunda kubaka iki ukoresheje amatafari, umucanga cyangwa ibyondo?
+t|e||0|What is your favourite thing about weekends?|Qu'aimes-tu le plus le week-end ?|Ni iki ukunda cyane mu mpera z'icyumweru?
+t|e||0|Who is the best cook in your family?|Qui cuisine le mieux dans ta famille ?|Ni nde uteka neza kurusha abandi mu muryango wawe?
+t|e||0|Would you rather be tiny like an ant or tall like a giraffe?|Tu préfères être petit comme une fourmi ou grand comme une girafe ?|Wahitamo kuba muto nk'ikimonyo cyangwa muremure nk'akanyamasyo?
+t|e||0|What is the funniest face someone in your family makes?|Quelle est la grimace la plus drôle de quelqu'un de ta famille ?|Ni iyihe sura isekeje umuntu wo mu muryango wawe akora?
+t|e||0|What would you name a pet chicken?|Comment appellerais-tu une poule de compagnie ?|Wakwita ute inkoko yawe?
+t|e||0|What is your favourite place to hide in hide-and-seek?|Quelle est ta cachette préférée à cache-cache ?|Ni ahantu he ukunda kwihisha mu mukino wo kwihishahisha?
+t|e||0|If you had a robot, what job would it do for you?|Si tu avais un robot, quel travail ferait-il pour toi ?|Uramutse ufite robo, yagukorera uwuhe murimo?
+t|e||0|What is the best birthday present you can imagine?|Quel est le plus beau cadeau d'anniversaire que tu imagines ?|Ni iyihe mpano y'isabukuru nziza kurusha izindi utekereza?
+t|e||0|Which is better: football, skipping rope or dancing?|C'est mieux quoi : le foot, la corde à sauter ou la danse ?|Ni iki cyiza kurusha: umupira, gusimbuka umugozi cyangwa kubyina?
+t|e||0|What is the coolest thing you can do with your body, like wiggle your ears?|Quelle est la chose la plus cool que ton corps sait faire, comme bouger les oreilles ?|Ni ikihe kintu gitangaje umubiri wawe ushobora gukora, nko kunyeganyeza amatwi?
+t|e||0|What food would you never want to eat again?|Quel aliment ne voudrais-tu plus jamais manger ?|Ni ibihe biryo utifuza kongera kurya?
+t|e||0|If your shoes could talk, what would they say?|Si tes chaussures pouvaient parler, que diraient-elles ?|Inkweto zawe ziramutse zivuga, zavuga iki?
+t|e||0|Which superhero name would you choose for yourself?|Quel nom de super-héros choisirais-tu ?|Ni irihe zina ry'intwari idasanzwe wakwiyita?
+t|e||0|What is your favourite thing to draw?|Qu'aimes-tu le plus dessiner ?|Ni iki ukunda gushushanya cyane?
+t|e||0|What is the best smell in your house?|Quelle est la meilleure odeur chez toi ?|Ni uwuhe muhumuro mwiza kurusha iyindi iwanyu?
+t|e||0|Would you rather live in a treehouse or a castle?|Tu préfères vivre dans une cabane dans un arbre ou un château ?|Wahitamo kuba mu nzu iri ku giti cyangwa mu ngoro?
+t|e||0|What makes a day a really good day?|Qu'est-ce qui fait une très bonne journée ?|Ni iki gituma umunsi uba mwiza cyane?
+t|e||0|What is the funniest thing your teacher ever said?|Quelle est la chose la plus drôle que ton maître a dite ?|Ni ikihe kintu gisekeje kurusha ibindi mwarimu wawe yavuze?
+t|e||0|Which game do you always win?|À quel jeu gagnes-tu toujours ?|Ni uwuhe mukino utsinda buri gihe?
+t|e||0|What would you put in a sandwich to make it super silly?|Que mettrais-tu dans un sandwich super rigolo ?|Washyira iki muri sandwich ngo ibe isekeje cyane?
+t|e||0|What is your favourite thing to do with your grandparents?|Qu'aimes-tu faire avec tes grands-parents ?|Ni iki ukunda gukorana na ba sogokuru na ba nyogokuru?
+t|e||0|If it rained sweets for one day, what would you do?|S'il pleuvait des bonbons un jour, que ferais-tu ?|Haramutse haguye imvura y'amabombo umunsi umwe, wakora iki?
+t|e||0|What is the hardest word you can spell?|Quel est le mot le plus difficile que tu sais écrire ?|Ni irihe jambo rikomeye kurusha ayandi uzi kwandika?
+t|e||0|Which bird would you like to be?|Quel oiseau aimerais-tu être ?|Ni iyihe nyoni wifuza kuba?
+t|e||0|What do you like most about the place where you live?|Qu'aimes-tu le plus là où tu habites ?|Ni iki ukunda cyane aho utuye?
+t|e||0|What is your best joke? Just say the first line.|Quelle est ta meilleure blague ? Dis juste le début.|Ni uruhe rwenya rwawe rwiza? Vuga intangiriro gusa.
+t|e||0|If you could shrink anything, what would it be?|Si tu pouvais rapetisser une chose, laquelle ?|Uramutse ushobora kugabanya ikintu kikaba gito, cyaba ikihe?
+t|e||0|What would you do if you found a talking frog?|Que ferais-tu si tu trouvais une grenouille qui parle ?|Wakora iki uramutse ubonye igikeri kivuga?
+t|e||0|Which holiday or celebration do you love the most?|Quelle fête aimes-tu le plus ?|Ni uwuhe munsi mukuru ukunda kurusha iyindi?
+t|e||0|Would you rather have a pet lion or a pet elephant?|Tu préfères un lion ou un éléphant comme animal ?|Wahitamo gutunga intare cyangwa inzovu?
+t|e||0|What is the most fun thing to do at the lake or the river?|Quelle est la chose la plus amusante à faire au lac ou à la rivière ?|Ni ikihe kintu gishimishije kurusha ibindi wakora ku kiyaga cyangwa ku mugezi?
+t|e||0|What is your favourite fruit to share?|Quel fruit aimes-tu partager ?|Ni uruhe rubuto ukunda gusangira n'abandi?
+t|e||0|Who in your class makes everyone laugh?|Qui dans ta classe fait rire tout le monde ?|Ni nde mu ishuri ryawe usetsa abandi bose?
+t|e||0|If you could invent a new sport, what would it be called?|Si tu inventais un sport, comment s'appellerait-il ?|Uramutse uhanze umukino mushya, wakwitwa ute?
+t|e||0|Which room in your house is the most fun?|Quelle pièce de ta maison est la plus amusante ?|Ni ikihe cyumba iwanyu gishimishije kurusha ibindi?
+t|e||0|What colour would your hair be if you could choose any colour?|De quelle couleur seraient tes cheveux si tu pouvais choisir ?|Uramutse ushobora guhitamo ibara ry'umusatsi wawe, wahitamo irihe?
+t|e||0|What would you do if you were invisible for one hour?|Que ferais-tu si tu étais invisible pendant une heure ?|Wakora iki uramutse utagaragara mu isaha imwe?
+t|e||0|What is the best thing to do when the power goes off at night?|Que faire de mieux quand le courant coupe le soir ?|Ni iki cyiza wakora iyo umuriro ugiye nijoro?
+t|e||0|What is your favourite number, and why?|Quel est ton nombre préféré, et pourquoi ?|Ni uwuhe mubare ukunda, kandi kubera iki?
+t|e||0|Do you like to sing, dance or draw the most?|Tu aimes le plus chanter, danser ou dessiner ?|Ukunda cyane kuririmba, kubyina cyangwa gushushanya?
+t|e||0|What would your dream playground have?|Qu'y aurait-il dans ton terrain de jeux de rêve ?|Ikibuga cyo gukiniraho urota cyaba kirimo iki?
+t|e||0|What is something you can do now that you could not do last year?|Que sais-tu faire maintenant que tu ne savais pas l'an dernier ?|Ni iki ushobora gukora ubu utashoboraga umwaka ushize?
+t|e||0|What is your favourite story to hear before sleeping?|Quelle histoire aimes-tu entendre avant de dormir ?|Ni iyihe nkuru ukunda kumva mbere yo kuryama?
+t|e||0|Would you rather eat only rice or only bananas for a week?|Tu préfères manger seulement du riz ou seulement des bananes pendant une semaine ?|Wahitamo kurya umuceri gusa cyangwa imineke gusa icyumweru cyose?
+t|e||0|What is the biggest animal you have ever seen?|Quel est le plus gros animal que tu aies vu ?|Ni iyihe nyamaswa nini kurusha izindi wigeze ubona?
+t|e||0|What job do you think is the most fun?|Quel métier te semble le plus amusant ?|Ni uwuhe murimo ubona ushimishije kurusha iyindi?
+t|e||0|What is your favourite thing to do after school?|Qu'aimes-tu faire après l'école ?|Ni iki ukunda gukora nyuma y'ishuri?
+t|e||0|Which song do you know all the words to?|De quelle chanson connais-tu toutes les paroles ?|Ni iyihe ndirimbo uzi amagambo yayo yose?
+t|e||0|What would you cook if you were the chef tonight?|Que cuisinerais-tu si tu étais le chef ce soir ?|Wateka iki uramutse ari wowe utetse uyu mugoroba?
+t|e||0|What makes you feel really happy inside?|Qu'est-ce qui te rend vraiment heureux à l'intérieur ?|Ni iki gituma wumva wishimye cyane imbere muri wowe?
+t|e||0|If you could visit any planet, which one would you pick?|Si tu pouvais visiter une planète, laquelle choisirais-tu ?|Uramutse ushobora gusura umubumbe uwo ari wo wose, wahitamo uwuhe?
+t|m||0|When did you feel like a real hero, even a small one?|Quand t'es-tu senti comme un vrai héros, même petit ?|Ni ryari wumvise uri intwari nyayo, n'iyo yaba nto?
+t|m||0|Have you ever broken something and hidden it? What was it?|As-tu déjà cassé quelque chose et l'as caché ? C'était quoi ?|Wigeze umena ikintu ukagihisha? Cyari iki?
+t|m||0|What is the most embarrassing thing that happened to you at school?|Quelle est la chose la plus gênante qui t'est arrivée à l'école ?|Ni ikihe kintu cyagukojeje isoni kurusha ibindi ku ishuri?
+t|m||0|Who was your favourite teacher, and why?|Qui était ton maître ou ta maîtresse préféré, et pourquoi ?|Ni nde mwarimu wakunze kurusha abandi, kandi kubera iki?
+t|m||0|What is the weirdest food mix you actually like?|Quel mélange de nourriture bizarre aimes-tu vraiment ?|Ni ikihe kivange cy'ibiryo bidasanzwe ukunda koko?
+t|m||0|Have you ever pretended to be sick to stay home?|As-tu déjà fait semblant d'être malade pour rester à la maison ?|Wigeze wigira nk'urwaye ngo usigare mu rugo?
+t|m||0|What is something you are scared of that others think is silly?|De quoi as-tu peur alors que les autres trouvent ça bête ?|Ni ikihe kintu gitera ubwoba abandi babona ko ari ubusa?
+t|m||0|What is the biggest mess you ever made?|Quel est le plus gros désordre que tu aies fait ?|Ni akahe kajagari kanini kurusha utundi wigeze ukora?
+t|m||0|What is a rule at home you think is unfair?|Quelle règle à la maison trouves-tu injuste ?|Ni irihe tegeko ryo mu rugo ubona ritaboneye?
+t|m||0|Have you ever laughed at the wrong moment? What happened?|As-tu déjà ri au mauvais moment ? Que s'est-il passé ?|Wigeze useka mu gihe kidakwiye? Byagenze bite?
+t|m||0|What is the best mistake you ever made?|Quelle est la meilleure erreur que tu aies faite ?|Ni irihe kosa ryiza kurusha ayandi wigeze ukora?
+t|m||0|Which grown-up do you want to be like when you grow up?|À quel adulte veux-tu ressembler plus tard ?|Ni uwuhe muntu mukuru wifuza kumera nka we nukura?
+t|m||0|What is something you wish your parents would let you do?|Qu'aimerais-tu que tes parents te laissent faire ?|Ni iki wifuza ko ababyeyi bawe bakwemerera gukora?
+t|m||0|Have you ever told a fib to get a sweet? Tell us!|As-tu déjà menti pour avoir un bonbon ? Raconte !|Wigeze ubeshya ngo uhabwe ibombo? Tubwire!
+t|m||0|What is the hardest thing about being a kid?|Quelle est la chose la plus dure quand on est enfant ?|Ni ikihe kintu kigoye kurusha ibindi mu kuba umwana?
+t|m||0|What would you change about your school if you were the head teacher?|Que changerais-tu à ton école si tu étais le directeur ?|Wahindura iki ku ishuri ryawe uramutse uri umuyobozi waryo?
+t|m||0|Who do you miss when they are not around?|Qui te manque quand il n'est pas là ?|Ni nde ukumbura iyo adahari?
+t|m||0|What is the funniest thing you ever did by accident?|Quelle est la chose la plus drôle que tu aies faite par accident ?|Ni ikihe kintu gisekeje wakoze utabigambiriye?
+t|m||0|Have you ever been lost? How did you feel?|T'es-tu déjà perdu ? Comment te sentais-tu ?|Wigeze uzimira? Wumvise umeze ute?
+t|m||0|What is the nicest thing someone said to you this week?|Quelle est la plus gentille chose qu'on t'a dite cette semaine ?|Ni ikihe kintu cyiza kurusha ibindi umuntu yakubwiye muri iki cyumweru?
+t|m||0|What is a talent you wish you had?|Quel talent aimerais-tu avoir ?|Ni iyihe mpano wifuza kugira?
+t|m||0|Which chore do you like the least?|Quelle tâche ménagère aimes-tu le moins ?|Ni uwuhe murimo wo mu rugo udakunda na gato?
+t|m||0|What did you want to be when you were even younger?|Que voulais-tu devenir quand tu étais encore plus petit ?|Wifuzaga kuba iki ukiri muto kurushaho?
+t|m||0|What is the best surprise you ever got?|Quelle est la plus belle surprise que tu aies eue ?|Ni ikihe gitunguranye cyiza kurusha ibindi wigeze ubona?
+t|m||0|What would you do if you were the parent for one day?|Que ferais-tu si tu étais le parent pendant une journée ?|Wakora iki uramutse ubaye umubyeyi umunsi umwe?
+t|m||0|What is the biggest secret you ever kept for a friend? No names!|Quel est le plus grand secret que tu as gardé pour un ami ? Sans nom !|Ni iri banga rikomeye kurusha ayandi wabikiye inshuti? Nta mazina!
+t|m||0|Have you ever eaten something that fell on the floor?|As-tu déjà mangé quelque chose tombé par terre ?|Wigeze urya ikintu cyari cyaguye hasi?
+t|m||0|What makes you grumpy in the morning?|Qu'est-ce qui te rend grognon le matin ?|Ni iki kikurakaza mu gitondo?
+t|m||0|What is a game you made up yourself?|Quel jeu as-tu inventé toi-même ?|Ni uwuhe mukino wihimbiye ubwawe?

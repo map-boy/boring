@@ -15,17 +15,19 @@ const ICON: Record<RoomMode, string> = {
 };
 
 interface Props {
+  playerCount: number;
   room: RoomOptions;
   setRoom: (r: RoomOptions) => void;
   onBack: () => void;
   onNext: () => void;
 }
 
-export function Room({ room, setRoom, onBack, onNext }: Props) {
+export function Room({ playerCount, room, setRoom, onBack, onNext }: Props) {
   const { t } = useApp();
   /** Which mode the 18+ gate unlocks: spicy, or the couples close tier. */
   const [gate, setGate] = useState<null | 'spicy_18_plus' | 'couples'>(null);
   const [agree, setAgree] = useState(false);
+  const [pairAsked, setPairAsked] = useState(false);
   const protectedRoom = room.kidsPresent || room.eldersPresent;
 
   const choose = (mode: RoomMode) => {
@@ -54,6 +56,26 @@ export function Room({ room, setRoom, onBack, onNext }: Props) {
         </button>
       </header>
       <h1>{t('room.title')}</h1>
+      {playerCount === 2 && !pairAsked && room.mode !== 'couples' && !room.kidsPresent && !room.eldersPresent && (
+        <section className="pair-ask" aria-live="polite">
+          <p>{t('room.pair.q')}</p>
+          <div className="row">
+            <button
+              type="button"
+              className="btn primary"
+              onClick={() => {
+                setRoom({ ...room, mode: 'couples' });
+                setPairAsked(true);
+              }}
+            >
+              💞 {t('room.pair.yes')}
+            </button>
+            <button type="button" className="btn ghost" onClick={() => setPairAsked(true)}>
+              {t('room.pair.no')}
+            </button>
+          </div>
+        </section>
+      )}
       <div className="toggles">
         <label className="switch">
           <input type="checkbox" checked={room.kidsPresent} onChange={() => toggle('kidsPresent')} />

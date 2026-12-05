@@ -43,6 +43,8 @@ const room = (mode: RoomMode): RoomOptions => ({
   kidsPresent: mode === 'children',
   eldersPresent: false,
   adultsConfirmed: mode === 'spicy_18_plus' || mode === 'couples',
+  // Couples are usually played by 2: group-only cards are hidden then.
+  playerCount: mode === 'couples' ? 2 : 4,
 });
 
 for (const mode of ROOM_MODES) {
@@ -59,7 +61,7 @@ for (const mode of ROOM_MODES) {
 
 test('couples sweet tier (no 18+ gate) also lasts 200 rounds', { skip: !CONTENT_COMPLETE }, () => {
   const rng = seededSource(5);
-  play({ mode: 'couples', kidsPresent: false, eldersPresent: false, adultsConfirmed: false }, 5, () =>
+  play({ mode: 'couples', kidsPresent: false, eldersPresent: false, adultsConfirmed: false, playerCount: 2 }, 5, () =>
     rng.int(2) === 0 ? 'truth' : 'dare',
   );
 });

@@ -83,7 +83,7 @@ export function App() {
         <Players players={players} setPlayers={setPlayers} onBack={() => setScreen('home')} onNext={() => setScreen('room')} />
       )}
       {screen === 'room' && (
-        <Room room={room} setRoom={setRoom} onBack={() => setScreen('players')} onNext={() => setScreen('contract')} />
+        <Room playerCount={players.length} room={room} setRoom={setRoom} onBack={() => setScreen('players')} onNext={() => setScreen('contract')} />
       )}
       {screen === 'contract' && (
         <Contract
