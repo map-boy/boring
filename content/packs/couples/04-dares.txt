@@ -1,0 +1,40 @@
+# mode: couples | batch 04 | dares, medium and deep (rw + en). Blank age = sweet tier; x = close tier (18+)
+# format: type|level|age|touch|en|fr|rw
+d|m||2|Teach your partner a dance move in 1 minute, holding their hands the whole time.||Igisha umukunzi wawe akabyino mu munota 1, umufashe ibiganza igihe cyose.
+d|m||1|Walk across the room holding hands, matching your steps exactly.||Mwambukiranye icyumba mufatanye ibiganza, intambwe zanyu zingana neza.
+d|m||0|Build a tiny house from things on the table for you and your partner in 1 minute.||Mwubake akazu gato mu bintu biri ku meza mu munota 1.
+d|m||2|Sit behind your partner and braid or twist a small part of their hair.||Icara inyuma y'umukunzi wawe ukorere agace gato k'umusatsi we.
+d|m||2|Write your initials together on your partner's arm with a washable marker.||Andika inyuguti z'amazina yanyu ku kuboko k'umukunzi wawe n'ikaramu isibika.
+d|m||2|Clap a rhythm on your partner's hands. They copy it back on yours.||Koma amashyi ku biganza by'umukunzi wawe. Abisubiremo ku byawe.
+d|m||0|Pose with your partner like a wedding photo. Hold the pose for 15 seconds.||Mwihagarare nk'abari ku ifoto y'ubukwe. Mugume uko amasegonda 15.
+d|m||2|Waltz slowly around the room with your partner, counting 1-2-3 out loud.||Mubyine buhoro muzenguruka icyumba, mubara 1-2-3 mu ijwi riranguruye.
+d|m||1|Hold your partner's hand and copy every move they make for 30 seconds.||Fata ikiganza cy'umukunzi wawe wigane buri kintu akora amasegonda 30.
+d|m||0|Fold a paper ring and put it on your partner's finger.||Zinga impeta y'urupapuro uyambike umukunzi wawe ku rutoki.
+d|m||2|Let your partner rest their head on your shoulder until your next turn.||Reka umukunzi wawe yegeka umutwe ku rutugu rwawe kugeza igihe uzongera gukina.
+d|m||0|Act out a romantic film scene with your partner in 30 seconds, without words.||Mukine agace ka filime y'urukundo mu masegonda 30, nta magambo.
+d|m||2|Massage your partner's feet for 1 minute, if they agree.||Kanda ibirenge by'umukunzi wawe mu munota 1, niba abyemeye.
+d|m||1|Do 5 squats while holding both of your partner's hands.||Icara uhaguruke inshuro 5 ufashe ibiganza byombi by'umukunzi wawe.
+d|m||0|Make your partner a crown from paper and crown them.||Kora ikamba ry'urupapuro uryambike umukunzi wawe.
+d|m||2|Tickle your partner's palm until they pull their hand away.||Kirigita ikiganza cy'umukunzi wawe kugeza agikuyeho.
+d|m|x|3|Kiss the back of your partner's hand like royalty.||Soma inyuma y'ikiganza cy'umukunzi wawe nk'umwami cyangwa umwamikazi.
+d|m|x|3|Kiss your partner on the cheek every time they laugh, until your next turn.||Soma umukunzi wawe ku itama buri gihe asetse, kugeza igihe uzongera gukina.
+d|m|x|3|Rest your forehead on your partner's and breathe together for 20 seconds.||Egeka uruhanga ku rw'umukunzi wawe muhumeke hamwe amasegonda 20.
+d|m|x|3|Give your partner three soft kisses: nose, chin and forehead.||Soma umukunzi wawe gatatu gahoro: ku zuru, ku kananwa no ku ruhanga.
+d|m|x|3|Whisper "you are beautiful" or "you are handsome" in your partner's ear, slowly.||Ongorera umukunzi wawe mu gutwi uti "uri mwiza", gahoro.
+d|m|x|3|Kiss your partner, then hold them in your arms for 15 seconds.||Soma umukunzi wawe, hanyuma umufate mu maboko amasegonda 15.
+d|d||2|Dance with your partner to a slow song with your heads resting together.||Mubyinane ku ndirimbo itinda imitwe yanyu yegeranye.
+d|d||1|Sit facing each other, knees touching, and hold eye contact for 2 minutes.||Mwicare murebana, amavi akoranaho, murebane mu maso iminota 2.
+d|d||2|Give your partner a long hand massage with lotion, finger by finger.||Kanda ibiganza by'umukunzi wawe ukoresheje amavuta, urutoki ku rundi.
+d|d||0|Draw the house you want to live in together and show your partner.||Shushanya inzu mwifuza kuzabamo hamwe uyereke umukunzi wawe.
+d|d||1|Lie side by side holding hands and listen to one full song together.||Muryame iruhande mufatanye ibiganza mwumve indirimbo yose hamwe.
+d|d||2|Hold your partner in your arms and sway gently for 1 minute.||Fata umukunzi wawe mu maboko munyeganyege buhoro mu munota 1.
+d|d||0|Write your partner a "reasons I smile" list with 5 reasons and fold it small.||Andika urutonde rw'"impamvu zinsetsa" 5 ku mukunzi wawe uruzinge.
+d|d||1|Hold your partner's hand to your cheek for 30 seconds with your eyes closed.||Shyira ikiganza cy'umukunzi wawe ku itama ryawe amasegonda 30 uhumirije.
+d|d|x|3|Kiss your partner slowly, then stay forehead to forehead for 30 seconds.||Soma umukunzi wawe gahoro, hanyuma mugume impanga zegeranye amasegonda 30.
+d|d|x|3|Close your eyes and let your partner kiss you three times, anywhere on the face.||Huma reka umukunzi wawe agusome gatatu, ahantu aho ari ho hose mu maso.
+d|d|x|3|Kiss your partner's neck three times, slowly.||Soma ijosi ry'umukunzi wawe gatatu, gahoro.
+d|d|x|3|Whisper in your partner's ear the moment you fell for them.||Ongorera umukunzi wawe mu gutwi igihe wamukundiye.
+d|d|x|3|Hold your partner close and kiss their hair, then their forehead.||Egera umukunzi wawe umusome ku musatsi, hanyuma ku ruhanga.
+d|d|x|3|Kiss your partner like you have not seen them in a year.||Soma umukunzi wawe nk'aho mumaze umwaka mutabonana.
+d|d|x|3|Slow dance and give your partner a kiss on every turn you make.||Mubyine gahoro usome umukunzi wawe buri uko muhindukiye.
+d|d|x|3|Lie side by side, hold hands, and kiss when the asker counts to 10.||Muryame iruhande, mufatane ibiganza, musomane ubaze ageze kuri 10.
