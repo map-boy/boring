@@ -7,8 +7,13 @@ updates:
     groups:
       capacitor:
         patterns: ['@capacitor/*']
+        update-types: [minor, patch]
       dev-tools:
         dependency-type: development
+        update-types: [minor, patch]
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
     open-pull-requests-limit: 5
   - package-ecosystem: github-actions
     directory: /
