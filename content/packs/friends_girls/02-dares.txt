@@ -1,0 +1,124 @@
+# mode: friends_girls | batch 02 | dares, easy and medium
+# format: type|level|age|touch|en|fr|rw
+d|e|a|0|Walk like you are on a red carpet and wave to imaginary fans.|Marche comme sur un tapis rouge en saluant des fans imaginaires.|Genda nk'uri ku itapi itukura upuza abafana b'ibihimbano.
+d|e|a|0|Do a beauty-pageant wave for 10 seconds.|Fais un salut de miss pendant 10 secondes.|Puza nk'umukobwa uri mu irushanwa ry'ubwiza amasegonda 10.
+d|e|a|0|Pose for 3 imaginary magazine covers in 15 seconds.|Prends la pose pour 3 couvertures de magazine imaginaires en 15 secondes.|Hagarara nk'uri ku bifuniko 3 by'ibinyamakuru mu masegonda 15.
+d|e|a|0|Sing a chorus like a famous diva warming up.|Chante un refrain comme une diva qui s'échauffe.|Ririmba inyikirizo nk'umuririmbyi w'icyamamare witegura.
+d|e|a|0|Do the hand moves of a popular dance challenge.|Fais les mouvements de mains d'un défi de danse populaire.|Kora uko amaboko abyina mu mbyino igezweho.
+d|e|a|0|Act like you just saw your crush and dropped your bag.|Fais comme si tu voyais ton coup de cœur et faisais tomber ton sac.|Igana umuntu ubonye uwo akunda agata igikapu.
+d|e|a|0|Strike a pose every time someone says your name until your next turn.|Prends la pose chaque fois qu'on dit ton prénom jusqu'à ton prochain tour.|Hagarara nk'umunyamideli buri gihe umuntu avuze izina ryawe kugeza igihe uzongera gukina.
+d|e|a|0|Pretend to be a TV chef making the perfect cup of tea.|Fais la cheffe télé qui prépare la tasse de thé parfaite.|Igana umutetsi wa televiziyo utegura igikombe cy'icyayi gitunganye.
+d|e|a|0|Show us your best hair flip in slow motion.|Montre ton meilleur coup de cheveux au ralenti.|Erekana uko uzunguza umusatsi gahoro cyane.
+d|e|a|0|Do a runway turn at the end of the room and walk back.|Fais un demi-tour de défilé au bout de la pièce et reviens.|Genda nk'umunyamideli, uhindukire ku mpera y'icyumba ugaruke.
+d|e|a|0|Pretend you are a radio host announcing the next big hit.|Fais l'animatrice radio qui annonce le prochain tube.|Igana umunyamakuru wa radiyo utangaza indirimbo nshya ikunzwe.
+d|e|a|0|Do 10 jumping jacks with jazz hands.|Fais 10 sauts écartés avec les mains en éventail.|Simbuka urambura amaboko inshuro 10 unyeganyeza intoki.
+d|e|a|0|Act like you are getting ready for a party in 20 seconds.|Mime ta préparation pour une fête en 20 secondes.|Erekana uko witegura kujya mu birori mu masegonda 20.
+d|e|a|0|Show your most dramatic "I am offended" face.|Montre ta tête « je suis offensée » la plus dramatique.|Erekana isura yawe y'"umbabaje" mu buryo bukabije.
+d|e|a|0|Pretend you are a waitress at a fancy restaurant taking the asker's order.|Fais la serveuse d'un restaurant chic qui prend la commande de celle qui demande.|Igana umuseriveri wo muri resitora ihenze wakira ibyo uwakubajije atumiza.
+d|e|a|0|Do a happy shimmy for 10 seconds.|Fais un petit déhanché joyeux pendant 10 secondes.|Nyeganyeza intugu wishimye amasegonda 10.
+d|e|a|0|Pretend to be a queen greeting her people from a balcony.|Fais la reine qui salue son peuple depuis un balcon.|Igana umwamikazi usuhuza abaturage ari kuri balkoni.
+d|e|a|0|Walk like a model with a book on your head.|Marche comme un mannequin avec un livre sur la tête.|Genda nk'umunyamideli ufite igitabo ku mutwe.
+d|e|a|0|Do your best "running late" walk across the room.|Fais ta meilleure démarche « je suis en retard » à travers la pièce.|Genda hakurya y'icyumba nk'umuntu wakererewe.
+d|e|a|0|Lip-sync the chorus of your favourite song with full feelings.|Fais le play-back du refrain de ta chanson préférée avec émotion.|Igana kuririmba inyikirizo y'indirimbo ukunda n'amarangamutima yose.
+d|e|a|0|Show us how you dance when your favourite song comes on.|Montre comment tu danses quand ta chanson préférée passe.|Twereke uko ubyina iyo indirimbo ukunda icuranzwe.
+d|e|a|0|Pretend you are a nervous bride walking down the aisle.|Fais la mariée nerveuse qui remonte l'allée.|Igana umugeni ufite ubwoba ugenda mu nzira y'ubukwe.
+d|e|a|0|Pretend you are an influencer reviewing a glass of water.|Fais l'influenceuse qui teste un verre d'eau.|Igana icyamamare cyo kuri murandasi gisuzuma ikirahuri cy'amazi.
+d|e|a|0|Do 10 squats while singing la-la-la.|Fais 10 flexions en chantant la-la-la.|Icara uhaguruke inshuro 10 uririmba "la-la-la".
+d|e|a|0|Pretend to answer the phone to your favourite celebrity, no names.|Fais semblant de répondre au téléphone à ta célébrité préférée, sans nom.|Igana kwitaba telefoni ihamagawe n'icyamamare ukunda, nta zina.
+d|e|a|0|Do a dramatic fainting scene onto a cushion.|Fais une scène d'évanouissement dramatique sur un coussin.|Igana kugwa igihumure mu buryo bukabije ku musego.
+d|e|a|0|Pretend you are a fashion judge and rate the asker's outfit with signs.|Fais la juge de mode et note la tenue de celle qui demande par signes.|Igana umucamanza w'imideli utanga amanota ku myambaro y'uwakubajije ukoresheje ibimenyetso.
+d|e|a|0|Show your best "I won the award" reaction.|Montre ta meilleure réaction « j'ai gagné le prix ».|Erekana uko wakwitwara utsindiye igihembo.
+d|e|a|0|Pretend you are walking in very high heels for the first time.|Fais semblant de marcher pour la première fois avec de très hauts talons.|Igana umuntu ugenda bwa mbere yambaye inkweto ndende cyane.
+d|e|a|0|Do a tiny ballet twirl.|Fais une petite pirouette de ballet.|Zunguruka gato nk'umubyinnyi wa ballet.
+d|e|a|0|Act like your phone just died during an important call.|Fais comme si ton téléphone s'éteignait pendant un appel important.|Igana umuntu telefoni ye izimye ari mu kiganiro cy'ingenzi.
+d|e|a|0|Pretend to be a cat that thinks it is a queen.|Fais la chatte qui se prend pour une reine.|Igana injangwe yibwira ko ari umwamikazi.
+d|e|a|0|Do your best slow-motion walk into a party like a movie star.|Fais ton entrée au ralenti dans une fête comme une star de cinéma.|Injira mu birori gahoro cyane nk'umukinnyi w'icyamamare wa filime.
+d|e|a|0|Show us your best "I just woke up like this" pose.|Montre ta meilleure pose « je me suis réveillée comme ça ».|Erekana uko wahagarara nk'umuntu ukangutse asa neza.
+d|e|a|0|Pretend you are a nervous singer at her first concert.|Fais la chanteuse nerveuse à son premier concert.|Igana umuririmbyi ufite ubwoba mu gitaramo cye cya mbere.
+d|e|a|0|Do 10 seconds of your best salsa or rumba steps.|Fais 10 secondes de tes meilleurs pas de salsa ou rumba.|Bina intambwe za salsa cyangwa rumba amasegonda 10.
+d|e|a|0|Pretend to unbox a parcel you have waited weeks for.|Fais semblant d'ouvrir un colis attendu depuis des semaines.|Igana ufungura igipfunyika wategereje ibyumweru byinshi.
+d|e|a|0|Pretend you are a beauty-shop owner welcoming a customer.|Fais la propriétaire d'un salon de beauté qui accueille une cliente.|Igana nyir'inzu yo gutunganya ubwiza wakira umukiriya.
+d|e|a|0|Do the most graceful sit-down ever.|Assieds-toi de la façon la plus gracieuse possible.|Icara mu buryo bwiza kurusha ubundi.
+d|e|a|0|Pretend you are a weather girl presenting sunshine everywhere.|Fais la présentatrice météo qui annonce du soleil partout.|Igana umunyamakuru w'iteganyagihe utangaza izuba hose.
+d|e|a|0|Do a cheerleader routine for the asker for 15 seconds.|Fais une chorégraphie de pom-pom girl pour celle qui demande 15 secondes.|Igana umufana ubyina ashyigikira uwakubajije amasegonda 15.
+d|e|a|0|Pretend you are a princess who has never seen a phone.|Fais la princesse qui n'a jamais vu de téléphone.|Igana igikomangoma kitigeze kibona telefoni.
+d|e|a|0|Pretend to bargain for a dress at the market.|Fais semblant de marchander une robe au marché.|Igana ugura ikanzu ku isoko uciririkanya.
+d|e|a|0|Do a slow-motion laugh like a movie villain.|Fais un rire de méchante de film au ralenti.|Seka gahoro cyane nk'umugome wo muri filime.
+d|e|a|0|Show us the move you always do when the DJ plays your song.|Montre le pas que tu fais toujours quand le DJ passe ta chanson.|Twereke intambwe uhora ukora iyo umuvanzi w'imiziki acuranze indirimbo yawe.
+d|e|a|0|Do a mini dance with only your hands for 15 seconds.|Fais une mini-danse avec seulement tes mains 15 secondes.|Bina ukoresheje ibiganza gusa amasegonda 15.
+d|e|a|0|Pretend you are a talk-show host welcoming the asker as a guest.|Fais l'animatrice de talk-show qui accueille celle qui demande.|Igana umuyobozi w'ikiganiro wakira uwakubajije nk'umushyitsi.
+d|e|a|0|Do a dramatic "where is my phone?" search.|Fais une recherche dramatique « où est mon téléphone ? ».|Igana ushakisha telefoni yawe mu buryo bukabije.
+d|e|a|0|Show us your best "girl, no!" face.|Montre ta meilleure tête « non, ma chérie ! ».|Erekana isura y'"oya, mukobwa!"
+d|e|a|0|Pretend to be a mermaid out of water for 10 seconds.|Fais la sirène hors de l'eau pendant 10 secondes.|Igana igikoko cy'umugore-ifi kiri hanze y'amazi amasegonda 10.
+d|e|a|0|Do a fashion walk wearing a scarf in a new way.|Défile en portant un foulard d'une nouvelle façon.|Genda nk'umunyamideli wambaye igitambaro mu buryo bushya.
+d|e|a|0|Pretend you are presenting a cooking show for kids.|Présente une émission de cuisine pour enfants.|Igana utanga ikiganiro cyo guteka kigenewe abana.
+d|e|a|0|Pretend you are an old lady seeing a selfie stick for the first time.|Fais la vieille dame qui découvre une perche à selfie.|Igana umukecuru ubonye inkoni yo kwifotora bwa mbere.
+d|e|a|0|Strike your best yoga tree pose for 20 seconds.|Prends ta meilleure posture de l'arbre au yoga 20 secondes.|Hagarara nk'igiti muri yoga amasegonda 20.
+d|e|a|0|Do a dramatic "I am too tired" collapse onto a chair.|Fais un effondrement dramatique « je suis trop fatiguée » sur une chaise.|Igwa ku ntebe nk'umuntu unaniwe cyane mu buryo bukabije.
+d|e|a|0|Pretend to be a shy flower opening in the sun.|Fais la fleur timide qui s'ouvre au soleil.|Igana ururabo rufite isoni rwiyasama ku zuba.
+d|e|a|0|Pretend you are a pop star leaving the stage after an encore.|Fais la pop star qui quitte la scène après un rappel.|Igana umuririmbyi w'icyamamare uva ku rubyiniro nyuma yo gusubiramo indirimbo.
+d|e|a|0|Act out opening a gift you secretly hate, while smiling.|Mime l'ouverture d'un cadeau que tu détestes, en souriant.|Erekana ufungura impano wanga mu ibanga, ariko umwenyura.
+d|e|a|0|Do 10 seconds of the twist dance.|Fais 10 secondes de twist.|Bina twist amasegonda 10.
+d|e|a|0|Pretend to be a news reporter covering a fashion show.|Fais la reporter qui couvre un défilé.|Igana umunyamakuru uri mu imurika ry'imideli.
+d|e|a|0|Do a slow-motion hair-in-the-wind pose.|Prends la pose cheveux au vent au ralenti.|Hagarara nk'ufite umusatsi uhuhwa n'umuyaga gahoro cyane.
+d|e|a|0|Pretend you are the asker's personal assistant for 20 seconds.|Sois l'assistante personnelle de celle qui demande pendant 20 secondes.|Igana umufasha bwite w'uwakubajije amasegonda 20.
+d|e|a|0|Act like you are on a cooking show and dropped the cake.|Fais comme si tu étais dans une émission culinaire et faisais tomber le gâteau.|Igana uri mu kiganiro cyo guteka ugata agatsima hasi.
+d|e|a|0|Do a dramatic soap-opera turn and stare.|Fais un retournement dramatique de feuilleton avec un regard.|Hindukira mu buryo bukabije nko muri filime z'uruhererekane urebe kure.
+d|e|a|0|Pretend to be a flight attendant giving the safety demo.|Fais l'hôtesse de l'air qui montre les consignes de sécurité.|Igana umukozi wo mu ndege werekana amabwiriza y'umutekano.
+d|e|a|0|Do a 15-second dance using only your hips.|Fais une danse de 15 secondes seulement avec tes hanches.|Bina ukoresheje amatako gusa amasegonda 15.
+d|e|a|0|Pretend to be a proud mum at a school show.|Fais la maman fière à un spectacle d'école.|Igana umubyeyi wishimye ari mu birori by'ishuri.
+d|e|a|0|Pose like a statue of a famous queen for 15 seconds.|Prends la pose d'une statue de reine célèbre 15 secondes.|Hagarara nk'ishusho y'umwamikazi uzwi amasegonda 15.
+d|e|a|0|Pretend to be a teacher catching students passing notes.|Fais la prof qui surprend des élèves en train de se passer des mots.|Igana mwarimu ufata abanyeshuri bahererekanya udupapuro.
+d|e|a|0|Do a happy dance like you passed all your exams.|Fais une danse de joie comme si tu avais réussi tous tes examens.|Bina wishimye nk'aho watsinze ibizamini byose.
+d|e|a|0|Pretend you are presenting your own perfume on TV.|Fais semblant de présenter ton propre parfum à la télé.|Igana wamamaza umubavu wawe kuri televiziyo.
+d|e|a|0|Show us your best "spill the tea" face.|Montre ta meilleure tête « raconte-moi tout ».|Erekana isura y'"mbwira byose".
+d|e|a|0|Pretend you are a guide at a museum of shoes.|Fais la guide d'un musée de chaussures.|Igana umuyobozi w'inzu ndangamurage y'inkweto.
+d|e|a|0|Do 3 dramatic spins and end in a pose.|Fais 3 tours dramatiques et termine en pose.|Zunguruka gatatu mu buryo bukabije urangize uhagaze nk'umunyamideli.
+d|e|a|0|Pretend to be a ballerina who cannot stop sneezing.|Fais la ballerine qui n'arrête pas d'éternuer.|Igana umubyinnyi wa ballet udashobora kureka kwitsamura.
+d|e|a|0|Act like you just heard the best gossip, without saying a word.|Fais comme si tu venais d'entendre le meilleur potin, sans un mot.|Igana umuntu wumvise inkuru ishimishije cyane, utavuze ijambo.
+d|e|a|0|Pretend you are a superstar hiding from fans with sunglasses.|Fais la superstar qui se cache des fans avec des lunettes de soleil.|Igana icyamamare cyihisha abafana cyambaye amadarubindi y'izuba.
+d|e|a|0|Sway slowly with a cushion like it is your prom date.|Balance-toi lentement avec un coussin comme avec ton cavalier de bal.|Nyeganyega gahoro ufashe umusego nk'aho ari uwo mujyanye mu birori.
+d|e|a|0|Show us your favourite way to sit for a photo.|Montre ta façon préférée de t'asseoir pour une photo.|Twereke uko ukunda kwicara ufotorwa.
+d|e|a|0|Pretend to be a robot learning to walk in heels.|Fais le robot qui apprend à marcher en talons.|Igana robo yiga kugenda yambaye inkweto ndende.
+d|e|a|0|Pretend you are hosting a cooking show, but you only make toast.|Anime une émission culinaire où tu ne fais que des toasts.|Igana uyobora ikiganiro cyo guteka ariko utegura imigati yokeje gusa.
+d|e|a|0|Do a dance from your childhood for 15 seconds.|Fais une danse de ton enfance pendant 15 secondes.|Bina imbyino yo mu bwana bwawe amasegonda 15.
+d|e|a|0|Pretend to be a nervous student called to the board.|Fais l'élève nerveuse appelée au tableau.|Igana umunyeshuri ufite ubwoba wahamagawe ku kibaho.
+d|e|a|0|Pretend to be a famous actress accepting an award in slow motion.|Fais l'actrice célèbre qui reçoit un prix au ralenti.|Igana umukinnyi wa filime w'icyamamare wakira igihembo gahoro cyane.
+d|e|a|0|Show us how you walk when you feel your best.|Montre comment tu marches quand tu te sens au top.|Twereke uko ugenda iyo wumva umeze neza cyane.
+d|e|a|0|Pretend to be a tour guide in your own bedroom.|Fais la guide touristique dans ta propre chambre.|Igana umuyobozi wa ba mukerarugendo mu cyumba cyawe.
+d|e|a|0|Do a tiny tap dance with your feet for 10 seconds.|Fais 10 secondes de claquettes avec tes pieds.|Bina ukomanga ibirenge hasi amasegonda 10.
+d|e|a|0|Pretend you are a detective looking for your lost earring.|Fais la détective qui cherche sa boucle d'oreille perdue.|Igana umupererezi ushakisha iherena rye ryabuze.
+d|e|a|0|Do a slow-motion "I just saw the price tag" reaction.|Réagis au ralenti comme si tu voyais le prix d'un article.|Igana uko usa ubonye igiciro cy'ikintu gahoro cyane.
+d|e|a|0|Pretend to be a shy princess at her first ball.|Fais la princesse timide à son premier bal.|Igana igikomangoma cy'umukobwa gifite isoni mu birori bya mbere.
+d|e|a|0|Do your best catwalk with a pillow as your handbag.|Défile avec un coussin en guise de sac à main.|Genda nk'umunyamideli ufite umusego nk'igikapu.
+d|e|a|0|Pretend you are a choir leader for 10 seconds.|Fais la cheffe de chœur pendant 10 secondes.|Igana uyobora korali amasegonda 10.
+d|m||2|Braid a small part of the asker's hair, if she agrees.|Fais une petite tresse dans les cheveux de celle qui demande, si elle est d'accord.|Boha agasatsi gato k'uwakubajije, niba abyemeye.
+d|m||2|Put washable makeup on the asker with your eyes closed, then show everyone.|Maquille celle qui demande les yeux fermés avec du maquillage lavable, puis montre à tout le monde.|Sigira uwakubajije ibirungo bisibika uhumirije, hanyuma ubyereke bose.
+d|m||2|Draw a heart on the asker's cheek with washable lipstick or marker.|Dessine un cœur sur la joue de celle qui demande avec un rouge à lèvres ou feutre lavable.|Shushanya umutima ku itama ry'uwakubajije n'irangi ry'iminwa cyangwa ikaramu isibika.
+d|m||2|Tickle the asker's elbow for 45 seconds while she tries to sing a song without laughing.|Chatouille le coude de celle qui demande 45 secondes pendant qu'elle chante sans rire.|Kirigita inkokora y'uwakubajije amasegonda 45 agerageza kuririmba adaseka.
+d|m||0|Put earphones on the asker with loud music so she sings without hearing herself. Record it on your own phone and play it back.|Mets des écouteurs à celle qui demande avec de la musique forte pour qu'elle chante sans s'entendre. Filme sur ton téléphone et repasse.|Ambika uwakubajije utwumvirizo turimo umuziki mwinshi, aririmbe atiyumva. Mufate amashusho kuri telefoni yawe hanyuma mubirebe.
+d|m||0|Let the group choose a song and you do a full music-video performance for 30 seconds.|Le groupe choisit une chanson et tu fais un clip entier pendant 30 secondes.|Itsinda rihitemo indirimbo, wowe uyikine nk'uri muri videwo yayo amasegonda 30.
+d|m||2|Paint one of the asker's nails, or draw a tiny design on it with a washable marker.|Vernis un ongle de celle qui demande, ou dessine dessus au feutre lavable.|Siga urwara rumwe rw'uwakubajije, cyangwa urushushanyeho n'ikaramu isibika.
+d|m||1|Do a slow, dramatic hug with the asker like long-lost sisters.|Faites un câlin lent et dramatique comme des sœurs qui se retrouvent.|Mwe n'uwakubajije muhoberane gahoro mu buryo bukabije nk'abavandimwe bamaze igihe batabonana.
+d|m||0|Copy a friend here's signature move until she guesses it is her.|Imite le geste typique d'une amie ici jusqu'à ce qu'elle devine.|Igana uko inshuti iri hano ikunda kwitwara kugeza imenye ko ari yo.
+d|m||0|Let the asker choose your pose for a photo on your own phone.|Laisse celle qui demande choisir ta pose pour une photo sur ton téléphone.|Reka uwakubajije aguhitemo uko uhagarara ufotorwa kuri telefoni yawe.
+d|m||2|Feed the asker a spoon of a snack like a fancy waiter.|Donne une cuillerée d'en-cas à celle qui demande comme un serveur chic.|Gaburira uwakubajije ikiyiko cy'ikiryo nk'umuseriveri wa resitora ihenze.
+d|m||0|Sing a love song to the asker in your most dramatic voice.|Chante une chanson d'amour à celle qui demande avec ta voix la plus dramatique.|Ririmbira uwakubajije indirimbo y'urukundo mu ijwi ryuzuye amarangamutima menshi.
+d|m||0|Freestyle dance in silence for 1 minute while the group judges like a TV show.|Danse en silence 1 minute pendant que le groupe juge comme à la télé.|Bina nta muziki mu munota 1 itsinda rigutanga amanota nko kuri televiziyo.
+d|m||0|Teach the asker a 4-count dance and perform it together.|Apprends une danse en 4 temps à celle qui demande et faites-la ensemble.|Igisha uwakubajije imbyino y'intambwe 4 muyibyine hamwe.
+d|m||0|Speak in a posh accent until your next turn.|Parle avec un accent chic jusqu'à ton prochain tour.|Vuga mu mvugo y'abakire kugeza igihe uzongera gukina.
+d|m||0|Hold a stare with the asker for 60 seconds without laughing.|Soutiens le regard de celle qui demande 60 secondes sans rire.|Murebane n'uwakubajije amasegonda 60 udasetse.
+d|m||0|Do a full catwalk show with 3 outfits made from things in the room.|Fais un défilé de 3 tenues faites avec des objets de la pièce.|Kora imurika ry'imyambaro 3 ikozwe mu bintu biri mu cyumba.
+d|m||2|Style the asker's hair in a new way and let everyone vote on it.|Coiffe celle qui demande d'une nouvelle façon et laisse tout le monde voter.|Sokoza uwakubajije mu buryo bushya abandi bose batore.
+d|m||0|Do a dramatic reading of your last online search, with feeling.|Lis ta dernière recherche en ligne de façon dramatique.|Soma ibyo uheruka gushakisha kuri murandasi mu buryo bwuzuye amarangamutima.
+d|m||0|Make a crown from paper and wear it until your next turn.|Fabrique une couronne en papier et porte-la jusqu'à ton prochain tour.|Kora ikamba ry'urupapuro uryambare kugeza igihe uzongera gukina.
+d|m||0|Act out a soap-opera break-up scene with a chair.|Joue une scène de rupture de feuilleton avec une chaise.|Igana gutandukana n'umukunzi nko muri filime z'uruhererekane ukoresheje intebe.
+d|m||0|Let the asker give you a new hairstyle with her hands and keep it for 2 rounds.|Laisse celle qui demande te coiffer avec ses mains et garde la coiffure 2 tours.|Reka uwakubajije agusokoze akoresheje intoki ugumane uwo musatsi mu byiciro 2.
+d|m||0|Do 15 squats with a cushion held above your head.|Fais 15 flexions en tenant un coussin au-dessus de ta tête.|Icara uhaguruke inshuro 15 ufashe umusego hejuru y'umutwe.
+d|m||0|Do your best girl-group dance with the asker for 30 seconds.|Faites une danse de girls band avec celle qui demande pendant 30 secondes.|Mwe n'uwakubajije mubyine nk'itsinda ry'abakobwa baririmba amasegonda 30.
+d|m||0|Pretend you are presenting the asker at a beauty pageant.|Présente celle qui demande à un concours de beauté.|Igana werekana uwakubajije mu irushanwa ry'ubwiza.
+d|m||2|Do a forehead-free "spa moment": massage the asker's hands with lotion for 30 seconds.|Moment spa : masse les mains de celle qui demande avec de la crème 30 secondes.|Siga amavuta mu biganza by'uwakubajije umukande buhoro amasegonda 30.
+d|m||0|Sing everything you say until your next turn, like in a musical.|Chante tout ce que tu dis jusqu'à ton prochain tour, comme dans une comédie musicale.|Ririmba ibyo uvuga byose kugeza igihe uzongera gukina, nko mu ikinamico ry'indirimbo.
+d|m||0|Draw the asker as a princess and give her the drawing.|Dessine celle qui demande en princesse et offre-lui le dessin.|Shushanya uwakubajije nk'igikomangoma umuhe iyo shusho.
+d|m||0|Wear one earring or accessory from the asker until your next turn.|Porte une boucle d'oreille ou un accessoire de celle qui demande jusqu'à ton prochain tour.|Ambara iherena cyangwa umutako w'uwakubajije kugeza igihe uzongera gukina.
+d|m||0|Make up a 3-move greeting with the asker in the air, then do it with music.|Inventez un salut en 3 gestes dans l'air, puis faites-le en musique.|Mwe n'uwakubajije muhimbe uburyo bwo gusuhuzanya bw'intambwe 3 mu kirere, mububike mu muziki.
