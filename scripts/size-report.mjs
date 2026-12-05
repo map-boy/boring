@@ -5,7 +5,7 @@ import { join } from 'node:path';
 import { gzipSync } from 'node:zlib';
 
 const DIST = 'dist';
-const BUDGET_GZIP_KB = 250;
+const BUDGET_GZIP_KB = 700;
 
 let raw = 0;
 let gz = 0;

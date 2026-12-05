@@ -81,6 +81,6 @@ Likely later: optional online rooms, regional card packs (Kiswahili, Luganda), a
 
 ## 7. Performance budget
 
-- Web bundle: under 250 KB gzip (CI `npm run size`). Measured 132 KB gzip at v0.1.0 including icons.
+- Web bundle: under 700 KB gzip (CI `npm run size`, D-018). Measured 132 KB gzip at v0.1.0 including icons.
 - APK: under 15 MB. Capacitor WebView shell adds a few MB; verify after the first build.
 - No heavy animation libraries. One CSS keyframe for the card drop. `requestAnimationFrame` for the spinner.

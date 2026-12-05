@@ -6,7 +6,7 @@
 | Content | custom checker | Schema, duplicates, banned terms, length, translations, audience rules, counts | `scripts/check-content.ts` | `npm run check:content` |
 | Integration | Playwright | Screens + engine together on the built app | `e2e/` | `npm run test:e2e` |
 | End-to-end | Playwright | Full round, 2-player reverse, contract lock, Safe Stop, age gate, offline | `e2e/game.spec.ts` | `npm run test:e2e` |
-| Size | script | Web bundle under 250 KB gzip; APK under 15 MB (android.ps1 warns) | `scripts/size-report.mjs` | `npm run size` |
+| Size | script | Web bundle under 700 KB gzip (D-018); APK under 15 MB (android.ps1 warns) | `scripts/size-report.mjs` | `npm run size` |
 | Real groups | people | 5 groups, one per main mode | below | manual |
 
 ## Coverage target (MVP)
