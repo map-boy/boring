@@ -4,6 +4,15 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versions: [Sem
 
 ## [Unreleased]
 
+## [0.3.1] - 2026-12-05
+
+### Added
+- Android app keeps the screen on during a game (local KeepAwake plugin).
+- Settings > Test vibration.
+- Review import: `npm run review:apply` takes a reviewer's CSV, fixes Kinyarwanda text and marks cards reviewed.
+- Engine test coverage enforced in CI; e2e for the couple question, consent, accessibility and large text.
+- Docs: group testing guide, store listing draft, release signing guide.
+
 ## [0.3.0] - 2026-12-05
 
 ### Added

@@ -5,7 +5,7 @@ import { canVibrate, vibrate } from '../../platform/feedback';
 import { clearSeen } from '../../platform/storage';
 import { useState } from 'react';
 
-export const APP_VERSION = '0.3.0';
+export const APP_VERSION = '0.3.1';
 
 export function Settings({ onBack }: { onBack: () => void }) {
   const { t, settings: s, setSettings } = useApp();
