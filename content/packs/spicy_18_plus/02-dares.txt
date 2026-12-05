@@ -1,0 +1,77 @@
+# mode: spicy_18_plus | batch 02 | easy dares (rw + en). Adults only, flirty, non-explicit. Touch is always with the asker, who can say no.
+# format: type|level|age|touch|en|fr|rw
+d|e|x|0|Do your most flirty wink at the asker three times.||Kora akamenyetso k'ijisho ko kureshya ku wabajije inshuro eshatu.
+d|e|x|0|Walk across the room like a model on a runway.||Genda mu cyumba nk'umunyamideli ku rubyiniro.
+d|e|x|0|Wave at the asker from across the room like you just fell in love.||Pepera uwabajije uri kure nk'aho umaze kumukunda.
+d|e|x|0|Do a slow, dramatic hair flip and look at the asker.||Zunguza umusatsi buhoro nk'uri muri filime urebe uwabajije.
+d|e|x|0|Strike your most attractive pose and hold it for 10 seconds.||Ihagarare uko ubona ukurura kurusha amasegonda 10.
+d|e|x|0|Dance for 20 seconds like you are trying to impress a crush.||Byina amasegonda 20 nk'ushaka gushimisha uwo ukunda.
+d|e|x|0|Act out how you would walk into a party to get noticed.||Erekana uko wakwinjira mu birori ushaka kugaragara.
+d|e|x|0|Raise one eyebrow at the asker for 10 seconds without smiling.||Zamura igitsike kimwe ureba uwabajije amasegonda 10 udaseka.
+d|e|x|0|Draw a heart in the air with your finger and "send" it to the asker.||Shushanya umutima mu kirere n'urutoki uwoherereze uwabajije.
+d|e|x|0|Act out the face you make when your crush texts you.||Erekana mu maso uko umera iyo uwo ukunda akwandikiye.
+d|e|x|0|Do your best romantic film slow-motion run toward the asker.||Iruka buhoro nko muri filime y'urukundo ugana uwabajije.
+d|e|x|0|Mime getting ready for a big date in 30 seconds.||Erekana utavuga ukwitegura gusohokana mu masegonda 30.
+d|e|x|0|Do a 15-second dance to a love song the asker hums.||Byina amasegonda 15 ku ndirimbo y'urukundo uwabajije ahongera.
+d|e|x|0|Write the asker a flirty one-line note on paper and fold it.||Andika ku rupapuro interuro imwe yo kureshya uwabajije uruzinge.
+d|e|x|0|Act out the perfect first date in 30 seconds, without words.||Erekana gusohokana bwa mbere kwiza mu masegonda 30, nta magambo.
+d|e|x|0|Draw a portrait of the asker in 1 minute and make them look gorgeous.||Shushanya uwabajije mu munota 1 umugaragaze ari mwiza cyane.
+d|e|x|0|Bow like a prince or curtsy like a princess to the asker.||Unamira uwabajije nk'igikomangoma.
+d|e|x|0|Act out a nervous first date with a pillow as your date.||Erekana gusohokana bwa mbere ufite ubwoba, umusego ari wo musohokanye.
+d|e|x|0|Fan the asker like a royal for 20 seconds.||Hungiza uwabajije nk'umwami amasegonda 20.
+d|e|x|0|Mime serenading the asker with a guitar for 20 seconds.||Igana ucurangira uwabajije gitari amasegonda 20.
+d|e|x|0|Copy the asker's way of walking, but make it flirty.||Igana uko uwabajije agenda, ariko ukabikora ureshya.
+d|e|x|0|Do your best "love at first sight" reaction to the asker.||Erekana uko witwara ukunze umuntu ku jisho rya mbere, ureba uwabajije.
+d|e|x|0|Do 10 jumping jacks while smiling at the asker the whole time.||Simbuka inshuro 10 useka ureba uwabajije igihe cyose.
+d|e|x|0|Make a paper rose in 1 minute and give it to the asker.||Kora ururabo rw'urupapuro mu munota 1 uruhe uwabajije.
+d|e|x|0|Do a catwalk turn and pose in front of the asker.||Zenguruka nk'umunyamideli uhagarare imbere y'uwabajije.
+d|e|x|0|Act out a romantic proposal on one knee to the asker, as a joke.||Erekana usaba uwabajije ko mubana upfukamye ku ivi rimwe, mu rwenya.
+d|e|x|0|Dance like nobody is watching for 20 seconds, then freeze in a flirty pose.||Byina nk'aho ntawe ukureba amasegonda 20, hanyuma uhagarare ureshya.
+d|e|x|0|Make a heart with your hands and hold it toward the asker for 10 seconds.||Kora umutima n'ibiganza byawe uwerekeze ku wabajije amasegonda 10.
+d|e|x|0|Act out how you look when you see your crush in public.||Erekana uko umera iyo ubonye uwo ukunda mu ruhame.
+d|e|x|0|Sing one line of a love song in your deepest voice.||Ririmba umurongo umwe w'indirimbo y'urukundo mu ijwi ryo hasi cyane.
+d|e|x|0|Hold the asker's gaze and smile slowly for 15 seconds.||Reba uwabajije mu maso useke buhoro amasegonda 15.
+d|e|x|0|Act out a slow-motion wink, then pretend to faint.||Kora akamenyetso k'ijisho buhoro, hanyuma wigire nk'uguye igihumure.
+d|e|x|0|Spin around three times and land in a pose facing the asker.||Zenguruka inshuro eshatu uhagarare ureba uwabajije.
+d|e|x|0|Mime writing a love letter, then mime giving it to the asker.||Igana wandika ibaruwa y'urukundo, hanyuma wigane uyiha uwabajije.
+d|e|x|0|Do a 20-second smooth dance move you think is attractive.||Byina amasegonda 20 akabyino ubona gakurura.
+d|e|x|0|Act out the moment someone asks you on a date.||Erekana igihe umuntu agusaba ko musohokana.
+d|e|x|0|Pretend to be shy, peeking at the asker from behind your hands.||Wigire nk'ufite isoni, urebe uwabajije uri inyuma y'ibiganza byawe.
+d|e|x|0|Play a love song from your phone and dance to it for 20 seconds.||Shyira indirimbo y'urukundo kuri telefoni yawe uyibyinire amasegonda 20.
+d|e|x|0|Write three words about the asker's smile on paper and give it to them.||Andika ku rupapuro amagambo atatu ku nseko y'uwabajije urumuhe.
+d|e|x|0|Act out a romantic dinner for two, playing both people.||Erekana ifunguro ry'urukundo ry'abantu babiri, ukina bombi.
+d|e|x|0|Fix your hair and clothes like you are about to meet your crush.||Tunganya umusatsi n'imyenda nk'ugiye guhura n'uwo ukunda.
+d|e|x|1|Give the asker a high five, then a slow, smooth handshake.||Koma mu kiganza cy'uwabajije, hanyuma mufatane ibiganza buhoro.
+d|e|x|1|Hold the asker's hand for 30 seconds while looking anywhere but at them.||Fata ikiganza cy'uwabajije amasegonda 30 ureba ahandi hose atari we.
+d|e|x|1|Give the asker a side hug and hold it for 5 seconds.||Hobera uwabajije uri iruhande amasegonda 5.
+d|e|x|1|Link arms with the asker and walk around the room once.||Fatana ukuboko n'uwabajije muzenguruke icyumba rimwe.
+d|e|x|1|Do a thumb war with the asker. The loser winks at the winner.||Murushanwe intoki z'igikumwe n'uwabajije. Utsinzwe akorera utsinze akamenyetso k'ijisho.
+d|e|x|1|Stand back to back with the asker and see who is taller.||Mwegamiranye mu migongo n'uwabajije murebe muremure.
+d|e|x|1|Give the asker a hug like you have not seen them in a year.||Hobera uwabajije nk'aho mumaze umwaka mutabonana.
+d|e|x|1|Hold hands with the asker and spin once like at a wedding dance.||Mufatane ibiganza n'uwabajije muzenguruke rimwe nko mu mbyino y'ubukwe.
+d|e|x|1|Give the asker a fist bump, then a hug.||Kozanya igipfunsi n'uwabajije, hanyuma umuhobere.
+d|e|x|1|Hold the asker's hand and walk them to their seat like a gentleman or lady.||Fata ikiganza cy'uwabajije umugeze aho yicara nk'umunyacyubahiro.
+d|e|x|1|Do a secret handshake you invent with the asker in 30 seconds.||Hanga n'uwabajije uburyo bw'ibanga bwo gusuhuzanya mu masegonda 30.
+d|e|x|1|Piggyback the asker for five steps, if safe.||Heka uwabajije intambwe eshanu, niba bitateje akaga.
+d|e|x|1|Hug the asker and sway left and right three times.||Hobera uwabajije munyeganyege ibumoso n'iburyo inshuro eshatu.
+d|e|x|2|Slow dance with the asker for 20 seconds.||Byinana gahoro n'uwabajije amasegonda 20.
+d|e|x|2|Give the asker a 30-second shoulder massage.||Kanda intugu z'uwabajije amasegonda 30.
+d|e|x|2|Feed the asker one snack, slowly, like in a film.||Gaburira uwabajije ikiryo kimwe, gahoro, nko muri filime.
+d|e|x|2|Draw a small heart on the asker's hand with a washable marker.||Shushanya umutima muto ku kiganza cy'uwabajije n'ikaramu isibika.
+d|e|x|2|Tickle the asker for 10 seconds, or let them tickle you.||Kirigita uwabajije amasegonda 10, cyangwa nawe akukirigite.
+d|e|x|2|Arm wrestle the asker. The winner picks the next song.||Murushanwe imbaraga z'ukuboko n'uwabajije. Utsinze ahitamo indirimbo ikurikiraho.
+d|e|x|2|Let the asker put washable lipstick on you, eyes closed.||Reka uwabajije agusige irangi ry'iminwa risibika uhumirije.
+d|e|x|2|Write your name on the asker's arm with a washable marker.||Andika izina ryawe ku kuboko k'uwabajije n'ikaramu isibika.
+d|e|x|2|Dance cheek to cheek with the asker for 15 seconds.||Byinana n'uwabajije amatama yegeranye amasegonda 15.
+d|e|x|2|Give the asker a 30-second hand massage.||Kanda ikiganza cy'uwabajije amasegonda 30.
+d|e|x|2|Let the asker do your makeup with washable makeup for 1 minute.||Reka uwabajije agusige ibirungo bisibika mu munota 1.
+d|e|x|2|Fix the asker's hair gently, like before a photo.||Tunganya umusatsi w'uwabajije witonze, nk'imbere yo gufotorwa.
+d|e|x|2|Trace a heart on the asker's back with your finger.||Shushanya umutima ku mugongo w'uwabajije n'urutoki.
+d|e|x|3|Kiss the asker's hand like in an old film.||Soma ikiganza cy'uwabajije nko muri filime ya kera.
+d|e|x|3|Give the asker a quick kiss on the cheek.||Soma uwabajije vuba ku itama.
+d|e|x|3|Whisper in the asker's ear what you like about their style.||Ongorera uwabajije mu gutwi icyo ukunda ku buryo yambara.
+d|e|x|3|Whisper a flirty compliment in the asker's ear.||Ongorera uwabajije mu gutwi ishimwe ryo kureshya.
+d|e|x|3|Rest your forehead on the asker's for 5 seconds, then smile.||Egeka uruhanga ku rw'uwabajije amasegonda 5, hanyuma useke.
+d|e|x|3|Blow on the asker's neck gently, once, like a breeze.||Huhira ijosi ry'uwabajije gahoro, rimwe, nk'akayaga.
+d|e|x|3|Kiss your own hand and place it on the asker's cheek.||Soma ikiganza cyawe ugishyire ku itama ry'uwabajije.
+d|e|x|0|Pose with the asker like a couple on a magazine cover, not touching.||Mwihagarare n'uwabajije nk'abakundana ku gifuniko cy'ikinyamakuru, mudakoranaho.
