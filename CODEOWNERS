@@ -1,0 +1,5 @@
+# Owners review every change. Content and safety rules need owner approval.
+*                        @map-boy
+/content/                @map-boy
+/src/engine/pool.ts      @map-boy
+/scripts/content-lib.ts  @map-boy

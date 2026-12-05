@@ -1,0 +1,124 @@
+// End-to-end tests on a phone-sized screen. Run: npm run test:e2e
+import { expect, test, type Page } from '@playwright/test';
+
+async function hold(page: Page, name: string) {
+  const btn = page.getByRole('button', { name: new RegExp(`^${name}: hold to accept`) });
+  await btn.hover();
+  await page.mouse.down();
+  await page.waitForTimeout(1400);
+  await page.mouse.up();
+}
+
+async function setup(page: Page, names: string[], mode = 'Shy people') {
+  await page.goto('./');
+  await page.getByRole('button', { name: 'English' }).click();
+  await page.getByRole('button', { name: 'Play' }).click();
+  for (const n of names) {
+    await page.getByLabel('Name').fill(n);
+    await page.getByRole('button', { name: 'Add', exact: true }).click();
+  }
+  await page.getByRole('button', { name: /Choose the room/ }).click();
+  await page.getByRole('radio', { name: new RegExp(mode) }).click();
+  await page.getByRole('button', { name: /Read the contract/ }).click();
+  for (const n of names) await hold(page, n);
+  await page.getByRole('button', { name: /Start the game/ }).click();
+}
+
+test('Kinyarwanda is the default language', async ({ page }) => {
+  await page.goto('./');
+  await expect(page.getByRole('button', { name: 'Tangira umukino' })).toBeVisible();
+  await expect(page.locator('html')).toHaveAttribute('lang', 'rw');
+});
+
+test('duplicate names are refused, accents and case ignored', async ({ page }) => {
+  await page.goto('./');
+  await page.getByRole('button', { name: 'English' }).click();
+  await page.getByRole('button', { name: 'Play' }).click();
+  await page.getByLabel('Name').fill('Aline');
+  await page.getByRole('button', { name: 'Add', exact: true }).click();
+  await page.getByLabel('Name').fill(' alíne ');
+  await page.getByRole('button', { name: 'Add', exact: true }).click();
+  await expect(page.getByRole('alert')).toContainText('already playing');
+});
+
+test('start is locked until every player accepts the contract', async ({ page }) => {
+  await page.goto('./');
+  await page.getByRole('button', { name: 'English' }).click();
+  await page.getByRole('button', { name: 'Play' }).click();
+  for (const n of ['Aline', 'Eric']) {
+    await page.getByLabel('Name').fill(n);
+    await page.getByRole('button', { name: 'Add', exact: true }).click();
+  }
+  await page.getByRole('button', { name: /Choose the room/ }).click();
+  await page.getByRole('button', { name: /Read the contract/ }).click();
+  await expect(page.getByRole('button', { name: /Start the game/ })).toHaveCount(0);
+  await hold(page, 'Aline');
+  await expect(page.getByRole('button', { name: /Start the game/ })).toHaveCount(0);
+  await hold(page, 'Eric');
+  await expect(page.getByRole('button', { name: /Start the game/ })).toBeVisible();
+});
+
+test('a full round: spin 4-7 s, eye contact, choose, card, done', async ({ page }) => {
+  await setup(page, ['Aline', 'Eric', 'Keza']);
+  await expect(page.getByText('Round 1')).toBeVisible();
+  const t0 = Date.now();
+  await page.getByRole('button', { name: /Spin/ }).click();
+  await expect(page.getByText('Look at each other')).toBeVisible({ timeout: 9000 });
+  const spun = Date.now() - t0;
+  expect(spun).toBeGreaterThanOrEqual(3900);
+  // During the eye-contact pause, truth/dare buttons must not show yet.
+  await expect(page.getByRole('button', { name: 'Truth' })).toHaveCount(0);
+  await page.getByRole('button', { name: 'Truth' }).click({ timeout: 4000 });
+  await expect(page.locator('article.card.truth')).toBeVisible();
+  await page.getByRole('button', { name: /Done/ }).click();
+  await expect(page.getByText('Round 2')).toBeVisible();
+});
+
+test('two players: the reverse turn has no spin', async ({ page }) => {
+  await setup(page, ['Aline', 'Eric']);
+  await page.getByRole('button', { name: /Spin/ }).click();
+  await page.getByRole('button', { name: 'Dare' }).click({ timeout: 12000 });
+  await page.getByRole('button', { name: /Done/ }).click();
+  await expect(page.getByText('Now the other way round.')).toBeVisible();
+  await expect(page.getByRole('button', { name: /Next turn/ })).toBeVisible();
+});
+
+test('Safe Stop skips a card without shame', async ({ page }) => {
+  await setup(page, ['Aline', 'Eric']);
+  await page.getByRole('button', { name: /Spin/ }).click();
+  await page.getByRole('button', { name: 'Truth' }).click({ timeout: 12000 });
+  await page.locator('section').getByRole('button', { name: /Safe Stop/ }).click();
+  await expect(page.getByRole('dialog')).toContainText('Thank you for saying it');
+  await page.getByRole('button', { name: 'Skip this card' }).click();
+  await expect(page.getByRole('status')).toContainText('Card skipped');
+  await expect(page.getByText('Round 2')).toBeVisible();
+});
+
+test('couples and spicy lock when children are present; spicy needs the age gate', async ({ page }) => {
+  await page.goto('./');
+  await page.getByRole('button', { name: 'English' }).click();
+  await page.getByRole('button', { name: 'Play' }).click();
+  for (const n of ['A', 'B']) {
+    await page.getByLabel('Name').fill(n);
+    await page.getByRole('button', { name: 'Add', exact: true }).click();
+  }
+  await page.getByRole('button', { name: /Choose the room/ }).click();
+  await page.getByRole('radio', { name: /Spicy 18\+/ }).click();
+  await expect(page.getByRole('dialog')).toContainText('cannot check ages');
+  await expect(page.getByRole('button', { name: 'Unlock Spicy' })).toBeDisabled();
+  await page.getByRole('button', { name: 'Cancel' }).click();
+  await page.getByLabel('Children are here').check();
+  await expect(page.getByRole('radio', { name: /Couples/ })).toBeDisabled();
+  await expect(page.getByRole('radio', { name: /Spicy/ })).toBeDisabled();
+});
+
+test('works offline after the first visit', async ({ page, context }) => {
+  await page.goto('./');
+  await page.evaluate(() => navigator.serviceWorker.ready);
+  await page.waitForTimeout(1000);
+  await page.reload();
+  await page.waitForTimeout(500);
+  await context.setOffline(true);
+  await page.reload();
+  await expect(page.getByRole('button', { name: 'Tangira umukino' })).toBeVisible();
+});
