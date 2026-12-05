@@ -10,7 +10,7 @@ Ticked = exists in the repo and was tested in the build environment. Unticked = 
 - [x] Shuffle-bag deck, level progression
 - [x] Room safety filter (mixed room, kids/elders lock, age gate)
 - [x] Name rules (length, duplicates with accents and case)
-- [ ] Coverage report wired into CI
+- [x] Coverage report wired into CI (engine: lines 85%, branches 90%, functions 90%)
 
 ## UI
 - [x] Home with language switch (rw default)
@@ -22,20 +22,20 @@ Ticked = exists in the repo and was tested in the build environment. Unticked = 
 - [x] Truth/Dare choice before the card is drawn
 - [x] Card drop animation
 - [x] Safe Stop on every game screen (skip / end / keep playing)
-- [x] Optional card timer
+- [x] Timer button on cards with a time, gentle chime
 - [x] Settings (sound off by default, vibration, reverse, motion, wake lock, timer, level speed)
 - [x] Install guide (Android prompt, iOS steps)
 - [x] End screen
-- [ ] "How to play" slides
-- [ ] Larger text option
+- [x] "How to play" slides (shown on first Play)
+- [x] Larger text option
 
 ## Content
 - [x] Pack format, builder, checker, CSV export
 - [x] 420 cards (30 truths + 30 dares x 7 modes), en + fr + rw
-- [ ] 900+ cards (60 + 60 per mode; more for shy, couples, friends)
+- [x] 3,234 cards: shy/boys/girls/couples 500+, elders/children/18+ 400+; targets enforced in CI
 - [ ] Kinyarwanda UI strings reviewed
 - [ ] Kinyarwanda cards reviewed
-- [ ] needs_review column per card
+- [x] needs_review per card (from content/review/reviewed.txt), review CSV export and `npm run review:apply` import
 
 ## Platform
 - [x] PWA manifest, icons, offline service worker (e2e offline test passes)
@@ -48,7 +48,7 @@ Ticked = exists in the repo and was tested in the build environment. Unticked = 
 - [ ] Verify haptics and wake lock inside the APK WebView
 
 ## Quality
-- [x] Unit tests (26) passing
+- [x] Unit tests (56) passing, incl. 400-round simulation per room mode
 - [x] E2E tests (8) passing against a local build
 - [x] CI workflow, Dependabot, gitleaks
 - [x] Release workflow: builds APK + web zip and publishes a GitHub Release

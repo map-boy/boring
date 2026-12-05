@@ -35,8 +35,8 @@ jobs:
         run: npm run typecheck
       - name: Lint
         run: npm run lint
-      - name: Unit tests
-        run: npm test
+      - name: Unit tests with engine coverage (lines 85%, branches 90%)
+        run: npm run coverage
       - name: Build
         run: npm run build
       - name: Size budget

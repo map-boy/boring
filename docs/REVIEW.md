@@ -1,6 +1,6 @@
 # Kinyarwanda review
 
-**All Kinyarwanda text in this app was machine-drafted. None of it is verified.** Every card has `needs_review: true`. The app tells players this in Settings.
+**All Kinyarwanda text in this app was machine-drafted. None of it is verified.** Every card has `needs_review: true` until a native speaker approves it. The app tells players this in Settings.
 
 ## What we need
 
@@ -22,10 +22,16 @@ Interface text is in `src/i18n/rw.json`. Same idea: send corrections for any lin
 
 ## How a maintainer applies fixes
 
-1. Copy each `rw_fixed` into the matching line of `content/packs/<mode>.txt` (find it by the English text).
-2. When a whole pack is reviewed, record the reviewer and date at the top of the pack file.
-3. Run `npm run check:content` and `npm run content`.
-4. Setting `needs_review` to false per card is on the roadmap (needs a 7th column).
+1. Save the reviewer's sheet as CSV (comma or semicolon both work).
+2. Preview: `npm run review:apply -- path\to\reviewed.csv --reviewer "Name" --dry-run`
+3. Apply: the same command without `--dry-run`. It:
+   - replaces the `rw` text of every row with `rw_fixed` filled in, in `content/packs/<mode>/*.txt`;
+   - approves those rows and every row whose `reviewer_note` starts with `ok` (also `yes`, `yego`, `nibyo`, `byiza`);
+   - appends approvals to `content/review/reviewed.txt` as `card_id|reviewer|date`.
+4. Run `npm run check:content` and `npm run content`. Approved cards now ship with `needs_review: false`.
+5. Add a line to the review log below, commit, push.
+
+Rows whose `id` no longer exists (the English text changed after the export) are listed and skipped: export again and re-review those.
 
 ## Review log
 
