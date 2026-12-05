@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { parseCsv } from '../../scripts/apply-review';
 
 test('parseCsv reads comma files with quotes, BOM and CRLF', () => {
-  const rows = parseCsv('﻿id,rw_fixed,reviewer_note\r\na,"Ni ""byiza"", cyane",ok\r\nb,,\r\n');
+  const rows = parseCsv('\uFEFFid,rw_fixed,reviewer_note\r\na,"Ni ""byiza"", cyane",ok\r\nb,,\r\n');
   assert.deepEqual(rows, [
     ['id', 'rw_fixed', 'reviewer_note'],
     ['a', 'Ni "byiza", cyane', 'ok'],

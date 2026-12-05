@@ -14,7 +14,7 @@ import { join } from 'node:path';
 import { loadReviewed, parsePacks, PACKS_DIR, REVIEWED_FILE } from './content-lib';
 
 export function parseCsv(text: string): string[][] {
-  const src = text.replace(/^﻿/, '');
+  const src = text.replace(/^\uFEFF/, '');
   // Excel in French or Kinyarwanda locales saves with ";" instead of ",".
   const firstLine = src.split(/\r?\n/, 1)[0];
   const sep = firstLine.includes(';') && !firstLine.includes(',') ? ';' : ',';
