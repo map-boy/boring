@@ -42,9 +42,9 @@ Ticked = exists in the repo and was tested in the build environment. Unticked = 
 - [x] Wake lock (fail-soft)
 - [x] Synthesised sounds; vibration via Capacitor Haptics / navigator.vibrate
 - [x] Capacitor config
-- [ ] `npx cap add android` run and android/ committed (owner machine)
+- [x] Android project generated in the release workflow (`npx cap add android`); commit android/ later only if you customise it natively
 - [ ] Debug APK built with android\gradlew.bat and installed with adb (owner machine)
-- [ ] Android launcher icons and splash generated
+- [x] Android launcher icons and splash generated (release workflow)
 - [ ] Verify haptics and wake lock inside the APK WebView
 
 ## Quality
@@ -53,7 +53,8 @@ Ticked = exists in the repo and was tested in the build environment. Unticked = 
 - [x] CI workflow, Dependabot, gitleaks
 - [x] Release workflow: builds APK + web zip and publishes a GitHub Release
 - [ ] Release signing secrets added (owner) so APKs are release-signed
-- [ ] First green CI run on GitHub (needs package-lock.json from first `npm install`)
+- [x] First green CI run on GitHub
+- [x] v0.1.0 released: debug-signed APK (4.6 MB) + web zip
 - [ ] scaffold.ps1 and android.ps1 run on Windows (not runnable in the build environment)
 - [ ] Real-group tests (5 groups)
 - [ ] TalkBack / VoiceOver pass
