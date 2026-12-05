@@ -32,9 +32,11 @@ boring/
     main.tsx     entry
     styles.css   all styles
   content/
-    packs/       card sources, one file per mode (edit here)
+    packs/       card sources, one folder per mode, batch files NN-*.txt (edit here)
+    review/      reviewed.txt: card ids approved by a Kinyarwanda reviewer
     dist/        open dataset: cards.json, cards.csv (generated)
-  scripts/       build-content, check-content, content-lib, size-report, *.ps1
+  native/        Android code copied into the generated android/ project (KeepAwake plugin)
+  scripts/       build-content, check-content, content-lib, apply-review, size-report, *.ps1
   tests/         unit tests: engine/, content/
   e2e/           Playwright tests
   public/        manifest, sw.js, icons/
@@ -66,6 +68,14 @@ boring/
 2. Room filter (`cardPool`): mixed room = all-ages only; kids present = all-ages only; kids or elders present = no couples or spicy; spicy needs the age gate.
 3. People: contract plus Safe Stop on every game screen.
 4. Honesty: the age gate says it cannot verify age.
+
+## 5b. Touch and consent (v0.2+)
+
+- Every card carries `touch` 0-3 (see CONTENT_GUIDELINES). `cardPool` caps touch per mode and room: kids or elders present → 1; adults not confirmed → 2; level 3 needs an adult card and the 18+ confirmation.
+- Game phases: ready → spin → eyes (2 s) → choose → **consent** (only if touch > 0) → card. Consent asks the asker by name, or "<name>'s partner" in couples with more than two players. Yes shows the card; Skip draws a touch-0 card of the same type with no message.
+- Two players: the room screen asks "Are you a couple?". Cards tagged `crew` (need a group) are filtered out when `playerCount === 2`.
+- Cross-session no-repeat: played card ids are saved (cap 6,000) and fed to the deck as already used; the deck falls back to unused levels, then reshuffles when a pool is exhausted.
+- Cards with a time in the text get `timer` at build time; the card shows a timer button with a gentle chime at the end.
 
 ## 6. Scaling plan
 
