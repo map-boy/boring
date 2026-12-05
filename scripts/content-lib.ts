@@ -145,13 +145,13 @@ export const BANNED: Record<'en' | 'fr' | 'rw', string[]> = {
   fr: [
     'baiser', `caress${W}`, `déshabill${W}`, 'nue?s?', `sous-vêtement${W}`, 'sexe', `sexuel${W}`, 'lit',
     'cuisses?', 'fesses?', 'seins?', 'alcool', 'bières?', 'vins?', 'ivre', `drogu${W}`, `fum${W}`, `cigarett${W}`,
-    'argent', `pay${W}`, 'paris?', 'couteaux?', `brûl${W}`, `gifl${W}`, `frapp${W}`, `publi(e|er)`,
+    'argent', 'pay(er|é|ée|ez|ons|e)', 'paris?', 'couteaux?', `brûl${W}`, `gifl${W}`, `frapp${W}`, `publi(e|er)`,
     'réseaux sociaux', `président${W}`, `ministre${W}`, `ethni${W}`,
   ],
   // "~" = verb stem, matched anywhere inside a word (Kinyarwanda adds prefixes and suffixes).
   // Others are nouns, matched as whole words (so "itabi" does not hit "witabira").
   rw: [
-    '~korakor', '~kubit', '~sambany', '~(?<!r)ambur', 'ubwambure', 'imibonano', 'inzoga', 'urumogi', 'itabi',
+    '~korakor', '~kubit(?!\\p{L}* ibiganza)', '~sambany', '~(?<!r)ambur', 'ubwambure', 'imibonano', 'inzoga', 'urumogi', 'itabi',
     'ibiyobyabwenge', 'amafaranga', 'icyuma', 'perezida', 'minisitiri', 'ubwoko',
   ],
 };

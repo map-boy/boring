@@ -1,0 +1,87 @@
+# mode: children | batch 04 | dares, medium and deep (harder challenges)
+# format: type|level|age|touch|en|fr|rw
+d|m||0|Pretend you are a sports commentator for 20 seconds while the asker runs on the spot.|Fais le commentateur sportif 20 secondes pendant que celui qui demande court sur place.|Igana umusobanuzi w'imikino amasegonda 20 mu gihe uwakubajije yiruka ahagaze.
+d|m||0|Balance a spoon on your nose for 5 seconds.|Tiens une cuillère sur ton nez pendant 5 secondes.|Shyira ikiyiko ku zuru amasegonda 5 kitagwa.
+d|m||0|Do 10 sit-ups and count them in a funny voice.|Fais 10 abdos et compte-les avec une voix drôle.|Kora imyitozo yo kwicara inshuro 10 ubare mu ijwi risekeje.
+d|m||0|Pretend you are a weather presenter showing a rainbow.|Fais le présentateur météo qui montre un arc-en-ciel.|Igana umunyamakuru w'iteganyagihe werekana umukororombya.
+d|m||0|Make a tower with 5 things in the room in 30 seconds.|Construis une tour avec 5 objets de la pièce en 30 secondes.|Ubaka umunara ukoresheje ibintu 5 biri mu cyumba mu masegonda 30.
+d|m||0|Walk with a book on your head to the door and back.|Marche avec un livre sur la tête jusqu'à la porte et reviens.|Genda ushyize igitabo ku mutwe ugere ku rugi ugaruke.
+d|m||0|Pretend you are a tiny bird singing in the morning.|Fais le petit oiseau qui chante le matin.|Igana akanyoni gato karirimba mu gitondo.
+d|m||0|Pretend to be a slow-motion football match for 15 seconds.|Fais un match de foot au ralenti pendant 15 secondes.|Igana umukino w'umupira ukinwa gahoro cyane amasegonda 15.
+d|m||0|Keep a straight face while the asker makes silly faces for 15 seconds.|Garde ton sérieux pendant que celui qui demande fait des grimaces 15 secondes.|Ntuseke mu gihe uwakubajije agukorera amasura asekeje amasegonda 15.
+d|m||0|Stare into the asker's eyes for 20 seconds without laughing.|Regarde celui qui demande dans les yeux 20 secondes sans rire.|Reba uwakubajije mu maso amasegonda 20 udasetse.
+d|m||0|Act out a scene from your favourite story without words.|Joue une scène de ton histoire préférée sans paroles.|Erekana agace k'inkuru ukunda utavuze ijambo.
+d|m||0|Pretend you are a goalkeeper saving 5 penalty kicks.|Fais le gardien de but qui arrête 5 tirs.|Igana umuzamu ufata imipira 5.
+d|m||0|Pretend you are a dinosaur looking for its lost egg.|Fais le dinosaure qui cherche son œuf perdu.|Igana dinozoro ishakisha igi ryayo ryabuze.
+d|m||0|Do a dance that uses only your eyebrows.|Fais une danse avec seulement tes sourcils.|Bina ukoresheje ingohe zawe gusa.
+d|m||0|Pretend you are walking a very naughty dog.|Fais semblant de promener un chien très désobéissant.|Igana umuntu utembereza imbwa itumvira na gato.
+d|m||0|Mime 3 jobs. The asker guesses each one.|Mime 3 métiers. Celui qui demande devine chacun.|Erekana imirimo 3 utavuga. Uwakubajije akeke buri umwe.
+d|m||0|Hop on your left foot, then your right, 5 times each.|Saute 5 fois sur le pied gauche, puis 5 fois sur le droit.|Simbuka ku kaguru k'ibumoso inshuro 5, hanyuma iburyo inshuro 5.
+d|m||0|Pretend you are a sleepy dragon guarding treasure.|Fais le dragon endormi qui garde un trésor.|Igana ikiyoka gifite ibitotsi kirinda ubutunzi.
+d|m||0|Draw a funny animal with your eyes closed, then show it.|Dessine un animal drôle les yeux fermés, puis montre-le.|Shushanya inyamaswa isekeje uhumirije, hanyuma uyerekane.
+d|m||0|Pretend you are a parrot and repeat everything the asker says for 1 round.|Fais le perroquet et répète tout ce que dit celui qui demande pendant un tour.|Igana inkware, usubiremo ibyo uwakubajije avuga byose mu cyiciro kimwe.
+d|m||0|Make a bridge with your body and hold it for 10 seconds.|Fais un pont avec ton corps et tiens 10 secondes.|Kora ikiraro n'umubiri wawe ugumemo amasegonda 10.
+d|m||0|Pretend you are an astronaut floating in space for 20 seconds.|Fais l'astronaute qui flotte dans l'espace pendant 20 secondes.|Igana umuntu ureremba mu isanzure amasegonda 20.
+d|m||0|Make your hand into a puppet and do a 20-second puppet show.|Transforme ta main en marionnette et fais un spectacle de 20 secondes.|Hindura ikiganza cyawe igipupe ukine ikinamico ry'amasegonda 20.
+d|m||0|Walk like your favourite animal and let the others guess it.|Marche comme ton animal préféré et laisse les autres deviner.|Genda nk'inyamaswa ukunda abandi bakeke iyo ari yo.
+d|m||0|Pretend you are an opera singer singing about rice and beans.|Fais le chanteur d'opéra qui chante le riz et les haricots.|Igana umuririmbyi uririmba ku muceri n'ibishyimbo.
+d|m||0|Do 5 push-ups against the wall and roar after each one.|Fais 5 pompes contre le mur et rugis après chacune.|Sunika urukuta inshuro 5, nyuma ya buri imwe utontome nk'intare.
+d|m||0|Play rock, paper, scissors with the asker. Best of three.|Joue à pierre-feuille-ciseaux avec celui qui demande. En trois manches.|Kina "ibuye, urupapuro, umukasi" n'uwakubajije. Utsinda kabiri aratsinze.
+d|m||0|Pretend to be a toy that needs new batteries.|Fais le jouet qui a besoin de nouvelles piles.|Igana igikinisho gikeneye amabuye mashya.
+d|m||0|Do a silly walk until the asker laughs.|Marche d'une façon rigolote jusqu'à ce que celui qui demande rie.|Genda mu buryo busekeje kugeza uwakubajije asetse.
+d|m||0|Count to 20 while patting your head and rubbing your tummy.|Compte jusqu'à 20 en tapotant ta tête et en frottant ton ventre.|Bara kugeza kuri 20 ukomanga umutwe kandi uzunguza inda.
+d|m||0|Pretend you are a cow learning to dance.|Fais la vache qui apprend à danser.|Igana inka yiga kubyina.
+d|m||0|Make the sound of 5 different animals in a row.|Fais le cri de 5 animaux différents à la suite.|Kora amajwi y'inyamaswa 5 zitandukanye zikurikirana.
+d|m||0|Pretend you are a referee and blow an imaginary whistle 3 times.|Fais l'arbitre et siffle 3 fois avec un sifflet imaginaire.|Igana umusifuzi uvuza ifirimbi y'ibihimbano inshuro 3.
+d|m||1|Do a secret high-five routine with the asker: up, down, side, side.|Faites un tope-là secret : haut, bas, côté, côté.|Mukubitane ibiganza mu buryo bw'ibanga n'uwakubajije: hejuru, hasi, iruhande, iruhande.
+d|m||0|Pretend you are a tiny mouse sneaking past a sleeping cat.|Fais la petite souris qui passe devant un chat endormi.|Igana imbeba nto inyura iruhande rw'injangwe isinziriye.
+d|m||0|Do a tongue twister three times fast: "red lorry, yellow lorry".|Dis 3 fois vite : « Les chaussettes de l'archiduchesse ».|Vuga vuba inshuro 3: "Kamere yararamye karamarara".
+d|d||0|Stand on one leg with your arms out for 30 seconds.|Tiens sur une jambe, bras écartés, pendant 30 secondes.|Hagarara ku kaguru kamwe urambuye amaboko amasegonda 30.
+d|d||0|Do 20 jumping jacks without stopping.|Fais 20 sauts écartés sans t'arrêter.|Simbuka urambura amaboko inshuro 20 utaruhuka.
+d|d||0|Sing a whole song from start to end in front of everyone.|Chante une chanson entière devant tout le monde.|Ririmba indirimbo yose kuva itangiye kugeza irangiye imbere ya bose.
+d|d||0|Hold a plank for 30 seconds while everyone counts.|Tiens la planche 30 secondes pendant que tout le monde compte.|Rambura umubiri hasi amasegonda 30 abandi bose babara.
+d|d||0|Act out a whole day, from waking up to sleeping, in 1 minute.|Mime une journée entière, du réveil au coucher, en 1 minute.|Erekana umunsi wose, kuva ukangutse kugeza uryamye, mu munota 1.
+d|d||0|Dance with no music for 1 minute.|Danse sans musique pendant 1 minute.|Bina nta muziki mu munota 1.
+d|d||0|Do 10 frog jumps around the room.|Fais 10 sauts de grenouille autour de la pièce.|Simbuka nk'igikeri inshuro 10 uzenguruka icyumba.
+d|d||0|Keep a serious face for 30 seconds while everyone tries to make you laugh.|Reste sérieux 30 secondes pendant que tout le monde essaie de te faire rire.|Ntuseke amasegonda 30 mu gihe abandi bose bagerageza kugusetsa.
+d|d||0|Build the tallest tower you can with cups or books in 1 minute.|Construis la plus haute tour possible avec des gobelets ou des livres en 1 minute.|Ubaka umunara muremure ushoboye ukoresheje ibikombe cyangwa ibitabo mu munota 1.
+d|d||0|Teach the group a dance move and lead them for 30 seconds.|Apprends un pas de danse au groupe et dirige-le 30 secondes.|Igisha itsinda intambwe y'imbyino ubayobore amasegonda 30.
+d|d||0|Play a game of statues with everyone for 1 minute: you are the leader.|Joue aux statues avec tout le monde pendant 1 minute : tu es le chef.|Kina umukino w'amashusho na bose mu munota 1: ni wowe muyobozi.
+d|d||0|Do a puppet show with your socks for 1 minute.|Fais un spectacle de marionnettes avec tes chaussettes pendant 1 minute.|Kina ikinamico ry'ibipupe ukoresheje amasogisi mu munota 1.
+d|d||0|Speak in a whisper until your next turn.|Parle en chuchotant jusqu'à ton prochain tour.|Vuga wongorera kugeza igihe uzongera gukina.
+d|d||0|Walk around the room on your knees like a short giant.|Marche à genoux autour de la pièce comme un géant tout petit.|Zenguruka icyumba ugenda ku mavi nk'igihangange kigufi.
+d|d||0|Do your best impression of someone in this room. Others guess who.|Imite quelqu'un ici. Les autres devinent qui.|Igana umuntu uri muri iki cyumba. Abandi bakeke uwo ari we.
+d|d||0|Let someone give you a silly hairstyle and keep it until the end of the game.|Laisse quelqu'un te faire une coiffure rigolote et garde-la jusqu'à la fin.|Reka umuntu agusokoze mu buryo busekeje, ugumane uwo musatsi kugeza umukino urangiye.
+d|d||0|Draw a portrait of the asker in 1 minute and show it.|Dessine le portrait de celui qui demande en 1 minute et montre-le.|Shushanya ishusho y'uwakubajije mu munota 1 uyerekane.
+d|d||0|Hop around the whole room on one foot.|Fais le tour de la pièce à cloche-pied.|Zenguruka icyumba cyose usimbuka ku kaguru kamwe.
+d|d||0|Pretend to be a TV presenter announcing everyone's names like stars.|Fais le présentateur télé qui annonce le nom de chacun comme une star.|Igana umunyamakuru wa televiziyo uvuga amazina ya buri wese nk'ibyamamare.
+d|d||0|Do 10 squats while holding a pillow over your head.|Fais 10 flexions en tenant un coussin au-dessus de ta tête.|Icara uhaguruke inshuro 10 ufashe umusego hejuru y'umutwe.
+d|d||0|Make up a song about the asker and sing it.|Invente une chanson sur celui qui demande et chante-la.|Hangira uwakubajije indirimbo uyiririmbe.
+d|d||0|Walk heel to toe in a straight line with your eyes closed for 10 steps.|Marche talon contre orteils en ligne droite, les yeux fermés, 10 pas.|Genda ukurikiranya ibirenge ku murongo ugororotse uhumirije intambwe 10.
+d|d||0|Act like a statue that slowly comes alive.|Fais la statue qui prend vie lentement.|Igana ishusho igenda iba nzima buhoro buhoro.
+d|d||0|Lead the group in a clapping game for 30 seconds.|Dirige le groupe dans un jeu de mains pendant 30 secondes.|Yobora itsinda mu mukino wo gukoma amashyi amasegonda 30.
+d|d||0|Do the chicken dance with full sounds for 30 seconds.|Fais la danse des poussins avec les bruits pendant 30 secondes.|Bina nk'inkoko ukore n'amajwi yayo amasegonda 30.
+d|d||0|Balance a book on your head while sitting down and standing up 3 times.|Tiens un livre sur la tête en t'asseyant et en te levant 3 fois.|Shyira igitabo ku mutwe wicare uhaguruke inshuro 3 kitaguye.
+d|d||0|Pretend you are a famous chef and present an imaginary cake to everyone.|Fais le grand chef qui présente un gâteau imaginaire à tout le monde.|Igana umutetsi w'icyamamare werekana bose agatsima k'ibihimbano.
+d|d||0|Play a mirror game with the asker for 30 seconds: they lead, you copy.|Jouez au miroir 30 secondes : celui qui demande mène, tu copies.|Kina umukino w'indorerwamo n'uwakubajije amasegonda 30: ayobora, wowe ukigana.
+d|d||1|Give a big hug to someone who wants one, or a double high five.|Fais un gros câlin à quelqu'un qui le veut, ou un double tope-là.|Hobera cyane umuntu ubishaka, cyangwa mukubitane ibiganza byombi hejuru.
+d|d||0|Keep a cushion between your knees and hop 5 times.|Garde un coussin entre tes genoux et saute 5 fois.|Fata umusego hagati y'amavi usimbuke inshuro 5.
+d|d||0|Do a slow-motion race against the asker to the door.|Fais une course au ralenti contre celui qui demande jusqu'à la porte.|Siganwa gahoro cyane n'uwakubajije mugana ku rugi.
+d|d||0|Draw a picture with your other hand and let the others guess what it is.|Dessine avec ton autre main et laisse les autres deviner.|Shushanya ukoresheje ikindi kiganza abandi bakeke icyo ari cyo.
+d|d||0|Sing everything you say until your next turn.|Chante tout ce que tu dis jusqu'à ton prochain tour.|Ririmba ibyo uvuga byose kugeza igihe uzongera gukina.
+d|d||0|Do an animal parade: 5 animals, one after another, 5 seconds each.|Fais un défilé de 5 animaux, l'un après l'autre, 5 secondes chacun.|Kora akarasisi k'inyamaswa 5, imwe ikurikira indi, amasegonda 5 buri imwe.
+d|d||0|Wear a funny hat made of paper until the end of the game.|Porte un chapeau rigolo en papier jusqu'à la fin du jeu.|Ambara ingofero isekeje y'urupapuro kugeza umukino urangiye.
+d|d||0|Lead everyone in 10 jumping jacks, counting loudly.|Fais faire 10 sauts écartés à tout le monde en comptant fort.|Yobora bose basimbuke inshuro 10 urambura amaboko ubara mu ijwi riranguruye.
+d|d||0|Walk across the room with a cup of water on a plate without spilling.|Traverse la pièce avec un gobelet d'eau sur une assiette sans renverser.|Genda hakurya y'icyumba ufite igikombe cy'amazi ku isahani utamennye.
+d|d||0|Pretend to be a crying baby, then a laughing baby, then a sleeping baby.|Fais le bébé qui pleure, puis qui rit, puis qui dort.|Igana uruhinja rurira, hanyuma ruseka, hanyuma rusinziriye.
+d|d||0|Play "Simon says" with everyone for 1 minute. You are Simon.|Joue à « Jacques a dit » avec tout le monde pendant 1 minute. Tu es Jacques.|Kina umukino wa "Simoni aravuze" na bose mu munota 1. Ni wowe Simoni.
+d|d||0|Hold a wall sit like an invisible chair for 30 seconds.|Assieds-toi contre le mur sur une chaise invisible pendant 30 secondes.|Icara ku ntebe itagaragara wegamiye urukuta amasegonda 30.
+d|d||0|Do a fashion show with 3 things from the room.|Fais un défilé de mode avec 3 objets de la pièce.|Kora imurika ry'imideli ukoresheje ibintu 3 biri mu cyumba.
+d|d||0|Do a drum solo on the table for 20 seconds.|Fais un solo de tambour sur la table pendant 20 secondes.|Vuza ingoma ku meza wenyine amasegonda 20.
+d|d||0|Be a statue in a funny pose until someone laughs.|Fais la statue dans une pose drôle jusqu'à ce que quelqu'un rie.|Hagarara nk'ishusho mu buryo busekeje kugeza umuntu asetse.
+d|d||0|Do 3 forward rolls on a soft place, or 3 slow spins if there is no space.|Fais 3 roulades sur un endroit doux, ou 3 tours lents s'il n'y a pas de place.|Kora ibirunduka 3 ahantu horoshye, cyangwa uzunguruke gahoro inshuro 3 niba nta mwanya.
+d|d||0|Play "hot and cold" to help the asker find an object you hid.|Joue à « chaud ou froid » pour aider celui qui demande à trouver un objet caché.|Kina "birashyushye cyangwa birakonje" ufashe uwakubajije kubona ikintu wahishe.
+d|d||0|Pretend you are giving a cooking lesson to a goat.|Fais semblant de donner un cours de cuisine à une chèvre.|Igana umuntu wigisha ihene guteka.
+d|d||0|Walk like a model, then like a robot, then like a duck.|Marche comme un mannequin, puis comme un robot, puis comme un canard.|Genda nk'umunyamideli, hanyuma nka robo, hanyuma nk'imbata.
+d|d||0|Do a conga line around the room and invite everyone to join.|Fais une chenille autour de la pièce et invite tout le monde.|Kora umurongo w'imbyino uzenguruka icyumba utumire buri wese.
+d|d||0|Pretend to be a waiter and take everyone's silly food order.|Fais le serveur et prends la commande rigolote de chacun.|Igana umuseriveri wakira ibyo buri wese atumiza bisekeje.

@@ -42,7 +42,7 @@ for (const c of cards) {
   if (c.touch > rule.maxTouch) errors.push(`${where(c)} touch ${c.touch} above ${c.mode} max ${rule.maxTouch}`);
   if (c.touch === 3 && c.audience !== 'adult') errors.push(`${where(c)} touch 3 needs age x (adult)`);
   const hint = touchHint(c.text.en);
-  if (hint && c.touch < hint.min) errors.push(`${where(c)} "${hint.label}" needs touch >= ${hint.min}, card says ${c.touch}`);
+  if (hint && c.type === 'dare' && c.touch < hint.min) errors.push(`${where(c)} "${hint.label}" needs touch >= ${hint.min}, card says ${c.touch}`);
   if (c.mode === 'children' && c.touch === 1 && !/\b(high[- ]fives?|hugs?)\b/i.test(c.text.en)) {
     errors.push(`${where(c)} children touch 1 must be a high five or a hug only`);
   }

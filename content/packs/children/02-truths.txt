@@ -1,0 +1,75 @@
+# mode: children | batch 02 | truths, medium and deep
+# format: type|level|age|touch|en|fr|rw
+t|m||0|What is something you did that made your parents proud?|Qu'as-tu fait qui a rendu tes parents fiers ?|Ni iki wakoze cyashimishije ababyeyi bawe?
+t|m||0|Which friend would you take on a trip to the moon?|Quel ami emmènerais-tu sur la lune ?|Ni iyihe nshuti wajyana mu rugendo ku kwezi?
+t|m||0|What is the funniest thing your little brother or sister ever did?|Quelle est la chose la plus drôle faite par ton petit frère ou ta petite sœur ?|Ni ikihe kintu gisekeje murumuna wawe yigeze akora?
+t|m||0|What is the funniest thing you ever wore to look cool?|Quelle est la chose la plus drôle que tu as portée pour faire cool ?|Ni iki gisekeje wigeze wambara ushaka kugaragara neza?
+t|m||0|Have you ever fallen asleep somewhere funny? Where?|T'es-tu déjà endormi dans un endroit drôle ? Où ?|Wigeze usinzirira ahantu hasekeje? Ni he?
+t|m||0|What is something you are really good at but nobody knows?|Dans quoi es-tu très fort sans que personne le sache ?|Ni ikihe kintu uzi gukora neza cyane ariko ntawe ubizi?
+t|m||0|What is a word you used to say wrong when you were little?|Quel mot disais-tu mal quand tu étais petit ?|Ni irihe jambo wavugaga nabi ukiri muto?
+t|m||0|What would you do if you won a big prize at school?|Que ferais-tu si tu gagnais un grand prix à l'école ?|Wakora iki uramutse utsindiye igihembo kinini ku ishuri?
+t|m||0|Who is the funniest person in your family, and what do they do?|Qui est le plus drôle de ta famille, et que fait-il ?|Ni nde usetsa kurusha abandi mu muryango wawe, kandi akora iki?
+t|m||0|What is the strangest thing you ever found on the ground?|Quelle est la chose la plus étrange que tu aies trouvée par terre ?|Ni ikihe kintu kidasanzwe wigeze utoragura hasi?
+t|m||0|Have you ever had a fight with your best friend? How did you fix it?|T'es-tu déjà disputé avec ton meilleur ami ? Comment vous êtes-vous réconciliés ?|Wigeze utongana n'inshuti yawe magara? Mwiyunze mute?
+t|m||0|What is a sound that scares you a little?|Quel bruit te fait un peu peur ?|Ni irihe jwi rigutera ubwoba buke?
+t|m||0|What did you do on the best holiday you remember?|Qu'as-tu fait pendant les meilleures vacances dont tu te souviens ?|Wakoze iki mu biruhuko byiza kurusha ibindi wibuka?
+t|m||0|If you could swap lives with an animal for a day, which one?|Si tu pouvais échanger ta vie avec un animal pour un jour, lequel ?|Uramutse ushobora kubaho nk'inyamaswa umunsi umwe, yaba iyihe?
+t|m||0|What is the hardest thing you ever learned to do?|Quelle est la chose la plus dure que tu aies apprise ?|Ni ikihe kintu kigoye kurusha ibindi wigeze wiga gukora?
+t|m||0|What is the silliest thing you believed when you were small?|Quelle est la chose la plus bête que tu croyais petit ?|Ni ikihe kintu gisekeje wemeraga ukiri muto?
+t|m||0|What do you do when you cannot fall asleep?|Que fais-tu quand tu n'arrives pas à dormir ?|Ukora iki iyo udashobora gusinzira?
+t|m||0|What would your perfect lunch box have inside?|Que contiendrait ta boîte à goûter parfaite ?|Agasanduku k'ibiryo byawe byiza kaba karimo iki?
+t|m||0|Have you ever made a wish on something? What did you wish?|As-tu déjà fait un vœu ? Qu'as-tu souhaité ?|Wigeze wifuza ikintu ukagisaba mu mutima? Wifuje iki?
+t|m||0|What is a promise you made and kept?|Quelle promesse as-tu faite et tenue ?|Ni irihe sezerano watanze ukaryubahiriza?
+t|m||0|What is the best thing about being the age you are now?|Quelle est la meilleure chose à ton âge ?|Ni ikihe kintu cyiza kurusha ibindi ku myaka ufite ubu?
+t|m||0|What would you do to cheer up a sad friend?|Que ferais-tu pour consoler un ami triste ?|Wakora iki ngo ushimishe inshuti ibabaye?
+t|m||0|What is a story your family loves to tell about you?|Quelle histoire ta famille aime raconter sur toi ?|Ni iyihe nkuru umuryango wawe ukunda kuvuga kuri wowe?
+t|m||0|If you could stay up all night once, what would you do?|Si tu pouvais rester debout toute une nuit, que ferais-tu ?|Uramutse wemerewe kurara utaryamye rimwe, wakora iki?
+t|m||0|What is your favourite memory with your grandparents?|Quel est ton meilleur souvenir avec tes grands-parents ?|Ni uruhe rwibutso ukunda kurusha izindi mwagiranye na ba sogokuru?
+t|m||0|Have you ever pretended to be a teacher? What did you teach?|As-tu déjà joué au maître ? Qu'as-tu enseigné ?|Wigeze wigira nka mwarimu? Wigishije iki?
+t|m||0|What is the best thing you ever built or made?|Quelle est la meilleure chose que tu aies construite ou fabriquée ?|Ni ikihe kintu cyiza kurusha ibindi wigeze wubaka cyangwa ukora?
+t|m||0|Which grown-up job would you try for one day?|Quel métier d'adulte essaierais-tu pour un jour ?|Ni uwuhe murimo w'abakuru wagerageza umunsi umwe?
+t|m||0|What is something that always makes you giggle?|Qu'est-ce qui te fait toujours glousser ?|Ni iki gihora kigutera guseka?
+t|m||0|Have you ever been chased by an animal? What happened?|As-tu déjà été poursuivi par un animal ? Que s'est-il passé ?|Wigeze wirukanwa n'inyamaswa? Byagenze bite?
+t|m||0|What is the kindest thing you did this week?|Quelle est la plus gentille chose que tu as faite cette semaine ?|Ni ikihe gikorwa cyiza kurusha ibindi wakoze muri iki cyumweru?
+t|m||0|What do you think your pet or a pet you know thinks about all day?|À quoi pense ton animal toute la journée selon toi ?|Utekereza ko itungo ryawe ritekereza iki umunsi wose?
+t|d||0|What makes you feel safe at night?|Qu'est-ce qui te rassure la nuit ?|Ni iki gituma wumva utekanye nijoro?
+t|d||0|When did you feel left out, and what helped?|Quand t'es-tu senti mis à l'écart, et qu'est-ce qui t'a aidé ?|Ni ryari wumvise uhejwe, kandi ni iki cyagufashije?
+t|d||0|Who do you tell first when something good happens?|À qui le dis-tu en premier quand il arrive quelque chose de bien ?|Ni nde ubwira mbere iyo hari ikintu cyiza cyakubayeho?
+t|d||0|What is something you wish grown-ups understood about kids?|Qu'aimerais-tu que les adultes comprennent sur les enfants ?|Ni iki wifuza ko abakuru bumva ku bana?
+t|d||0|When did you say sorry even though it was hard?|Quand t'es-tu excusé alors que c'était difficile ?|Ni ryari wasabye imbabazi n'ubwo byari bigoye?
+t|d||0|What is the best thing about your family?|Quelle est la meilleure chose dans ta famille ?|Ni ikihe kintu cyiza kurusha ibindi ku muryango wawe?
+t|d||0|What do you want to be really good at when you are older?|Dans quoi veux-tu être très fort plus tard ?|Ni iki wifuza kuzaba uzi gukora neza cyane nukura?
+t|d||0|When did you help someone without being asked?|Quand as-tu aidé quelqu'un sans qu'on te le demande ?|Ni ryari wafashije umuntu utabisabwe?
+t|d||0|What do you do when you feel angry inside?|Que fais-tu quand tu te sens en colère à l'intérieur ?|Ukora iki iyo wumva urakaye imbere muri wowe?
+t|d||0|What is a dream you have for your family?|Quel rêve as-tu pour ta famille ?|Ni izihe nzozi ufitiye umuryango wawe?
+t|d||0|Who is someone you would like to thank, and why?|Qui aimerais-tu remercier, et pourquoi ?|Ni nde wifuza gushimira, kandi kubera iki?
+t|d||0|What makes a good brother or sister?|Qu'est-ce qui fait un bon frère ou une bonne sœur ?|Ni iki kiranga umuvandimwe mwiza?
+t|d||0|When did you feel really proud of a friend?|Quand as-tu été vraiment fier d'un ami ?|Ni ryari watewe ishema cyane n'inshuti yawe?
+t|d||0|What would you do if you saw someone being teased?|Que ferais-tu si tu voyais quelqu'un se faire taquiner méchamment ?|Wakora iki uramutse ubonye umuntu ukwenwa?
+t|d||0|What is the best thing a teacher ever did for you?|Quelle est la meilleure chose qu'un enseignant ait faite pour toi ?|Ni ikihe kintu cyiza kurusha ibindi mwarimu yigeze agukorera?
+t|d||0|What is something that is hard for you, but you keep trying?|Qu'est-ce qui est dur pour toi mais que tu continues d'essayer ?|Ni ikihe kintu kikugora ariko ugakomeza kugerageza?
+t|d||0|How do you know someone loves you?|Comment sais-tu que quelqu'un t'aime ?|Umenya ute ko umuntu agukunda?
+t|d||0|What would make the world a happier place?|Qu'est-ce qui rendrait le monde plus heureux ?|Ni iki cyatuma isi irushaho kwishima?
+t|d||0|What is a time you were brave even though you were scared?|Quand as-tu été courageux même avec la peur ?|Ni ryari wagize ubutwari n'ubwo wari ufite ubwoba?
+t|d||0|What is the best way to make a new friend?|Quelle est la meilleure façon de se faire un nouvel ami ?|Ni ubuhe buryo bwiza bwo kubona inshuti nshya?
+t|d||0|What is one thing you love about yourself?|Qu'aimes-tu chez toi ?|Ni ikihe kintu kimwe ukunda kuri wowe?
+t|d||0|What do you hope you will remember about today?|De quoi espères-tu te souvenir aujourd'hui ?|Ni iki wifuza kuzibuka kuri uyu munsi?
+t|d||0|What is the nicest thing you could do for your parents?|Quelle est la plus belle chose que tu pourrais faire pour tes parents ?|Ni ikihe kintu cyiza kurusha ibindi wakorera ababyeyi bawe?
+t|d||0|When did someone forgive you, and how did it feel?|Quand quelqu'un t'a-t-il pardonné, et qu'as-tu ressenti ?|Ni ryari umuntu yakubabariye, kandi wumvise umeze ute?
+t|d||0|What do you think makes a person kind?|Qu'est-ce qui rend une personne gentille selon toi ?|Utekereza ko ari iki gituma umuntu agira neza?
+t|d||0|What is a job you would do to help people?|Quel métier ferais-tu pour aider les gens ?|Ni uwuhe murimo wakora ngo ufashe abantu?
+t|d||0|What is something you learned from a mistake?|Qu'as-tu appris d'une erreur ?|Ni iki wize ku ikosa wakoze?
+t|d||0|What is one wish you have for everyone in this room?|Quel souhait as-tu pour toutes les personnes ici ?|Ni ikihe cyifuzo ufitiye abari muri iki cyumba bose?
+t|d||0|Which grown-up in your life is a real hero to you?|Quel adulte de ta vie est un vrai héros pour toi ?|Ni uwuhe muntu mukuru mu buzima bwawe ubona ari intwari nyayo?
+t|d||0|What do you feel when someone shares with you?|Que ressens-tu quand quelqu'un partage avec toi ?|Wumva umeze ute iyo umuntu agusangije?
+t|d||0|What is a place where you feel calm?|Dans quel endroit te sens-tu calme ?|Ni ahantu he wumva utuje?
+t|d||0|If you could give one present to your country, what would it be?|Si tu pouvais offrir un cadeau à ton pays, lequel ?|Uramutse ushobora guha igihugu cyawe impano imwe, yaba iyihe?
+t|d||0|What is something you want to say to your future self?|Que veux-tu dire à toi dans le futur ?|Ni iki wifuza kubwira wowe w'ejo hazaza?
+t|d||0|Why do people need friends, do you think?|Pourquoi a-t-on besoin d'amis, à ton avis ?|Utekereza ko abantu bakenera inshuti kubera iki?
+t|d||0|When did you feel that someone really listened to you?|Quand as-tu senti que quelqu'un t'écoutait vraiment ?|Ni ryari wumvise ko umuntu yakumvise by'ukuri?
+t|d||0|What do you do to make a sad day better?|Que fais-tu pour rendre une journée triste meilleure ?|Ukora iki ngo umunsi mubi ube mwiza?
+t|d||0|What is a rule you would make for the whole world?|Quelle règle ferais-tu pour le monde entier ?|Ni irihe tegeko washyiraho ku isi yose?
+t|d||0|What is the best hug you ever got, and from whom?|Quel est le meilleur câlin que tu aies reçu, et de qui ?|Ni uwuhe muhoberano mwiza kurusha iyindi wigeze uhabwa, kandi n'uwuhe muntu?
+t|d||0|What would you like to learn from the oldest person you know?|Qu'aimerais-tu apprendre de la personne la plus âgée que tu connais ?|Ni iki wifuza kwigira ku muntu ukuze kurusha abandi uzi?
+t|d||0|What makes you feel brave enough to try new things?|Qu'est-ce qui te donne le courage d'essayer de nouvelles choses ?|Ni iki gituma ugira ubutwari bwo kugerageza ibintu bishya?
+t|d||0|What is something you are thankful for today?|Pour quoi es-tu reconnaissant aujourd'hui ?|Ni iki ushimira uyu munsi?
