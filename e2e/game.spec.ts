@@ -285,3 +285,17 @@ test('challenge: a missing prop is never asked for again', async ({ page }) => {
   }
   await expect(page.locator('.challenge-title')).toBeVisible();
 });
+
+test('challenge: steps are shown, then fold when the clock starts', async ({ page }) => {
+  await setup(page, ['Aline', 'Eric']);
+  await toChoice(page);
+  await page.locator('.btn.challenge').click();
+  await acceptChallenge(page);
+  const steps = page.locator('.challenge-steps li');
+  await expect(steps.first()).toBeVisible();
+  expect(await steps.count()).toBeGreaterThanOrEqual(3);
+  await page.locator('.challenge-clock').click();
+  await expect(steps.first()).toBeHidden();
+  await page.locator('.challenge-steps summary').click();
+  await expect(steps.first()).toBeVisible();
+});

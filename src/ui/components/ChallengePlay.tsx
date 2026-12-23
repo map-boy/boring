@@ -29,6 +29,7 @@ export function ChallengePlay({ challenge: c, names, paused, randomInt, onSkip, 
   const [running, setRunning] = useState(false);
   const [result, setResult] = useState('');
   const [forfeit, setForfeit] = useState<string | null>(null);
+  const [showSteps, setShowSteps] = useState(true);
 
   useEffect(() => {
     if (!running || paused) return;
@@ -64,6 +65,16 @@ export function ChallengePlay({ challenge: c, names, paused, randomInt, onSkip, 
           </div>
           <h1 className="challenge-title">{c.title[settings.lang]}</h1>
           <p className="card-text">{c.how[settings.lang]}</p>
+          {c.steps && (
+            <details className="challenge-steps" open={showSteps} onToggle={(e) => setShowSteps(e.currentTarget.open)}>
+              <summary>{t('challenge.steps')}</summary>
+              <ol>
+                {c.steps[settings.lang].map((s) => (
+                  <li key={s}>{s}</li>
+                ))}
+              </ol>
+            </details>
+          )}
           {c.props.length > 0 && (
             <p className="challenge-props">
               <strong>{t('challenge.need')}</strong> {c.props.map((p) => t(`challenge.prop.${p}`)).join(', ')}
@@ -92,6 +103,8 @@ export function ChallengePlay({ challenge: c, names, paused, randomInt, onSkip, 
             className="btn challenge-clock"
             onClick={() => {
               if (left === 0) setLeft(c.seconds);
+              // Playing now: fold the steps so the clock and buttons stay close.
+              if (!running) setShowSteps(false);
               setRunning(!running);
             }}
           >

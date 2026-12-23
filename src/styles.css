@@ -191,3 +191,10 @@ input, select {
 .challenge-clock { font-variant-numeric: tabular-nums; }
 .challenge-result { align-items: center; text-align: center; }
 .challenge-cheer { font-size: 3rem; margin: 0; }
+.challenge-steps { margin: 0.8rem 0 0; text-align: left; }
+.challenge-steps summary { min-height: 44px; display: flex; align-items: center; font-weight: 700; cursor: pointer; }
+.challenge-steps summary::after { content: '+'; margin-left: auto; font-size: 1.4rem; line-height: 1; }
+.challenge-steps[open] summary::after { content: '\2212'; }
+.challenge-steps summary:focus-visible { outline: 3px solid var(--dare); outline-offset: 2px; border-radius: 8px; }
+.challenge-steps ol { margin: 0; padding-left: 1.4rem; font-size: 1rem; line-height: 1.45; font-weight: 400; }
+.challenge-steps li + li { margin-top: 0.45rem; }

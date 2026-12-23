@@ -201,5 +201,10 @@
   "challenge.prop.toilet_paper": "toilet paper",
   "challenge.prop.straw": "a straw",
   "challenge.prop.headphones": "headphones",
-  "challenge.prop.hairbrush": "a comb or brush"
+  "challenge.prop.hairbrush": "a comb or brush",
+  "challenge.steps": "Step by step",
+  "challenge.prop.string": "string",
+  "challenge.prop.spoon": "spoons",
+  "challenge.prop.snacks": "small snacks",
+  "challenge.prop.caps": "bottle caps"
 }

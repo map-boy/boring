@@ -38,6 +38,19 @@ test('challenge texts pass the content limits in every language', () => {
       const hits = bannedHits(`${title}. ${how}`, lang);
       if (hits.length) problems.push(`${c.id} ${lang}: banned ${hits.join(', ')}`);
     }
+    if (c.steps) {
+      const count = c.steps.en.length;
+      if (count < 3 || count > 5) problems.push(`${c.id}: ${count} steps`);
+      for (const lang of LANGS) {
+        if (c.steps[lang]?.length !== count) problems.push(`${c.id} ${lang}: number of steps differs from English`);
+        for (const s of c.steps[lang] ?? []) {
+          if (!s || [...s].length > MAX_CHARS) problems.push(`${c.id} ${lang}: step length ${[...s].length}`);
+          const bad = bannedHits(s, lang);
+          if (bad.length) problems.push(`${c.id} ${lang}: banned ${bad.join(', ')} in a step`);
+          if (lang === 'en' && (touchHint(s)?.min ?? 0) > c.touch) problems.push(`${c.id}: a step needs touch ${touchHint(s)?.min}`);
+        }
+      }
+    }
     const hint = touchHint(c.how.en);
     if (hint && c.touch < hint.min) problems.push(`${c.id}: "${hint.label}" needs touch >= ${hint.min}, has ${c.touch}`);
     if (OUTSIDERS_IN_DARE.test(c.how.en)) problems.push(`${c.id}: involves outsiders`);

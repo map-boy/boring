@@ -33,7 +33,7 @@ Ticked = exists in the repo and was tested in the build environment. Unticked = 
 - [x] Pack format, builder, checker, CSV export
 - [x] 420 cards (30 truths + 30 dares x 7 modes), en + fr + rw
 - [x] 3,234 cards: shy/boys/girls/couples 500+, elders/children/18+ 400+; targets enforced in CI
-- [x] 45 two-player challenges (rw, en, fr) with room safety filters
+- [x] 77 two-player challenges with step-by-step instructions (rw, en, fr) with room safety filters
 - [ ] Kinyarwanda challenges reviewed
 - [ ] Kinyarwanda UI strings reviewed
 - [ ] Kinyarwanda cards reviewed

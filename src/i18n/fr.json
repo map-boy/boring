@@ -201,5 +201,10 @@
   "challenge.prop.toilet_paper": "du papier toilette",
   "challenge.prop.straw": "une paille",
   "challenge.prop.headphones": "un casque",
-  "challenge.prop.hairbrush": "un peigne ou une brosse"
+  "challenge.prop.hairbrush": "un peigne ou une brosse",
+  "challenge.steps": "Étape par étape",
+  "challenge.prop.string": "de la ficelle",
+  "challenge.prop.spoon": "des cuillères",
+  "challenge.prop.snacks": "de petites choses à manger",
+  "challenge.prop.caps": "des bouchons de bouteille"
 }

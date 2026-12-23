@@ -11,6 +11,7 @@ export type ChallengeCategory = (typeof CHALLENGE_CATEGORIES)[number];
 export const PROPS = [
   'water', 'towel', 'phone', 'music', 'paper', 'pen', 'newspaper', 'cups', 'cushion', 'book', 'mattress',
   'scarf', 'balloon', 'socks', 'biscuit', 'toilet_paper', 'straw', 'headphones', 'hairbrush',
+  'string', 'spoon', 'snacks', 'caps',
 ] as const;
 export type Prop = (typeof PROPS)[number];
 
@@ -33,6 +34,8 @@ export interface Challenge {
   romantic?: boolean;
   title: Record<Lang, string>;
   how: Record<Lang, string>;
+  /** Full instructions: 3 to 5 short steps, the same number in every language. */
+  steps?: Record<Lang, string[]>;
   needs_review: boolean;
 }
 
