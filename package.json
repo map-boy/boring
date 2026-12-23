@@ -25,7 +25,7 @@
     "ci": "npm run check:content && npm run typecheck && npm run lint && npm test && npm run build && npm run size"
   },
   "dependencies": {
-    "@capacitor/android": "^8.0.0",
+    "@capacitor/android": "^8.7.1",
     "@capacitor/core": "^8.0.0",
     "@capacitor/haptics": "^8.0.0",
     "react": "^19.2.0",
