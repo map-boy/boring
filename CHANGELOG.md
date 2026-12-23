@@ -4,6 +4,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versions: [Sem
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-23
+
 ### Added
 - Challenges: a third choice beside Truth and Dare. 80 two-player mini-challenges (try not to laugh, spin and balance, move together, silly skills, do you get me, closer) in Kinyarwanda, English and French.
 - "Step by step" on every challenge: how to set up, how to do it, how to win and how to make it harder.
