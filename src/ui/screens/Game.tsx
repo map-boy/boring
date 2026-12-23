@@ -1,5 +1,6 @@
 // One game session. Phases per round:
 // ready -> (spin) -> eyes (2 s) -> choose truth/dare -> [consent if touch] -> card -> ready ...
+// Third choice: challenge (ChallengePlay handles its own consent, clock and result).
 // Safe Stop is reachable from every phase. Touch cards first ask the other person
 // "Is this okay?"; Skip swaps the card for a no-touch one with no comment.
 import { useEffect, useMemo, useRef, useState } from 'react';
@@ -7,11 +8,15 @@ import { loadSeen, saveSeen } from '../../platform/storage';
 import { useApp } from '../context';
 import { Spinner } from '../components/Spinner';
 import { Modal } from '../components/Modal';
+import { ChallengePlay } from '../components/ChallengePlay';
+import challengesData from '../../../content/challenges/challenges.json';
 import {
   MODE_RULES,
   cardPool,
+  challengePool,
   cryptoSource,
   drawCard,
+  drawChallenge,
   levelForRound,
   newDeckState,
   newTurnState,
@@ -19,7 +24,9 @@ import {
   spinDuration,
   type Card,
   type CardType,
+  type Challenge,
   type Player,
+  type Prop,
   type RoomOptions,
   type Turn,
   type TurnState,
@@ -27,7 +34,8 @@ import {
 import { fx } from '../../platform/feedback';
 import { keepAwake } from '../../platform/wakeLock';
 
-type Phase = 'ready' | 'spin' | 'eyes' | 'choose' | 'consent' | 'card';
+type Phase = 'ready' | 'spin' | 'eyes' | 'choose' | 'consent' | 'card' | 'challenge';
+const CHALLENGES = challengesData as unknown as Challenge[];
 const EYES_MS = 2000;
 
 interface Props {
@@ -41,6 +49,7 @@ export function Game({ players, room, cards, onEnd }: Props) {
   const { t, settings } = useApp();
   const rng = useMemo(() => cryptoSource(), []);
   const pool = useMemo(() => cardPool(cards, { ...room, playerCount: players.length }), [cards, room, players.length]);
+  const challenges = useMemo(() => challengePool(CHALLENGES, room), [room]);
   const byId = useMemo(() => new Map(players.map((p) => [p.id, p])), [players]);
 
   const turnOpts = { twoPlayerAutoReverse: settings.twoPlayerAutoReverse };
@@ -56,6 +65,10 @@ export function Game({ players, room, cards, onEnd }: Props) {
   const [spin, setSpin] = useState({ ms: 5000, turns: 5 });
   const [card, setCard] = useState<Card | null>(null);
   const [emptyType, setEmptyType] = useState<CardType | null>(null);
+  const [challenge, setChallenge] = useState<Challenge | null>(null);
+  const [noChallenge, setNoChallenge] = useState(false);
+  /** Things this group said they do not have. Kept for the whole game. */
+  const missingProps = useRef(new Set<Prop>());
   const [safe, setSafe] = useState(false);
   const [notice, setNotice] = useState<string | null>(null);
   const [left, setLeft] = useState(0);
@@ -117,6 +130,31 @@ export function Game({ players, room, cards, onEnd }: Props) {
     showCard(r.card);
   };
 
+  const chooseChallenge = (from: readonly Challenge[] = challenges) => {
+    const r = drawChallenge(from, missingProps.current, deck.current, rng);
+    if (!r.challenge) {
+      setChallenge(null);
+      setNoChallenge(true);
+      setPhase('choose');
+      return;
+    }
+    deck.current = r.deck;
+    saveSeen(r.deck.used);
+    setEmptyType(null);
+    setChallenge(r.challenge);
+    fx.card(settings);
+    setPhase('challenge');
+  };
+
+  const surprise = () => {
+    const options = (['truth', 'dare', 'challenge'] as const).filter((o) =>
+      o === 'challenge' ? !noChallenge : o !== emptyType,
+    );
+    const pickOne = options[rng.int(options.length)];
+    if (pickOne === 'challenge') chooseChallenge();
+    else choose(pickOne);
+  };
+
   const showCard = (c: Card) => {
     setCard(c);
     setEmptyType(null);
@@ -148,6 +186,7 @@ export function Game({ players, room, cards, onEnd }: Props) {
   const nextRound = (msg: string | null = null) => {
     setRound((n) => n + 1);
     setCard(null);
+    setChallenge(null);
     setTimerOn(false);
     setTurns((prev) => nextTurn(prev.state, rng, turnOpts));
     setNotice(msg);
@@ -229,12 +268,42 @@ export function Game({ players, room, cards, onEnd }: Props) {
               {t('game.dare')}
             </button>
           </div>
+          <div className="choice-more">
+            <p className="muted small">{t('challenge.or')}</p>
+            <button type="button" className="btn challenge big" disabled={noChallenge} onClick={() => chooseChallenge()}>
+              🤸 {t('challenge.button')}
+            </button>
+            <button type="button" className="btn ghost" onClick={surprise}>
+              🎲 {t('challenge.surprise')}
+            </button>
+          </div>
+          {noChallenge && (
+            <p className="notice" role="status">
+              {t('challenge.none')}
+            </p>
+          )}
           {emptyType && (
             <p className="notice" role="status">
               {t('game.no_cards')}
             </p>
           )}
         </section>
+      )}
+
+      {phase === 'challenge' && challenge && (
+        <ChallengePlay
+          key={challenge.id}
+          challenge={challenge}
+          names={[answerer.name, okName]}
+          paused={safe}
+          randomInt={(max) => rng.int(max)}
+          onSkip={() => chooseChallenge(challenges.filter((c) => c.touch === 0 && c.id !== challenge.id))}
+          onMissing={() => {
+            challenge.props.forEach((p) => missingProps.current.add(p));
+            chooseChallenge();
+          }}
+          onDone={() => nextRound()}
+        />
       )}
 
       {(phase === 'consent' || phase === 'card') && card && (

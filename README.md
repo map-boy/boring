@@ -2,7 +2,7 @@
 
 Truth or Dare that gets people talking. Made in Rwanda. Offline first.
 
-One phone is passed around. A spinner picks who asks and who answers. The answerer chooses Truth or Dare. A card drops. Everyone talks.
+One phone is passed around. A spinner picks who asks and who answers. The answerer chooses Truth, Dare or a two-player Challenge. A card drops. Everyone talks.
 
 - **Targets:** Android APK (Capacitor) and a PWA for iPhone and the web. One codebase.
 - **Languages:** Kinyarwanda (default), English, French.
@@ -35,6 +35,7 @@ npm run ci           # everything CI runs
 | `src/i18n/` | All user-facing text: `rw.json`, `en.json`, `fr.json`. |
 | `src/data/` | Generated card data (do not edit; built from `content/packs`). |
 | `content/packs/` | Card source files, one per mode. Edit cards here. |
+| `content/challenges/` | Two-player challenges (laugh, balance, move, skills, connect, closer). |
 | `content/dist/` | Open dataset (JSON + CSV) built from the packs. |
 | `scripts/` | Content build/check, size report, PowerShell helpers. |
 | `tests/` | Unit tests (node:test). |

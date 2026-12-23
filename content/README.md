@@ -3,6 +3,7 @@
 Card sources and the open dataset.
 
 - `packs/` source files, one per mode. Edit cards here.
+- `challenges/` two-player mini-challenges, imported directly by the app.
 - `dist/` generated `cards.json` and `cards.csv` (open dataset and review sheet).
 
 Rules: docs/CONTENT_GUIDELINES.md. Review: docs/REVIEW.md.

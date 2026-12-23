@@ -179,3 +179,15 @@ input, select {
 .dots span.on { background: var(--dare); }
 .pair-ask { border: 2px solid var(--dare); border-radius: var(--radius); padding: 0.6rem 0.9rem; }
 .pair-ask p { margin: 0 0 0.5rem; font-weight: 700; }
+
+/* Challenges: the third choice beside Truth and Dare */
+.choice-more { display: flex; flex-direction: column; gap: 0.6rem; width: 100%; margin-top: 0.4rem; }
+.choice-more p { margin: 0; text-align: center; }
+.btn.challenge { background: #ff9eb5; border-color: #ff9eb5; color: #2a0f18; }
+.challenge-play { gap: 0.8rem; }
+.card.challenge { border-color: #ff9eb5; }
+.challenge-title { font-size: 1.4rem; margin: 0.2rem 0; }
+.challenge-props, .challenge-safety { margin: 0.7rem 0 0; font-size: 0.95rem; line-height: 1.4; }
+.challenge-clock { font-variant-numeric: tabular-nums; }
+.challenge-result { align-items: center; text-align: center; }
+.challenge-cheer { font-size: 3rem; margin: 0; }

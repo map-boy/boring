@@ -4,6 +4,12 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versions: [Sem
 
 ## [Unreleased]
 
+### Added
+- Challenges: a third choice beside Truth and Dare. 45 two-player mini-challenges (try not to laugh, spin and balance, move together, silly skills, do you get me, closer) in Kinyarwanda, English and French.
+- Clock with pause, winner or team result, small forfeits, safety notes, and "We don't have this" to avoid challenges that need missing things.
+- "Surprise us" picks truth, dare or challenge at random.
+- Room rules apply: no touch with children, nothing wild with elders, romantic only for couples and 18+, consent step for any touch.
+
 ## [0.3.1] - 2026-12-05
 
 ### Added

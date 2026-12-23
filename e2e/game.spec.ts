@@ -239,3 +239,49 @@ test('accessibility: large text setting enlarges the card text', async ({ page }
   const after = await html.evaluate((el) => parseFloat(getComputedStyle(el).fontSize));
   expect(after).toBeGreaterThan(before);
 });
+
+/** Spin and wait for the Truth / Dare / Challenge choice. */
+async function toChoice(page: Page) {
+  await page.locator('main.game .btn.primary.huge').click();
+  await expect(page.locator('.btn.challenge')).toBeVisible({ timeout: 15_000 });
+}
+
+/** Accept the consent step when the challenge has one. */
+async function acceptChallenge(page: Page) {
+  const consent = page.locator('.challenge-play .consent .btn.primary');
+  if (await consent.isVisible()) await consent.click();
+}
+
+test('challenge: start and pause the clock, finish, next round', async ({ page }) => {
+  await setup(page, ['Aline', 'Eric']);
+  await toChoice(page);
+  await page.locator('.btn.challenge').click();
+  await acceptChallenge(page);
+  const clock = page.locator('.challenge-clock');
+  const before = await clock.innerText();
+  await clock.click();
+  await page.waitForTimeout(2300);
+  await clock.click();
+  await expect(clock).toContainText('Start');
+  expect(await clock.innerText()).not.toBe(before);
+  await page.locator('.challenge-play .stack .row .btn').first().click();
+  await page.getByRole('button', { name: /Next round/ }).click();
+  await expect(page.getByText('Round 2')).toBeVisible();
+});
+
+test('challenge: a missing prop is never asked for again', async ({ page }) => {
+  test.setTimeout(60_000);
+  await setup(page, ['Aline', 'Eric']);
+  await toChoice(page);
+  await page.locator('.btn.challenge').click();
+  const missing = new Set<string>();
+  for (let i = 0; i < 25; i++) {
+    await acceptChallenge(page);
+    const props = page.locator('.challenge-props');
+    const listed = (await props.count()) ? (await props.innerText()).replace('You need:', '').split(',').map((s) => s.trim()) : [];
+    for (const p of listed) expect(missing.has(p), `asked again for ${p}`).toBe(false);
+    listed.forEach((p) => missing.add(p));
+    await page.getByRole('button', { name: /We don't have this|Another challenge/ }).click();
+  }
+  await expect(page.locator('.challenge-title')).toBeVisible();
+});
