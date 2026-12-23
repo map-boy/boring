@@ -1,6 +1,6 @@
 # content/challenges
 
-`challenges.json`: 77 mini-challenges for two people, the third choice beside Truth and Dare. The app imports this file directly; there is no build step. `npm test` checks it against the same limits as the cards.
+`challenges.json`: 80 mini-challenges for two people, the third choice beside Truth and Dare. The app imports this file directly; there is no build step. `npm test` checks it against the same limits as the cards.
 
 | Field | Meaning |
 |---|---|
